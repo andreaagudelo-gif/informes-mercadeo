@@ -267,7 +267,7 @@
     '<header class="rrss-hero wrap">'+
       '<div class="eyebrow reveal">Stay Group · Informe orgánico de redes</div>'+
       '<h1 class="reveal">Redes<br>sociales</h1>'+
-      '<div class="sub reveal">'+esc(meta.period ? ("Semana del "+meta.period) : (meta.title||""))+"</div>"+
+      '<div class="sub reveal">'+esc(meta.periodLabel || (meta.period ? ("Semana del "+meta.period) : (meta.title||"")))+"</div>"+
       (meta.subtitle?'<p class="lede reveal">'+esc(meta.subtitle)+"</p>":"")+
       '<div class="rrss-meta reveal">'+
         (meta.comparePeriod?'<span class="chip">vs '+esc(meta.comparePeriod)+"</span>":"")+
@@ -276,7 +276,7 @@
       "</div></header>"+
     '<main>'+
       '<section class="block wrap" id="resumen"><div class="sh"><div class="eyebrow">Grupo</div><div><h2 class="reveal">Resumen por marca</h2></div></div>'+summaryTable()+"</section>"+
-      '<section class="block wrap" id="diagnostico"><div class="sh"><div class="eyebrow">Semana</div><div><h2 class="reveal">'+esc((DATA.diagnosis&&DATA.diagnosis.title)||"Diagnóstico y recomendaciones")+'</h2></div></div>'+diagnosis()+"</section>"+
+      '<section class="block wrap" id="diagnostico"><div class="sh"><div class="eyebrow">'+esc(DATA.meta.diagEyebrow||"Semana")+'</div><div><h2 class="reveal">'+esc((DATA.diagnosis&&DATA.diagnosis.title)||"Diagnóstico y recomendaciones")+'</h2></div></div>'+diagnosis()+"</section>"+
       brandBar()+
       '<div class="wrap" id="marca"><div id="brand-panel">'+brandPanel(current)+"</div></div>"+
     "</main>"+
