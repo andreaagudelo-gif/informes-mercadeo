@@ -13,7 +13,7 @@ window.RRSS = {
     "creativesTitle": "Creatividades de noviembre",
     "upcomingTitle": "Parrilla de diciembre 2026",
     "diagEyebrow": "Cierre del mes",
-    "updatedAt": "2026-11-30 16:31 (hora Colombia)",
+    "updatedAt": "2026-12-01 16:37 (hora Colombia)",
     "weeks": [
       "26 oct – 1 nov",
       "2–8 nov",
@@ -21,18 +21,18 @@ window.RRSS = {
       "16–22 nov",
       "23–29 nov"
     ],
-    "weeksNote": "Impresiones por semana, lunes a domingo. La primera (26 oct – 1 nov) solo tiene un día de noviembre; HighLevel aún no registra datos del 30 nov.",
+    "weeksNote": "Impresiones por semana, lunes a domingo. La primera (26 oct – 1 nov) solo tiene un día de noviembre. El lunes 30 nov abre la semana del 30 nov al 6 dic y solo cuenta en el total del mes, por eso las cinco semanas no suman el mes.",
     "source": "HighLevel (Social Planner) para las cuentas conectadas en la subcuenta Wake. Interacciones = me gusta + comentarios + compartidos. HighLevel no da métricas por publicación ni cuenta historias. Seguidores = seguidores ganados en el periodo. Parrillas: Notion (30 nov 2026). Métricas al corte del 30 nov, 4:30 p. m. (hora Bogotá).",
-    "version": "20261130-1631"
+    "version": "20261201-2530"
   },
   "diagnosis": {
     "title": "Cierre de noviembre: hallazgos, diagnóstico y oportunidades",
-    "caption": "Noviembre 1–30 frente a octubre 1–31 (corte 30 nov, 4:30 p. m., hora Bogotá; HighLevel aún no registra datos del 30 nov). Publicaciones = publicaciones de feed que registra HighLevel (no cuenta historias). Interacciones = me gusta + comentarios + compartidos. Tasa de interacción IG = interacciones IG / alcance IG. Seguidores = seguidores ganados en el periodo.",
+    "caption": "Noviembre 1–30 frente a octubre 1–31 (HighLevel Social Planner, consulta del 1 dic 2026, con el 30 nov completo; hora Bogotá). El total del mes incluye el 30 nov; las semanas van de lunes a domingo y el lunes 30 nov abre la semana del 30 nov al 6 dic, por eso las cinco semanas no suman el mes. Publicaciones = publicaciones de feed que registra HighLevel (no cuenta historias). Interacciones = me gusta + comentarios + compartidos. Tasa de interacción IG = interacciones IG / alcance IG. Seguidores = seguidores ganados en el periodo.",
     "blocks": [
       {
         "type": "callout",
         "lead": "Lo más importante de noviembre",
-        "text": "Entre las seis marcas, el alcance sumado fue 2.161.479 (+2,2% frente a octubre): Instagram 895.129 (+6,1%) y Facebook 1.266.350 (−0,4%). Hubo 102 publicaciones de feed (octubre 94), 10.085 interacciones (+8,2%) y 4.744 seguidores ganados (−1,4%). El crecimiento se concentró en dos marcas: Wake Medellín (668.371, +50,4%) y Boro (466.065, +33,5%) suman 1.134.436, el 52% del alcance del grupo. Sastra quedó estable (+1,0%). Bajaron Wake Living (−30,8%), Wake BioHotel (−29,0%) y Silo (−25,3%). La conversación mejoró en Instagram: 81 comentarios (octubre 37), con Boro (33) y Wake Medellín (32) a la cabeza. Facebook volvió a cerrar con 0 comentarios en las seis marcas, y los compartidos en Instagram bajaron de 1.270 a 933."
+        "text": "Entre las seis marcas, el alcance sumado fue 2.231.463 (+5,5% frente a octubre): Instagram 923.523 (+9,5%) y Facebook 1.307.940 (+2,9%). Hubo 106 publicaciones de feed (octubre 94), 10.633 interacciones (+14,0%) y 4.967 seguidores ganados (+3,2%). El crecimiento se concentró en dos marcas: Wake Medellín (701.102, +57,8%) y Boro (475.674, +36,2%) suman 1.176.776, el 53% del alcance del grupo. Sastra quedó estable (+4,8%). Bajaron Wake Living (−28,8%), Wake BioHotel (−28,0%) y Silo (−23,6%). La conversación mejoró en Instagram: 86 comentarios (octubre 37), con Boro (37) y Wake Medellín (32) a la cabeza. Facebook volvió a cerrar con 0 comentarios en las seis marcas, y los compartidos en Instagram bajaron de 1.270 a 985."
       },
       {
         "type": "table",
@@ -48,57 +48,57 @@ window.RRSS = {
         "rows": [
           [
             "Boro",
-            "10 / 8",
-            "246.702 (+72,0%)",
-            "219.363 (+6,6%)",
-            "466.065 (+33,5%)",
-            "3.479",
-            "1.633"
+            "11 / 9",
+            "249.579 (+74,0%)",
+            "226.095 (+9,9%)",
+            "475.674 (+36,2%)",
+            "3.792",
+            "1.725"
           ],
           [
             "Wake Living",
             "9 / 9",
-            "140.447 (−43,6%)",
-            "133.393 (−9,1%)",
-            "273.840 (−30,8%)",
-            "1.178",
-            "526"
+            "144.191 (−42,1%)",
+            "137.728 (−6,1%)",
+            "281.919 (−28,8%)",
+            "1.199",
+            "545"
           ],
           [
             "Wake Medellín",
-            "12 / 12",
-            "355.555 (+63,9%)",
-            "312.816 (+37,6%)",
-            "668.371 (+50,4%)",
-            "3.719",
-            "1.496"
+            "13 / 13",
+            "374.175 (+72,5%)",
+            "326.927 (+43,8%)",
+            "701.102 (+57,8%)",
+            "3.887",
+            "1.575"
           ],
           [
             "Wake BioHotel",
             "6 / 6",
-            "49.554 (−37,0%)",
-            "111.085 (−24,7%)",
-            "160.639 (−29,0%)",
-            "499",
-            "436"
+            "50.752 (−35,5%)",
+            "111.997 (−24,1%)",
+            "162.749 (−28,0%)",
+            "516",
+            "452"
           ],
           [
             "Silo",
             "8 / 8",
-            "223.268 (−32,9%)",
-            "100.561 (+0,1%)",
-            "323.829 (−25,3%)",
-            "897",
-            "506"
+            "228.909 (−31,2%)",
+            "102.251 (+1,7%)",
+            "331.160 (−23,6%)",
+            "917",
+            "522"
           ],
           [
             "Sastra",
             "7 / 7",
-            "250.824 (+0,1%)",
-            "17.911 (+14,1%)",
-            "268.735 (+1,0%)",
-            "313",
-            "147"
+            "260.334 (+3,9%)",
+            "18.525 (+18,1%)",
+            "278.859 (+4,8%)",
+            "322",
+            "148"
           ]
         ]
       },
@@ -240,27 +240,27 @@ window.RRSS = {
       {
         "type": "callout",
         "lead": "2. Copy: Completar los copys y cerrar cada uno con una pregunta",
-        "text": "10 posts de diciembre no tienen copy: Post 1 - Cuatro manos 1 (1 dic, Boro), Post 2 - Festive 1 (2 dic, Boro), Post 4 - Cuatro manos 2 (4 dic, Boro), Post 5 - Cuatro manos 3 (7 dic, Boro), Post 3 - Brunch 25 y 1 (7 dic, Silo), Post 6 - Cuatro manos 4 (9 dic, Boro), Post 6B - Cuatro manos con platos (11 dic, Boro), Post 9 - Recap cuatro manos (15 dic, Boro), Post 7 - Brunch 25 de diciembre (17 dic, Silo) y Post 10 - Longevity (sin fecha, Sastra). El primero sale mañana. Instagram pasó de 37 a 81 comentarios, pero Facebook sigue en 0: cerremos cada copy con una pregunta fácil y un llamado a comentar o guardar, y usemos stickers de pregunta y encuesta en historias."
+        "text": "10 posts de diciembre no tienen copy: Post 1 - Cuatro manos 1 (1 dic, Boro), Post 2 - Festive 1 (2 dic, Boro), Post 4 - Cuatro manos 2 (4 dic, Boro), Post 5 - Cuatro manos 3 (7 dic, Boro), Post 3 - Brunch 25 y 1 (7 dic, Silo), Post 6 - Cuatro manos 4 (9 dic, Boro), Post 6B - Cuatro manos con platos (11 dic, Boro), Post 9 - Recap cuatro manos (15 dic, Boro), Post 7 - Brunch 25 de diciembre (17 dic, Silo) y Post 10 - Longevity (sin fecha, Sastra). El primero sale mañana. Instagram pasó de 37 a 86 comentarios, pero Facebook sigue en 0: cerremos cada copy con una pregunta fácil y un llamado a comentar o guardar, y usemos stickers de pregunta y encuesta en historias."
       },
       {
         "type": "callout",
         "lead": "3. Creatividad y formato: Llevar la fórmula de Wake Medellín a las marcas que cayeron",
-        "text": "Wake Medellín pasó de 8 a 12 publicaciones por red, mezcló reels y carruseles y su alcance semanal subió tres semanas seguidas (84.032 → 124.192 → 179.999 → 255.021). Wake BioHotel bajó a 6 por red y su alcance semanal cayó a 16.334 en la última semana. En diciembre, Wake BioHotel tiene 7 posts de feed y 5 de ellos sin iniciar o en ajustes: aseguremos al menos dos publicaciones por semana, alternando reel y carrusel, con portada de texto grande y gancho en los primeros 2 segundos."
+        "text": "Wake Medellín pasó de 8 a 13 publicaciones por red, mezcló reels y carruseles y su alcance semanal subió tres semanas seguidas (84.032 → 124.192 → 179.999 → 255.021). Wake BioHotel bajó a 6 por red y su alcance semanal cayó a 16.334 en la última semana. En diciembre, Wake BioHotel tiene 7 posts de feed y 5 de ellos sin iniciar o en ajustes: aseguremos al menos dos publicaciones por semana, alternando reel y carrusel, con portada de texto grande y gancho en los primeros 2 segundos."
       },
       {
         "type": "callout",
         "lead": "4. Planeación y pauta: Entender la caída de Facebook en Wake Living, Silo y Wake BioHotel",
-        "text": "Facebook bajó en Wake Living (−43,6%), Wake BioHotel (−37,0%) y Silo (−32,9%), mientras subió en Boro (+72,0%) y Wake Medellín (+63,9%). Revisemos con pauta si hubo cambios de inversión o de promociones en Meta, y planeemos para diciembre una pieza por semana pensada para Facebook (texto corto, llamado a la acción y enlace)."
+        "text": "Facebook bajó en Wake Living (−42,1%), Wake BioHotel (−35,5%) y Silo (−31,2%), mientras subió en Boro (+74,0%) y Wake Medellín (+72,5%). Revisemos con pauta si hubo cambios de inversión o de promociones en Meta, y planeemos para diciembre una pieza por semana pensada para Facebook (texto corto, llamado a la acción y enlace)."
       },
       {
         "type": "callout",
         "lead": "5. Instagram de Sastra y seguidores: Hacer crecer Instagram donde todavía es pequeño y pedir el follow",
-        "text": "Sastra llegó a 17.911 cuentas en Instagram contra 250.824 en Facebook, y sus seguidores ganados bajaron de 317 a 147. Los seguidores ganados del grupo bajaron −1,4% pese a publicar más. Propongo una colaboración en Instagram con Silo o Wake (como la planeada para diciembre), reels educativos cortos y un llamado a seguir la cuenta en los reels con más alcance de todas las marcas."
+        "text": "Sastra llegó a 18.525 cuentas en Instagram contra 260.334 en Facebook, y sus seguidores ganados bajaron de 317 a 148. Los seguidores ganados del grupo bajaron +3,2% pese a publicar más. Propongo una colaboración en Instagram con Silo o Wake (como la planeada para diciembre), reels educativos cortos y un llamado a seguir la cuenta en los reels con más alcance de todas las marcas."
       },
       {
         "type": "callout",
         "lead": "Diagnóstico",
-        "text": "El mes creció poco en total (+2,2% de alcance) porque dos marcas compensaron a tres que cayeron. Wake Medellín y Boro crecieron en las dos redes; Wake Living, Wake BioHotel y Silo bajaron sobre todo en Facebook. Publicar más ayudó solo cuando la pieza funcionó: Wake Medellín subió publicaciones (+50,0%) y alcance (+50,4%), pero Wake Living también publicó más (+28,6%) y bajó (−30,8%). Boro publicó menos (−18,2%) y creció (+33,5%), posiblemente con apoyo de pauta: hay que confirmarlo en Meta. Instagram es la red que responde: subió +6,1% en alcance y las interacciones en Instagram pasaron de 7.571 a 8.539. Facebook sigue sin conversación (0 comentarios en las seis marcas, igual que en octubre). La tasa de interacción en Instagram bajó en Wake BioHotel (0,69% → 0,40%), Silo (1,15% → 0,73%) y Sastra (2,40% → 1,30%), y subió en Boro (1,05% → 1,36%) y Wake Medellín (0,79% → 1,02%). La ejecución de noviembre fue buena (86 de 96 piezas completadas o programadas), pero diciembre arranca atrasado: 39 piezas sin iniciar y 47 sin visual, con la temporada de fin de año encima."
+        "text": "El mes creció poco en total (+5,5% de alcance) porque dos marcas compensaron a tres que cayeron. Wake Medellín y Boro crecieron en las dos redes; Wake Living, Wake BioHotel y Silo bajaron sobre todo en Facebook. Publicar más ayudó solo cuando la pieza funcionó: Wake Medellín subió publicaciones (+62,5%) y alcance (+57,8%), pero Wake Living también publicó más (+28,6%) y bajó (−28,8%). Boro publicó menos (−9,1%) y creció (+36,2%), posiblemente con apoyo de pauta: hay que confirmarlo en Meta. Instagram es la red que responde: subió +9,5% en alcance y las interacciones en Instagram pasaron de 7.571 a 9.036. Facebook sigue sin conversación (0 comentarios en las seis marcas, igual que en octubre). La tasa de interacción en Instagram bajó en Wake BioHotel (0,69% → 0,41%), Silo (1,15% → 0,73%) y Sastra (2,40% → 1,28%), y subió en Boro (1,05% → 1,45%) y Wake Medellín (0,79% → 1,02%). La ejecución de noviembre fue buena (86 de 96 piezas completadas o programadas), pero diciembre arranca atrasado: 39 piezas sin iniciar y 47 sin visual, con la temporada de fin de año encima."
       },
       {
         "type": "text",
@@ -268,7 +268,7 @@ window.RRSS = {
       },
       {
         "type": "text",
-        "text": "Fuente de métricas: HighLevel Social Planner, solo lectura. Noviembre 1–30 frente a octubre 1–31, hora Bogotá. Al corte (30 nov, 4:30 p. m.) HighLevel no registra todavía datos del 30 nov."
+        "text": "Fuente de métricas: HighLevel Social Planner, solo lectura. Noviembre 1–30 frente a octubre 1–31, hora Bogotá. Consulta del 1 dic 2026 (2:35 p. m.), con el 30 nov completo."
       },
       {
         "type": "text",
@@ -293,16 +293,16 @@ window.RRSS = {
       "metrics": {
         "facebook": {
           "account": "Boro Medellín",
-          "posts": 10,
-          "impressions": 318368,
-          "impressionsChangePct": 85.59,
-          "reach": 246702,
-          "reachChangePct": 72.01,
-          "likes": 478,
+          "posts": 11,
+          "impressions": 322240,
+          "impressionsChangePct": 87.84,
+          "reach": 249579,
+          "reachChangePct": 74.01,
+          "likes": 494,
           "comments": 0,
-          "shares": 8,
-          "followersGained": 168,
-          "interactionsChangePct": 158.51,
+          "shares": 12,
+          "followersGained": 173,
+          "interactionsChangePct": 169.15,
           "weeklyImpressions": [
             54361,
             62629,
@@ -313,16 +313,16 @@ window.RRSS = {
         },
         "instagram": {
           "account": "@boro.medellin",
-          "posts": 8,
-          "impressions": 411983,
-          "impressionsChangePct": 29.94,
-          "reach": 219363,
-          "reachChangePct": 6.6,
-          "likes": 2619,
-          "comments": 33,
-          "shares": 341,
-          "followersGained": 1465,
-          "interactionsChangePct": 37.93,
+          "posts": 9,
+          "impressions": 425910,
+          "impressionsChangePct": 34.33,
+          "reach": 226095,
+          "reachChangePct": 9.87,
+          "likes": 2877,
+          "comments": 37,
+          "shares": 372,
+          "followersGained": 1552,
+          "interactionsChangePct": 51.43,
           "weeklyImpressions": [
             92451,
             102178,
@@ -331,11 +331,11 @@ window.RRSS = {
             67836
           ]
         },
-        "totalImpressionsChangePct": 49.48,
-        "totalReachChangePct": 33.46
+        "totalImpressionsChangePct": 53.12,
+        "totalReachChangePct": 36.22
       },
       "metricsNote": null,
-      "diagnosis": "Alcance total 466.065 (+33,5% frente a octubre): Facebook 246.702 (+72,0%) e Instagram 219.363 (+6,6%). Publicó 10 veces en Facebook y 8 en Instagram (en octubre, 12 y 10). Interacciones 3.479 (octubre 2.358, +47,5%); tasa de interacción en Instagram 1,36% (octubre 1,05%); comentarios en Instagram 33 y en Facebook 0. Seguidores ganados 1.633 (octubre 1.290). Alcance por semana (2–8, 9–15, 16–22 y 23–29 nov): 103.781 → 143.786 → 101.064 → 99.632. Fue la marca con más seguidores ganados del grupo y su alcance en Facebook creció 72% con menos publicaciones; en noviembre tuvo 4 piezas con pauta en la parrilla, así que vale confirmar en Meta cuánto alcance fue pagado.",
+      "diagnosis": "Alcance total 475.674 (+36,2% frente a octubre): Facebook 249.579 (+74,0%) e Instagram 226.095 (+9,9%). Publicó 11 veces en Facebook y 9 en Instagram (en octubre, 12 y 10). Interacciones 3.792 (octubre 2.358, +60,8%); tasa de interacción en Instagram 1,45% (octubre 1,05%); comentarios en Instagram 37 y en Facebook 0. Seguidores ganados 1.725 (octubre 1.290). Alcance por semana (2–8, 9–15, 16–22 y 23–29 nov): 103.781 → 143.786 → 101.064 → 99.632. Fue la marca con más seguidores ganados del grupo y su alcance en Facebook creció 72% con menos publicaciones; en noviembre tuvo 4 piezas con pauta en la parrilla, así que vale confirmar en Meta cuánto alcance fue pagado.",
       "parrillaCurrent": "https://app.notion.com/p/3f26a11aa4fb80dcaeacd7af23396865",
       "parrillaUpcoming": "https://app.notion.com/p/41b6a11aa4fb804d9517fc035ae87659",
       "creatives": [
@@ -1416,15 +1416,15 @@ window.RRSS = {
         "facebook": {
           "account": "Wake",
           "posts": 9,
-          "impressions": 172118,
-          "impressionsChangePct": -52.09,
-          "reach": 140447,
-          "reachChangePct": -43.59,
-          "likes": 239,
+          "impressions": 177298,
+          "impressionsChangePct": -50.65,
+          "reach": 144191,
+          "reachChangePct": -42.09,
+          "likes": 242,
           "comments": 0,
           "shares": 0,
-          "followersGained": 67,
-          "interactionsChangePct": -63.51,
+          "followersGained": 69,
+          "interactionsChangePct": -63.05,
           "weeklyImpressions": [
             70377,
             49308,
@@ -1436,15 +1436,15 @@ window.RRSS = {
         "instagram": {
           "account": "@wake.living",
           "posts": 9,
-          "impressions": 176528,
-          "impressionsChangePct": -7.8,
-          "reach": 133393,
-          "reachChangePct": -9.06,
-          "likes": 840,
-          "comments": 7,
-          "shares": 92,
-          "followersGained": 459,
-          "interactionsChangePct": -11.0,
+          "impressions": 181719,
+          "impressionsChangePct": -5.08,
+          "reach": 137728,
+          "reachChangePct": -6.1,
+          "likes": 854,
+          "comments": 8,
+          "shares": 95,
+          "followersGained": 476,
+          "interactionsChangePct": -9.29,
           "weeklyImpressions": [
             44821,
             50306,
@@ -1453,11 +1453,11 @@ window.RRSS = {
             39000
           ]
         },
-        "totalImpressionsChangePct": -36.7,
-        "totalReachChangePct": -30.79
+        "totalImpressionsChangePct": -34.81,
+        "totalReachChangePct": -28.75
       },
       "metricsNote": null,
-      "diagnosis": "Alcance total 273.840 (−30,8% frente a octubre): Facebook 140.447 (−43,6%) e Instagram 133.393 (−9,1%). Publicó 9 veces en Facebook y 9 en Instagram (en octubre, 7 y 7). Interacciones 1.178 (octubre 1.710, −31,1%); tasa de interacción en Instagram 0,70% (octubre 0,72%); comentarios en Instagram 7 y en Facebook 0. Seguidores ganados 526 (octubre 609). Alcance por semana (2–8, 9–15, 16–22 y 23–29 nov): 79.152 → 45.647 → 62.558 → 64.284. Publicó más que en octubre y aun así bajó: la caída está en Facebook. Repuntó desde la semana del 16 nov, pero sin volver al nivel de la primera semana.",
+      "diagnosis": "Alcance total 281.919 (−28,8% frente a octubre): Facebook 144.191 (−42,1%) e Instagram 137.728 (−6,1%). Publicó 9 veces en Facebook y 9 en Instagram (en octubre, 7 y 7). Interacciones 1.199 (octubre 1.710, −29,9%); tasa de interacción en Instagram 0,69% (octubre 0,72%); comentarios en Instagram 8 y en Facebook 0. Seguidores ganados 545 (octubre 609). Alcance por semana (2–8, 9–15, 16–22 y 23–29 nov): 79.152 → 45.647 → 62.558 → 64.284. Publicó más que en octubre y aun así bajó: la caída está en Facebook. Repuntó desde la semana del 16 nov, pero sin volver al nivel de la primera semana.",
       "parrillaCurrent": "https://app.notion.com/p/3eb6a11aa4fb8029b9aaf143323c09e3",
       "parrillaUpcoming": "https://app.notion.com/p/4166a11aa4fb80be8806f0aa20d0b0cc",
       "creatives": [
@@ -2040,16 +2040,16 @@ window.RRSS = {
       "metrics": {
         "facebook": {
           "account": "Wake Medellín",
-          "posts": 12,
-          "impressions": 422077,
-          "impressionsChangePct": 54.89,
-          "reach": 355555,
-          "reachChangePct": 63.87,
-          "likes": 518,
+          "posts": 13,
+          "impressions": 444033,
+          "impressionsChangePct": 62.95,
+          "reach": 374175,
+          "reachChangePct": 72.45,
+          "likes": 533,
           "comments": 0,
           "shares": 10,
-          "followersGained": 117,
-          "interactionsChangePct": 31.34,
+          "followersGained": 121,
+          "interactionsChangePct": 35.07,
           "weeklyImpressions": [
             64101,
             52325,
@@ -2060,16 +2060,16 @@ window.RRSS = {
         },
         "instagram": {
           "account": "@wake_medellin",
-          "posts": 12,
-          "impressions": 493988,
-          "impressionsChangePct": 64.44,
-          "reach": 312816,
-          "reachChangePct": 37.62,
-          "likes": 2869,
+          "posts": 13,
+          "impressions": 516714,
+          "impressionsChangePct": 72.0,
+          "reach": 326927,
+          "reachChangePct": 43.82,
+          "likes": 3007,
           "comments": 32,
-          "shares": 290,
-          "followersGained": 1379,
-          "interactionsChangePct": 77.18,
+          "shares": 305,
+          "followersGained": 1454,
+          "interactionsChangePct": 85.67,
           "weeklyImpressions": [
             83185,
             62198,
@@ -2078,11 +2078,11 @@ window.RRSS = {
             167365
           ]
         },
-        "totalImpressionsChangePct": 59.9,
-        "totalReachChangePct": 50.44
+        "totalImpressionsChangePct": 67.7,
+        "totalReachChangePct": 57.8
       },
       "metricsNote": null,
-      "diagnosis": "Alcance total 668.371 (+50,4% frente a octubre): Facebook 355.555 (+63,9%) e Instagram 312.816 (+37,6%). Publicó 12 veces en Facebook y 12 en Instagram (en octubre, 8 y 8). Interacciones 3.719 (octubre 2.203, +68,8%); tasa de interacción en Instagram 1,02% (octubre 0,79%); comentarios en Instagram 32 y en Facebook 0. Seguidores ganados 1.496 (octubre 1.230). Alcance por semana (2–8, 9–15, 16–22 y 23–29 nov): 84.032 → 124.192 → 179.999 → 255.021. Fue la marca del mes: la de mayor alcance del grupo, con el alcance semanal en alza tres semanas seguidas desde el 9 nov y 4 publicaciones por red en cada una de las dos últimas semanas.",
+      "diagnosis": "Alcance total 701.102 (+57,8% frente a octubre): Facebook 374.175 (+72,5%) e Instagram 326.927 (+43,8%). Publicó 13 veces en Facebook y 13 en Instagram (en octubre, 8 y 8). Interacciones 3.887 (octubre 2.203, +76,4%); tasa de interacción en Instagram 1,02% (octubre 0,79%); comentarios en Instagram 32 y en Facebook 0. Seguidores ganados 1.575 (octubre 1.230). Alcance por semana (2–8, 9–15, 16–22 y 23–29 nov): 84.032 → 124.192 → 179.999 → 255.021. Fue la marca del mes: la de mayor alcance del grupo, con el alcance semanal en alza tres semanas seguidas desde el 9 nov y 4 publicaciones por red en cada una de las dos últimas semanas.",
       "parrillaCurrent": "https://app.notion.com/p/3f16a11aa4fb809e9e42e709da3b8a87",
       "parrillaUpcoming": "https://app.notion.com/p/4166a11aa4fb80a39ddfecef1b1d9d92",
       "creatives": [
@@ -2623,15 +2623,15 @@ window.RRSS = {
         "facebook": {
           "account": "Wake BioHotel",
           "posts": 6,
-          "impressions": 64530,
-          "impressionsChangePct": -39.65,
-          "reach": 49554,
-          "reachChangePct": -37.04,
-          "likes": 51,
+          "impressions": 66049,
+          "impressionsChangePct": -38.23,
+          "reach": 50752,
+          "reachChangePct": -35.52,
+          "likes": 53,
           "comments": 0,
           "shares": 0,
           "followersGained": 23,
-          "interactionsChangePct": -55.65,
+          "interactionsChangePct": -53.91,
           "weeklyImpressions": [
             22573,
             19698,
@@ -2643,15 +2643,15 @@ window.RRSS = {
         "instagram": {
           "account": "@wake.biohotel",
           "posts": 6,
-          "impressions": 172998,
-          "impressionsChangePct": -33.6,
-          "reach": 111085,
-          "reachChangePct": -24.66,
-          "likes": 380,
+          "impressions": 175312,
+          "impressionsChangePct": -32.71,
+          "reach": 111997,
+          "reachChangePct": -24.05,
+          "likes": 394,
           "comments": 0,
-          "shares": 68,
-          "followersGained": 413,
-          "interactionsChangePct": -55.91,
+          "shares": 69,
+          "followersGained": 429,
+          "interactionsChangePct": -54.43,
           "weeklyImpressions": [
             60070,
             51731,
@@ -2660,11 +2660,11 @@ window.RRSS = {
             17273
           ]
         },
-        "totalImpressionsChangePct": -35.36,
-        "totalReachChangePct": -28.97
+        "totalImpressionsChangePct": -34.32,
+        "totalReachChangePct": -28.04
       },
       "metricsNote": null,
-      "diagnosis": "Alcance total 160.639 (−29,0% frente a octubre): Facebook 49.554 (−37,0%) e Instagram 111.085 (−24,7%). Publicó 6 veces en Facebook y 6 en Instagram (en octubre, 8 y 8). Interacciones 499 (octubre 1.131, −55,9%); tasa de interacción en Instagram 0,40% (octubre 0,69%); comentarios en Instagram 0 y en Facebook 0. Seguidores ganados 436 (octubre 657). Alcance por semana (2–8, 9–15, 16–22 y 23–29 nov): 44.469 → 62.364 → 28.091 → 16.334. Es la caída más fuerte del grupo: sus dos últimas semanas fueron las más bajas del mes y no tuvo ningún comentario en noviembre.",
+      "diagnosis": "Alcance total 162.749 (−28,0% frente a octubre): Facebook 50.752 (−35,5%) e Instagram 111.997 (−24,1%). Publicó 6 veces en Facebook y 6 en Instagram (en octubre, 8 y 8). Interacciones 516 (octubre 1.131, −54,4%); tasa de interacción en Instagram 0,41% (octubre 0,69%); comentarios en Instagram 0 y en Facebook 0. Seguidores ganados 452 (octubre 657). Alcance por semana (2–8, 9–15, 16–22 y 23–29 nov): 44.469 → 62.364 → 28.091 → 16.334. Es la caída más fuerte del grupo: sus dos últimas semanas fueron las más bajas del mes y no tuvo ningún comentario en noviembre.",
       "parrillaCurrent": "https://app.notion.com/p/3f26a11aa4fb80ba8e7ee5da031e8152",
       "parrillaUpcoming": "https://app.notion.com/p/41b6a11aa4fb8069ba9ccd7398bf6943",
       "creatives": [
@@ -3082,15 +3082,15 @@ window.RRSS = {
         "facebook": {
           "account": "Silo Cocina",
           "posts": 8,
-          "impressions": 268132,
-          "impressionsChangePct": -30.61,
-          "reach": 223268,
-          "reachChangePct": -32.94,
-          "likes": 162,
+          "impressions": 275620,
+          "impressionsChangePct": -28.67,
+          "reach": 228909,
+          "reachChangePct": -31.24,
+          "likes": 168,
           "comments": 0,
           "shares": 0,
           "followersGained": 26,
-          "interactionsChangePct": -44.52,
+          "interactionsChangePct": -42.47,
           "weeklyImpressions": [
             73898,
             55666,
@@ -3102,15 +3102,15 @@ window.RRSS = {
         "instagram": {
           "account": "@silo.cocina",
           "posts": 8,
-          "impressions": 154140,
-          "impressionsChangePct": 0.03,
-          "reach": 100561,
-          "reachChangePct": 0.05,
-          "likes": 613,
+          "impressions": 157498,
+          "impressionsChangePct": 2.21,
+          "reach": 102251,
+          "reachChangePct": 1.73,
+          "likes": 625,
           "comments": 7,
-          "shares": 115,
-          "followersGained": 480,
-          "interactionsChangePct": -36.25,
+          "shares": 117,
+          "followersGained": 496,
+          "interactionsChangePct": -35.04,
           "weeklyImpressions": [
             21805,
             29989,
@@ -3119,11 +3119,11 @@ window.RRSS = {
             23576
           ]
         },
-        "totalImpressionsChangePct": -21.88,
-        "totalReachChangePct": -25.29
+        "totalImpressionsChangePct": -19.87,
+        "totalReachChangePct": -23.6
       },
       "metricsNote": null,
-      "diagnosis": "Alcance total 323.829 (−25,3% frente a octubre): Facebook 223.268 (−32,9%) e Instagram 100.561 (+0,1%). Publicó 8 veces en Facebook y 8 en Instagram (en octubre, 8 y 8). Interacciones 897 (octubre 1.445, −37,9%); tasa de interacción en Instagram 0,73% (octubre 1,15%); comentarios en Instagram 7 y en Facebook 0. Seguidores ganados 506 (octubre 708). Alcance por semana (2–8, 9–15, 16–22 y 23–29 nov): 66.674 → 120.198 → 63.955 → 58.710. Instagram se sostuvo igual que en octubre; la caída es de Facebook. Su mejor semana fue la del 9 al 15 nov.",
+      "diagnosis": "Alcance total 331.160 (−23,6% frente a octubre): Facebook 228.909 (−31,2%) e Instagram 102.251 (+1,7%). Publicó 8 veces en Facebook y 8 en Instagram (en octubre, 8 y 8). Interacciones 917 (octubre 1.445, −36,5%); tasa de interacción en Instagram 0,73% (octubre 1,15%); comentarios en Instagram 7 y en Facebook 0. Seguidores ganados 522 (octubre 708). Alcance por semana (2–8, 9–15, 16–22 y 23–29 nov): 66.674 → 120.198 → 63.955 → 58.710. Instagram se sostuvo igual que en octubre; la caída es de Facebook. Su mejor semana fue la del 9 al 15 nov.",
       "parrillaCurrent": "https://app.notion.com/p/3f26a11aa4fb80228363f39a5ac917cd",
       "parrillaUpcoming": "https://app.notion.com/p/41b6a11aa4fb8026b996d1ea8012898e",
       "creatives": [
@@ -3780,15 +3780,15 @@ window.RRSS = {
         "facebook": {
           "account": "Sastra Longevity Club",
           "posts": 7,
-          "impressions": 276606,
-          "impressionsChangePct": -4.81,
-          "reach": 250824,
-          "reachChangePct": 0.14,
-          "likes": 80,
+          "impressions": 287002,
+          "impressionsChangePct": -1.23,
+          "reach": 260334,
+          "reachChangePct": 3.94,
+          "likes": 85,
           "comments": 0,
           "shares": 0,
           "followersGained": 25,
-          "interactionsChangePct": -20.79,
+          "interactionsChangePct": -15.84,
           "weeklyImpressions": [
             82854,
             59681,
@@ -3800,15 +3800,15 @@ window.RRSS = {
         "instagram": {
           "account": "@sastra.longclub",
           "posts": 7,
-          "impressions": 16645,
-          "impressionsChangePct": -46.66,
-          "reach": 17911,
-          "reachChangePct": 14.13,
-          "likes": 204,
+          "impressions": 17369,
+          "impressionsChangePct": -44.34,
+          "reach": 18525,
+          "reachChangePct": 18.05,
+          "likes": 208,
           "comments": 2,
           "shares": 27,
-          "followersGained": 122,
-          "interactionsChangePct": -38.03,
+          "followersGained": 123,
+          "interactionsChangePct": -36.97,
           "weeklyImpressions": [
             3639,
             4713,
@@ -3817,11 +3817,11 @@ window.RRSS = {
             4586
           ]
         },
-        "totalImpressionsChangePct": -8.87,
-        "totalReachChangePct": 0.97
+        "totalImpressionsChangePct": -5.41,
+        "totalReachChangePct": 4.77
       },
       "metricsNote": null,
-      "diagnosis": "Alcance total 268.735 (+1,0% frente a octubre): Facebook 250.824 (+0,1%) e Instagram 17.911 (+14,1%). Publicó 7 veces en Facebook y 7 en Instagram (en octubre, 5 y 5). Interacciones 313 (octubre 477, −34,4%); tasa de interacción en Instagram 1,30% (octubre 2,40%); comentarios en Instagram 2 y en Facebook 0. Seguidores ganados 147 (octubre 317). Alcance por semana (2–8, 9–15, 16–22 y 23–29 nov): 56.663 → 63.173 → 63.766 → 69.502. Casi todo su alcance viene de Facebook (250.824 de 268.735); en Instagram llegó a 17.911 cuentas. No publicó en la semana del 16 al 22 nov. Aun así, su alcance semanal subió tres semanas seguidas desde el 9 nov.",
+      "diagnosis": "Alcance total 278.859 (+4,8% frente a octubre): Facebook 260.334 (+3,9%) e Instagram 18.525 (+18,1%). Publicó 7 veces en Facebook y 7 en Instagram (en octubre, 5 y 5). Interacciones 322 (octubre 477, −32,5%); tasa de interacción en Instagram 1,28% (octubre 2,40%); comentarios en Instagram 2 y en Facebook 0. Seguidores ganados 148 (octubre 317). Alcance por semana (2–8, 9–15, 16–22 y 23–29 nov): 56.663 → 63.173 → 63.766 → 69.502. Casi todo su alcance viene de Facebook (260.334 de 278.859); en Instagram llegó a 18.525 cuentas. No publicó en la semana del 16 al 22 nov. Aun así, su alcance semanal subió tres semanas seguidas desde el 9 nov.",
       "parrillaCurrent": "https://app.notion.com/p/3f16a11aa4fb80d18a3ac2856e2dacb8",
       "parrillaUpcoming": "https://app.notion.com/p/4176a11aa4fb80aeb08be3f90aa5dfba",
       "creatives": [

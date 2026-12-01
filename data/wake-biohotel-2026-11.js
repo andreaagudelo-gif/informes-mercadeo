@@ -251,31 +251,31 @@ window.REPORTS["wake-biohotel/2026-11"] = {
      "label": "Seguidores",
      "display": "17.476",
      "delta": "+180 vs. oct. (17.296, corte 9 nov) · neto 3–30 nov +234",
-     "note": "Meta Business Suite · total al 30 nov. Neto 3–30 nov = 413 nuevos − 179 que dejaron de seguir (28 días, no incluye 1–2 nov). HighLevel: +413 ganados en noviembre (no resta bajas)",
+     "note": "Meta Business Suite · total al 30 nov. Neto 3–30 nov = 413 nuevos − 179 que dejaron de seguir (28 días, no incluye 1–2 nov). HighLevel: +429 ganados en noviembre (no resta bajas)",
      "trend": "up"
     },
     {
      "label": "Alcance",
-     "display": "111.085",
-     "delta": "−24,7% vs. octubre (147.453)",
+     "display": "111.997",
+     "delta": "−24,0% vs. octubre (147.453)",
      "trend": "down"
     },
     {
      "label": "Impresiones",
-     "display": "172.998",
-     "delta": "−33,6% vs. octubre (260.527)",
+     "display": "175.312",
+     "delta": "−32,7% vs. octubre (260.527)",
      "note": "HighLevel",
      "trend": "down"
     },
     {
      "label": "Interacciones",
-     "display": "448",
-     "delta": "−55,9% vs. octubre (1.016)",
+     "display": "463",
+     "delta": "−54,4% vs. octubre (1.016)",
      "trend": "down"
     },
     {
      "label": "Engagement rate",
-     "display": "0,40%",
+     "display": "0,41%",
      "delta": "Oct. 0,69%",
      "note": "Interacciones / alcance"
     }
@@ -300,14 +300,14 @@ window.REPORTS["wake-biohotel/2026-11"] = {
     },
     {
      "label": "Alcance",
-     "display": "49.554",
-     "delta": "−37,0% vs. octubre (78.707)",
+     "display": "50.752",
+     "delta": "−35,5% vs. octubre (78.707)",
      "trend": "down"
     },
     {
      "label": "Impresiones",
-     "display": "64.530",
-     "delta": "−39,7% vs. octubre (106.935)",
+     "display": "66.049",
+     "delta": "−38,2% vs. octubre (106.935)",
      "note": "HighLevel Social Planner",
      "trend": "down"
     }

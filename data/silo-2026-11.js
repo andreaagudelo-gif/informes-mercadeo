@@ -78,7 +78,7 @@ window.REPORTS["silo/2026-11"] = {
    "label": "Seguidores Instagram",
    "display": "10.808",
    "delta": "+308 vs. oct. (10.500, corte 9 nov)",
-   "note": "@silo.cocina · Business Suite al 30 nov · neto 3–30 nov +383 · HighLevel +480 ganados",
+   "note": "@silo.cocina · Business Suite al 30 nov · neto 3–30 nov +383 · HighLevel +496 ganados",
    "trend": "up"
   }
  ],
@@ -273,26 +273,26 @@ window.REPORTS["silo/2026-11"] = {
      "label": "Seguidores",
      "display": "10.808",
      "delta": "+308 vs. oct. (10.500, corte 9 nov) · neto 3–30 nov +383",
-     "note": "Meta Business Suite · total al 30 nov. Neto 3–30 nov = 504 nuevos − 121 que dejaron de seguir (28 días, no incluye 1–2 nov). HighLevel: +480 ganados en noviembre (no resta bajas)",
+     "note": "Meta Business Suite · total al 30 nov. Neto 3–30 nov = 504 nuevos − 121 que dejaron de seguir (28 días, no incluye 1–2 nov). HighLevel: +496 ganados en noviembre (no resta bajas)",
      "trend": "up"
     },
     {
      "label": "Alcance",
-     "display": "100.561",
-     "delta": "+0,0% vs. octubre (100.512)",
+     "display": "102.251",
+     "delta": "+1,7% vs. octubre (100.512)",
      "trend": "up"
     },
     {
      "label": "Impresiones",
-     "display": "154.140",
-     "delta": "+0,0% vs. octubre (154.093)",
+     "display": "157.498",
+     "delta": "+2,2% vs. octubre (154.093)",
      "note": "HighLevel",
      "trend": "up"
     },
     {
      "label": "Interacciones",
-     "display": "735",
-     "delta": "−36,3% vs. octubre (1.153)",
+     "display": "749",
+     "delta": "−35,0% vs. octubre (1.153)",
      "trend": "down"
     },
     {
@@ -322,14 +322,14 @@ window.REPORTS["silo/2026-11"] = {
     },
     {
      "label": "Alcance",
-     "display": "223.268",
-     "delta": "−32,9% vs. octubre (332.930)",
+     "display": "228.909",
+     "delta": "−31,2% vs. octubre (332.930)",
      "trend": "down"
     },
     {
      "label": "Impresiones",
-     "display": "268.132",
-     "delta": "−30,6% vs. octubre (386.421)",
+     "display": "275.620",
+     "delta": "−28,7% vs. octubre (386.421)",
      "note": "HighLevel Social Planner",
      "trend": "down"
     }

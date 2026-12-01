@@ -77,7 +77,7 @@ window.REPORTS["boro/2026-11"] = {
    "label": "Seguidores Instagram",
    "display": "11.778",
    "delta": "+1.040 vs. oct. (10.738, corte 9 nov)",
-   "note": "@boro.medellin · Business Suite al 30 nov · neto 3–30 nov +1.381 · HighLevel +1.465 ganados",
+   "note": "@boro.medellin · Business Suite al 30 nov · neto 3–30 nov +1.381 · HighLevel +1.552 ganados",
    "trend": "up"
   }
  ],
@@ -404,31 +404,31 @@ window.REPORTS["boro/2026-11"] = {
      "label": "Seguidores",
      "display": "11.778",
      "delta": "+1.040 vs. oct. (10.738, corte 9 nov) · neto 3–30 nov +1.381",
-     "note": "Meta Business Suite · total al 30 nov. Neto 3–30 nov = 1.535 nuevos − 154 que dejaron de seguir (28 días, no incluye 1–2 nov). HighLevel: +1.465 ganados en noviembre (no resta bajas)",
+     "note": "Meta Business Suite · total al 30 nov. Neto 3–30 nov = 1.535 nuevos − 154 que dejaron de seguir (28 días, no incluye 1–2 nov). HighLevel: +1.552 ganados en noviembre (no resta bajas)",
      "trend": "up"
     },
     {
      "label": "Alcance",
-     "display": "219.363",
-     "delta": "+6,6% vs. octubre (205.781)",
+     "display": "226.095",
+     "delta": "+9,9% vs. octubre (205.781)",
      "trend": "up"
     },
     {
      "label": "Impresiones",
-     "display": "411.983",
-     "delta": "+29,9% vs. octubre (317.058)",
+     "display": "425.910",
+     "delta": "+34,3% vs. octubre (317.058)",
      "note": "HighLevel",
      "trend": "up"
     },
     {
      "label": "Interacciones",
-     "display": "2.993",
-     "delta": "+37,9% vs. octubre (2.170)",
+     "display": "3.286",
+     "delta": "+51,4% vs. octubre (2.170)",
      "trend": "up"
     },
     {
      "label": "Engagement rate",
-     "display": "1,36%",
+     "display": "1,45%",
      "delta": "Oct. 1,05%",
      "note": "Interacciones / alcance"
     }
@@ -446,21 +446,21 @@ window.REPORTS["boro/2026-11"] = {
     },
     {
      "label": "Seguidores ganados en noviembre",
-     "display": "+168",
+     "display": "+173",
      "delta": "Oct. +21",
      "note": "HighLevel Social Planner",
      "trend": "flat"
     },
     {
      "label": "Alcance",
-     "display": "246.702",
-     "delta": "+72,0% vs. octubre (143.427)",
+     "display": "249.579",
+     "delta": "+74,0% vs. octubre (143.427)",
      "trend": "up"
     },
     {
      "label": "Impresiones",
-     "display": "318.368",
-     "delta": "+85,6% vs. octubre (171.546)",
+     "display": "322.240",
+     "delta": "+87,8% vs. octubre (171.546)",
      "note": "HighLevel Social Planner",
      "trend": "up"
     }
@@ -553,7 +553,7 @@ window.REPORTS["boro/2026-11"] = {
   "Brunch de domingo: 60 reservas y 168 personas en 5 domingos.",
   "Eventos en Meta: 266 conversaciones de WhatsApp (oct. 91).",
   "Reservas desde wake.com.co: 40 (oct. 13).",
-  "Instagram @boro.medellin: +1.465 seguidores ganados y 1,36% de engagement."
+  "Instagram @boro.medellin: +1.552 seguidores ganados y 1,45% de engagement."
  ],
  "insights": [
   {

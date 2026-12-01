@@ -76,7 +76,7 @@ window.REPORTS["sastra/2026-11"] = {
   },
   {
    "label": "Engagement Instagram",
-   "display": "1,30%",
+   "display": "1,28%",
    "delta": "Oct. 2,40%",
    "note": "@sastra.longclub · interacciones / alcance",
    "trend": "flat"
@@ -234,31 +234,31 @@ window.REPORTS["sastra/2026-11"] = {
      "label": "Seguidores",
      "display": "4.435",
      "delta": "+37 vs. oct. (4.398, corte 9 nov) · neto 3–30 nov +45",
-     "note": "Meta Business Suite · total al 30 nov. Neto 3–30 nov = 117 nuevos − 72 que dejaron de seguir (28 días, no incluye 1–2 nov). HighLevel: +122 ganados en noviembre (no resta bajas)",
+     "note": "Meta Business Suite · total al 30 nov. Neto 3–30 nov = 117 nuevos − 72 que dejaron de seguir (28 días, no incluye 1–2 nov). HighLevel: +123 ganados en noviembre (no resta bajas)",
      "trend": "up"
     },
     {
      "label": "Alcance",
-     "display": "17.911",
-     "delta": "+14,1% vs. octubre (15.693)",
+     "display": "18.525",
+     "delta": "+18,0% vs. octubre (15.693)",
      "trend": "up"
     },
     {
      "label": "Impresiones",
-     "display": "16.645",
-     "delta": "−46,7% vs. octubre (31.204)",
+     "display": "17.369",
+     "delta": "−44,3% vs. octubre (31.204)",
      "note": "HighLevel",
      "trend": "down"
     },
     {
      "label": "Interacciones",
-     "display": "233",
-     "delta": "−38,0% vs. octubre (376)",
+     "display": "237",
+     "delta": "−37,0% vs. octubre (376)",
      "trend": "down"
     },
     {
      "label": "Engagement rate",
-     "display": "1,30%",
+     "display": "1,28%",
      "delta": "Oct. 2,40%",
      "note": "Interacciones / alcance"
     }
@@ -283,14 +283,14 @@ window.REPORTS["sastra/2026-11"] = {
     },
     {
      "label": "Alcance",
-     "display": "250.824",
-     "delta": "+0,1% vs. octubre (250.471)",
+     "display": "260.334",
+     "delta": "+3,9% vs. octubre (250.471)",
      "trend": "up"
     },
     {
      "label": "Impresiones",
-     "display": "276.606",
-     "delta": "−4,8% vs. octubre (290.583)",
+     "display": "287.002",
+     "delta": "−1,2% vs. octubre (290.583)",
      "note": "HighLevel Social Planner",
      "trend": "down"
     }

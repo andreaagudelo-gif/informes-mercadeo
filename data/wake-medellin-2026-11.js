@@ -260,26 +260,26 @@ window.REPORTS["wake-medellin/2026-11"] = {
      "label": "Seguidores",
      "display": "19.261",
      "delta": "+1.083 vs. oct. (18.178, corte 9 nov) · neto 3–30 nov +1.206",
-     "note": "Meta Business Suite · total al 30 nov. Neto 3–30 nov = 1.457 nuevos − 251 que dejaron de seguir (28 días, no incluye 1–2 nov). HighLevel: +1.379 ganados en noviembre (no resta bajas)",
+     "note": "Meta Business Suite · total al 30 nov. Neto 3–30 nov = 1.457 nuevos − 251 que dejaron de seguir (28 días, no incluye 1–2 nov). HighLevel: +1.454 ganados en noviembre (no resta bajas)",
      "trend": "up"
     },
     {
      "label": "Alcance",
-     "display": "312.816",
-     "delta": "+37,6% vs. octubre (227.309)",
+     "display": "326.927",
+     "delta": "+43,8% vs. octubre (227.309)",
      "trend": "up"
     },
     {
      "label": "Impresiones",
-     "display": "493.988",
-     "delta": "+64,4% vs. octubre (300.410)",
+     "display": "516.714",
+     "delta": "+72,0% vs. octubre (300.410)",
      "note": "HighLevel",
      "trend": "up"
     },
     {
      "label": "Interacciones",
-     "display": "3.191",
-     "delta": "+77,2% vs. octubre (1.801)",
+     "display": "3.344",
+     "delta": "+85,7% vs. octubre (1.801)",
      "trend": "up"
     },
     {
@@ -302,21 +302,21 @@ window.REPORTS["wake-medellin/2026-11"] = {
     },
     {
      "label": "Seguidores ganados en noviembre",
-     "display": "+117",
+     "display": "+121",
      "delta": "Oct. +94",
      "note": "HighLevel Social Planner",
      "trend": "flat"
     },
     {
      "label": "Alcance",
-     "display": "355.555",
-     "delta": "+63,9% vs. octubre (216.980)",
+     "display": "374.175",
+     "delta": "+72,4% vs. octubre (216.980)",
      "trend": "up"
     },
     {
      "label": "Impresiones",
-     "display": "422.077",
-     "delta": "+54,9% vs. octubre (272.499)",
+     "display": "444.033",
+     "delta": "+62,9% vs. octubre (272.499)",
      "note": "HighLevel Social Planner",
      "trend": "up"
     }
@@ -478,7 +478,7 @@ window.REPORTS["wake-medellin/2026-11"] = {
   "Reservas web: 61 (+15,1%) e ingresos de US$47.782 (+22,5%).",
   "Eventos en Meta: eventos_wake_V2 generó 204 conversaciones de WhatsApp (oct. 126).",
   "Campaña nueva Stay Longer para apartamentos en Meta ($519.604).",
-  "Instagram @wake_medellin: +1.379 seguidores ganados y 312.816 de alcance (+37,6%)."
+  "Instagram @wake_medellin: +1.454 seguidores ganados y 326.927 de alcance (+43,8%)."
  ],
  "insights": [
   {
