@@ -390,7 +390,7 @@ window.REPORTS["wake-living/2026-11"] = {
     "unsubs": "13"
    },
    {
-    "image": "",
+    "image": "assets/img/nov26/email-wake-bf.jpg",
     "tag": "Wake · comercial transversal",
     "subject": "Wake Black Friday",
     "date": "19–21 nov (envío escalonado)",
@@ -404,7 +404,7 @@ window.REPORTS["wake-living/2026-11"] = {
     "bounce": "7,9%",
     "bounces": "928",
     "unsubs": "74",
-    "note": "Sin captura: el tablero de HighLevel no trae el enlace del creativo. Resultados del envío total."
+    "note": "Resultados del envío total (HighLevel no los separa por lista)."
    }
   ],
   "footnote": "Apertura y CTR sobre entregados; rebotes sobre enviados. HighLevel, resultados al 1 dic 2026."

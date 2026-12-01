@@ -41,16 +41,16 @@ window.REPORTS["wake-medellin/2026-11"] = {
  "headline": [
   {
    "label": "Inversión en pauta",
-   "display": "$13,77 M",
-   "delta": "+18,2% vs. octubre ($11,65 M)",
-   "note": "COP · Meta $5,51 M + Google $7,52 M + TikTok $741.987",
+   "display": "$13,10 M",
+   "delta": "+12,5% vs. octubre ($11,65 M)",
+   "note": "COP · Meta $5,51 M + Google $6,85 M + TikTok $741.987",
    "trend": "up"
   },
   {
    "label": "ROI",
-   "display": "9,0x",
+   "display": "9,3x",
    "delta": "Octubre con la misma regla: 7,9x",
-   "note": "Ingresos web ($160,34 M) / (pauta + fee Contravía $4,1 M = $17,87 M)",
+   "note": "Ingresos web ($160,34 M) / (pauta + fee Contravía $4,1 M = $17,20 M) · sin fee: 12,2x (oct. 10,7x)",
    "trend": "up"
   },
   {
@@ -128,16 +128,16 @@ window.REPORTS["wake-medellin/2026-11"] = {
   "top": [
    {
     "label": "Inversión pauta Wake",
-    "display": "$13,77 M",
-    "delta": "+18,2% vs. oct. ($11,65 M)",
+    "display": "$13,10 M",
+    "delta": "+12,5% vs. oct. ($11,65 M)",
     "note": "COP · incluye eventos Wake $2,10 M",
     "trend": "up"
    },
    {
     "label": "ROI",
-    "display": "9,0x",
+    "display": "9,3x",
     "delta": "Octubre: 7,9x",
-    "note": "Con TikTok y fee de Contravía",
+    "note": "Con TikTok y fee de Contravía · sin fee: 12,2x (oct. 10,7x)",
     "trend": "up"
    },
    {
@@ -161,8 +161,8 @@ window.REPORTS["wake-medellin/2026-11"] = {
     "data": [
      {
       "label": "Google Ads",
-      "value": 7523495,
-      "display": "$7,52 M"
+      "value": 6854018,
+      "display": "$6,85 M"
      },
      {
       "label": "Meta Ads",
@@ -223,15 +223,15 @@ window.REPORTS["wake-medellin/2026-11"] = {
     "rows": [
      {
       "label": "Inversión",
-      "display": "$7,52 M"
+      "display": "$6,85 M"
      },
      {
       "label": "Sesiones noviembre",
       "display": "21.674"
      }
     ],
-    "delta": "+29,7% inversión · −12,8% sesiones vs. octubre",
-    "note": "Incluye la campaña wkcomer ($669.477)"
+    "delta": "+18,2% inversión · −12,8% sesiones vs. octubre",
+    "note": "No incluye la campaña wkcomer (cuenta Wake Comercios, no Stay; $669.477 fuera del gasto de Medellín)"
    },
    {
     "name": "Meta Ads",
@@ -249,7 +249,7 @@ window.REPORTS["wake-medellin/2026-11"] = {
     "note": "Ventas $1,79 M · eventos_wake_V2 $2,10 M (204 conversaciones) · stay longer (nueva) $519.604 · aptos $321.789 · perfil $286.620 · trafico_all $488.094"
    }
   ],
-  "roiNote": "ROI = ingresos web ($160,34 M COP) / (Meta + Google + TikTok + fee de Contravía $4,1 M = $17,87 M). Octubre con la misma regla y la misma fuente: 7,9x; el fee es el valor acordado (sin factura de noviembre)."
+  "roiNote": "ROI = ingresos web ($160,34 M COP) / (Meta + Google + TikTok + fee de Contravía $4,1 M = $17,20 M). Sin fee: 12,2x (oct. 10,7x). Octubre con la misma regla y la misma fuente: 7,9x; el fee es el valor acordado (sin factura de noviembre). Google no incluye la campaña wkcomer de la cuenta Wake Comercios."
  },
  "social": {
   "instagram": {
@@ -415,7 +415,7 @@ window.REPORTS["wake-medellin/2026-11"] = {
     "note": "Reenvío del 18 nov: 936 enviados, 214 entregados, 16,4% de apertura y CTR 1,40%. La entrega baja por rebotes de la base."
    },
    {
-    "image": "",
+    "image": "assets/img/nov26/email-wake-bf.jpg",
     "tag": "Wake · comercial transversal",
     "subject": "Wake Black Friday",
     "date": "19–21 nov (envío escalonado)",
@@ -429,7 +429,7 @@ window.REPORTS["wake-medellin/2026-11"] = {
     "bounce": "7,9%",
     "bounces": "928",
     "unsubs": "74",
-    "note": "Sin captura: el tablero de HighLevel no trae el enlace del creativo. Resultados del envío total."
+    "note": "Resultados del envío total (HighLevel no los separa por lista)."
    }
   ],
   "footnote": "Apertura y CTR sobre entregados; rebotes sobre enviados. HighLevel, resultados al 1 dic 2026."
@@ -466,7 +466,7 @@ window.REPORTS["wake-medellin/2026-11"] = {
    "tag": "A potenciar",
    "learning": {
     "title": "Más venta web con menos sesiones",
-    "text": "Con 120.894 sesiones (−6,6%), las reservas web subieron a 61 y el ROI a 9,0x con fee (oct. 7,9x)."
+    "text": "Con 120.894 sesiones (−6,6%), las reservas web subieron a 61 y el ROI a 9,3x con fee (oct. 7,9x)."
    },
    "action": {
     "title": "Escalar lo que convierte",
@@ -491,9 +491,7 @@ window.REPORTS["wake-medellin/2026-11"] = {
   "Seguidores de Instagram al corte exacto del 30 nov (hay total en vivo al 1 dic) y seguidores totales de Facebook.",
   "Google, Tripadvisor, Booking y Expedia.",
   "Contactos asociados en HighLevel.",
-  "Confirmar con RRSS las visualizaciones de TikTok orgánico (495.900 en la planilla vs. 7.600 en octubre).",
-  "Influencers: enlaces y métricas de las 3 publicaciones que salen en blanco (Jessica Delgado, Roxana García, Juan Nieto).",
-  "Campaña de Google wkcomer ($669.477) dentro de Wake Medellín: confirmar a qué marca corresponde."
+  "Influencers: enlaces y métricas de las 3 publicaciones que salen en blanco (Jessica Delgado, Roxana García, Juan Nieto)."
  ],
- "sources": "GA4 Wake Medellín (oct+nov, misma consulta; octubre reproduce lo publicado) e inversión Google Ads vía GA4 advertiserAdCost (serie diaria 1–30 nov) · Meta Ads API v21, insights por conjunto 1–30 nov y 1–31 oct (consulta 1 dic, mismo reparto por nombre de campaña y conjunto que octubre) · Opera Cloud por API OHIP, canal Web directa SynXis, reservas creadas en el mes sin canceladas · Fee Contravía $4.100.000 (valor acordado) · Instagram @wake_medellin: Meta Graph API, 1 dic 12:01 p. m. · TikTok Ads: API TikTok for Business por campaña, 1–30 nov y 1–31 oct (consulta 1 dic) · Instagram y Facebook: HighLevel Social Planner (corte 30 nov 4:24 p. m.) · TikTok orgánico: planilla RRSS “WAKE METRICAS REDES GENERAL” · Email: HighLevel, estadísticas por campaña (1 dic) · Influencers: Canva de menciones DAHXKSK2-Ss (solo lo que está en el Canva) · Google: calificación pública vista el 1 dic · TRM promedio noviembre $3.355,76 (octubre $3.199), datos.gov.co."
+ "sources": "GA4 Wake Medellín (oct+nov, misma consulta; octubre reproduce lo publicado) e inversión Google Ads vía GA4 advertiserAdCost (serie diaria 1–30 nov) (sin la campaña wkcomer de la cuenta Wake Comercios, $669.477, confirmado por Andre el 1 dic) · Meta Ads API v21, insights por conjunto 1–30 nov y 1–31 oct (consulta 1 dic, mismo reparto por nombre de campaña y conjunto que octubre) · Opera Cloud por API OHIP, canal Web directa SynXis, reservas creadas en el mes sin canceladas · Fee Contravía $4.100.000 (valor acordado) · Instagram @wake_medellin: Meta Graph API, 1 dic 12:01 p. m. · TikTok orgánico Medellín: 495.900 visualizaciones, cifra confirmada por Andre el 1 dic · TikTok Ads: API TikTok for Business por campaña, 1–30 nov y 1–31 oct (consulta 1 dic) · Instagram y Facebook: HighLevel Social Planner (corte 30 nov 4:24 p. m.) · TikTok orgánico: planilla RRSS “WAKE METRICAS REDES GENERAL” · Email: HighLevel, estadísticas por campaña (1 dic) · Influencers: Canva de menciones DAHXKSK2-Ss (solo lo que está en el Canva) · Google: calificación pública vista el 1 dic · TRM promedio noviembre $3.355,76 (octubre $3.199), datos.gov.co."
 };

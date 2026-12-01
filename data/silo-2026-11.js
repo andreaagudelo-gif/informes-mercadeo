@@ -354,7 +354,7 @@ window.REPORTS["silo/2026-11"] = {
   ],
   "emails": [
    {
-    "image": "",
+    "image": "assets/img/nov26/email-silo-noche.jpg",
     "tag": "Experiencia",
     "subject": "Cuando cae la noche",
     "date": "19 nov",
@@ -367,8 +367,7 @@ window.REPORTS["silo/2026-11"] = {
     "clicks": "4",
     "bounce": "13,2%",
     "bounces": "122",
-    "unsubs": "5",
-    "note": "Sin captura: el tablero de HighLevel no trae el enlace del creativo."
+    "unsubs": "5"
    }
   ],
   "footnote": "Apertura y CTR sobre entregados; rebotes sobre enviados. HighLevel, resultados al 1 dic 2026."
@@ -439,8 +438,7 @@ window.REPORTS["silo/2026-11"] = {
  "pending": [
   "Google Local Store: visitas al local, impresiones y clics (solo en la interfaz de Google Ads).",
   "Seguidores totales de Instagram y Facebook al 30 nov.",
-  "Tripadvisor.",
-  "Captura del email Cuando cae la noche."
+  "Tripadvisor."
  ],
  "sources": "Meta Ads API v21, insights por conjunto 1–30 nov y 1–31 oct (consulta 1 dic, mismo reparto por nombre de campaña y conjunto que octubre), cuentas Wake BioHotel (campañas y conjuntos Silo) · TikTok Ads API (oct. y nov.) · Google Local Store: costo vía GA4 advertiserAdCost · TikTok Ads: API TikTok for Business por campaña, 1–30 nov y 1–31 oct (consulta 1 dic) · Instagram y Facebook: HighLevel Social Planner (corte 30 nov 4:24 p. m.) · TikTok orgánico: planilla RRSS “WAKE METRICAS REDES GENERAL” · Email: HighLevel, estadísticas por campaña (1 dic) · Influencers: Canva de menciones DAHXKSK2-Ss (solo lo que está en el Canva) · Google: calificación pública vista el 1 dic · TRM promedio noviembre $3.355,76 (octubre $3.199), datos.gov.co."
 };
