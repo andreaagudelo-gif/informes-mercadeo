@@ -34,9 +34,9 @@ window.REPORTS["wake-living/2026-11"] = {
  "month": "Noviembre 2026",
  "period": "1 al 30 de noviembre de 2026 · comparado con octubre",
  "titles": {
-  "web": "Venta directa <em>en curso</em>"
+  "web": "Venta <em>directa</em>"
  },
- "intro": "Reservas e ingresos web = lo reservado en Cloudbeds (fuente “Sitio web o motor de reservas”, sin canceladas). En esta vista previa Cloudbeds llega solo hasta las reservas creadas el 25 nov: esas cifras y el ROI son parciales.",
+ "intro": "Reservas e ingresos web = lo reservado en noviembre en Cloudbeds (fuente “Sitio web o motor de reservas”, sin canceladas), aunque la estadía sea después. La participación del canal web (check-ins de noviembre) sigue pendiente.",
  "headline": [
   {
    "label": "Inversión en pauta",
@@ -46,25 +46,25 @@ window.REPORTS["wake-living/2026-11"] = {
    "trend": "down"
   },
   {
-   "label": "ROI (parcial)",
-   "display": "21,8x",
-   "delta": "Octubre (mes completo): 36,2x",
-   "note": "Ingresos web al 25 nov / inversión del mes completo · sin fee · se recalcula con Cloudbeds completo",
-   "trend": "flat"
+   "label": "ROI",
+   "display": "29,6x",
+   "delta": "Octubre: 36,2x",
+   "note": "Ingresos sitio web / inversión total de pauta · sin fee",
+   "trend": "down"
   },
   {
-   "label": "Ingresos sitio web (parcial)",
-   "display": "US$52.265",
-   "delta": "Reservas creadas del 1 al 25 nov · oct. completo US$91.132",
-   "note": "≈ $175,39 M COP (TRM promedio $3.355,76) · Cloudbeds",
-   "trend": "flat"
+   "label": "Ingresos sitio web",
+   "display": "US$70.920",
+   "delta": "−22,2% vs. octubre (US$91.132)",
+   "note": "≈ $237,99 M COP (TRM promedio $3.355,76) · Cloudbeds",
+   "trend": "down"
   },
   {
-   "label": "Reservas sitio web (parcial)",
-   "display": "49",
-   "delta": "1 al 25 nov · oct. completo 87",
+   "label": "Reservas sitio web",
+   "display": "75",
+   "delta": "−13,8% vs. octubre (87)",
    "note": "Cloudbeds · “Sitio web o motor de reservas”",
-   "trend": "flat"
+   "trend": "down"
   },
   {
    "label": "Sesiones totales",
@@ -84,22 +84,28 @@ window.REPORTS["wake-living/2026-11"] = {
  "web": {
   "items": [
    {
-    "label": "Reservas sitio web (parcial)",
-    "display": "49",
-    "delta": "1–25 nov · oct. completo 87",
-    "trend": "flat"
+    "label": "Reservas sitio web",
+    "display": "75",
+    "delta": "−13,8% vs. oct. (87)",
+    "trend": "down"
    },
    {
-    "label": "Ingresos sitio web (parcial)",
-    "display": "US$52.265",
-    "delta": "1–25 nov · ≈ $175,39 M COP",
-    "trend": "flat"
+    "label": "Ingresos sitio web",
+    "display": "US$70.920",
+    "delta": "−22,2% vs. oct. (US$91.132) · ≈ $237,99 M COP",
+    "trend": "down"
    },
    {
     "label": "Participación canal web",
     "display": "PENDIENTE",
-    "note": "Se calcula con los check-ins del mes en Cloudbeds (export completo por bajar)",
+    "note": "Se calcula con los check-ins del mes en Cloudbeds (hace falta un export por fecha de llegada)",
     "trend": "flat"
+   },
+   {
+    "label": "Noches vendidas",
+    "display": "278",
+    "delta": "−18,5% vs. oct. (341) · canal web",
+    "trend": "down"
    },
    {
     "label": "Sesiones totales",
@@ -120,7 +126,7 @@ window.REPORTS["wake-living/2026-11"] = {
     "trend": "flat"
    }
   ],
-  "note": "Ticket promedio web (parcial): US$1.067 por reserva (oct. US$1.047). Cloudbeds: exports del 23 nov y del 26 nov unidos por número de reserva."
+  "note": "Ticket promedio web: US$946 por reserva (oct. US$1.047). Cloudbeds: reservas creadas del 1 al 30 nov, fuente “Sitio web o motor de reservas”, sin canceladas."
  },
  "ads": {
   "intro": "Google y Meta Ads · noviembre vs. octubre · cuenta Meta de Wake Living (DRIM no se suma).",
@@ -133,11 +139,11 @@ window.REPORTS["wake-living/2026-11"] = {
     "trend": "down"
    },
    {
-    "label": "ROI (parcial)",
-    "display": "21,8x",
+    "label": "ROI",
+    "display": "29,6x",
     "delta": "Octubre: 36,2x",
-    "note": "Ingresos web al 25 nov / inversión del mes · sin fee",
-    "trend": "flat"
+    "note": "Ingresos sitio web / inversión del mes · sin fee",
+    "trend": "down"
    },
    {
     "label": "Sesiones desde pauta",
@@ -216,7 +222,7 @@ window.REPORTS["wake-living/2026-11"] = {
     "note": "AON $693.882 · Bodas $493.904 · perfil general $295.170 · nuevas: Long Stay web $316.478, Long Stay WhatsApp $271.187 (55 conversaciones) y Black Friday $338.651. No incluye la cuenta DRIM."
    }
   ],
-  "roiNote": "ROI = ingresos del sitio web en COP / inversión total en pauta ($8,03 M). Sin fee de agencia. En esta vista previa los ingresos van al 25 nov ($175,39 M): el ROI final se calcula con Cloudbeds del mes completo. Octubre: 36,2x."
+  "roiNote": "ROI = ingresos del sitio web en COP ($237,99 M) / inversión total en pauta ($8,03 M). Sin fee de agencia. Octubre, con la misma regla: 36,2x."
  },
  "social": {
   "instagram": {
@@ -430,7 +436,7 @@ window.REPORTS["wake-living/2026-11"] = {
  },
  "milestones": [
   "Campañas nuevas en Meta: Long Stay (web y WhatsApp) y Black Friday, con 55 conversaciones de WhatsApp de Long Stay.",
-  "Reservas web al 25 nov: 49 por US$52.265.",
+  "Reservas web: 75 por US$70.920 (oct. 87 por US$91.132).",
   "Email Good Living (14 nov) a 7.907 contactos entregados.",
   "Visita de Camila Wills (38,3k): carrusel con 156 me gusta."
  ],
@@ -439,12 +445,12 @@ window.REPORTS["wake-living/2026-11"] = {
    "n": "01",
    "tag": "Oportunidad de mejora",
    "learning": {
-    "title": "Cerrar el mes en Cloudbeds",
-    "text": "Con las reservas hasta el 25 nov, Living lleva 49 reservas web y US$52.265; el ROI parcial es 21,8x (oct. 36,2x con el mes completo)."
+    "title": "La venta web cedió frente a octubre",
+    "text": "El sitio quedó en 75 reservas y US$70.920 (−13,8% y −22,2% vs. octubre). El ROI pasó de 36,2x a 29,6x, con una inversión casi igual ($8,03 M vs. $8,04 M)."
    },
    "action": {
-    "title": "Bajar el export completo",
-    "text": "Descargar de Cloudbeds las reservas del 1 al 30 nov para cerrar reservas, ingresos, participación del canal web y ROI antes del envío a aprobación."
+    "title": "Mirar el embudo de noviembre",
+    "text": "Revisar con Contravía las campañas nuevas (Long Stay y Black Friday) frente a AON, y completar la participación del canal web con los check-ins de Cloudbeds."
    }
   },
   {
@@ -461,11 +467,10 @@ window.REPORTS["wake-living/2026-11"] = {
   }
  ],
  "pending": [
-  "Cloudbeds: reservas web creadas del 26 al 30 nov (la vista previa llega al 25 nov). Al llegar se recalculan reservas, ingresos y ROI.",
   "Participación del canal web (check-ins de noviembre en Cloudbeds).",
   "Seguidores totales de Instagram y Facebook al 30 nov.",
   "Contactos asociados en HighLevel.",
   "Tripadvisor, Booking y Expedia."
  ],
- "sources": "GA4 Wake Living (oct+nov, misma consulta) e inversión Google Ads vía GA4 advertiserAdCost (serie diaria 1–30 nov) · Meta Ads API v21, insights por conjunto 1–30 nov y 1–31 oct (consulta 1 dic, mismo reparto por nombre de campaña y conjunto que octubre), cuenta Wake Living (DRIM no se suma) · Cloudbeds: exports del 23 nov (1–23 nov) y 26 nov (18–25 nov), fuente “Sitio web o motor de reservas”, sin canceladas · TikTok Ads: API TikTok for Business por campaña, 1–30 nov y 1–31 oct (consulta 1 dic) · Instagram y Facebook: HighLevel Social Planner (corte 30 nov 4:24 p. m.) · TikTok orgánico: planilla RRSS “WAKE METRICAS REDES GENERAL” · Email: HighLevel, estadísticas por campaña (1 dic) · Influencers: Canva de menciones DAHXKSK2-Ss (solo lo que está en el Canva) · Google: calificación pública vista el 1 dic · TRM promedio noviembre $3.355,76 (octubre $3.199), datos.gov.co."
+ "sources": "GA4 Wake Living (oct+nov, misma consulta) e inversión Google Ads vía GA4 advertiserAdCost (serie diaria 1–30 nov) · Meta Ads API v21, insights por conjunto 1–30 nov y 1–31 oct (consulta 1 dic, mismo reparto por nombre de campaña y conjunto que octubre), cuenta Wake Living (DRIM no se suma) · Cloudbeds: listado de reservas creadas el 1–30 nov (export 1 dic 2026 1:35 p. m.), fuente “Sitio web o motor de reservas”, sin canceladas; octubre: mismas reglas, cifras publicadas (exports del 3/11/2026) · TikTok Ads: API TikTok for Business por campaña, 1–30 nov y 1–31 oct (consulta 1 dic) · Instagram y Facebook: HighLevel Social Planner (corte 30 nov 4:24 p. m.) · TikTok orgánico: planilla RRSS “WAKE METRICAS REDES GENERAL” · Email: HighLevel, estadísticas por campaña (1 dic) · Influencers: Canva de menciones DAHXKSK2-Ss (solo lo que está en el Canva) · Google: calificación pública vista el 1 dic · TRM promedio noviembre $3.355,76 (octubre $3.199), datos.gov.co."
 };

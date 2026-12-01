@@ -32,24 +32,24 @@ window.REPORTS["boro/2026-11"] = {
  },
  "brand": "Boro",
  "month": "Noviembre 2026",
- "period": "1 al 30 de noviembre de 2026 · comparado con octubre · reservas con visita del 1 al 26 nov",
+ "period": "1 al 30 de noviembre de 2026 · comparado con octubre · reservas con visita del 1 al 30 nov",
  "titles": {
   "reputation": "Lo que dicen <em>los comensales</em>"
  },
- "intro": "Reservas de Mesa 24/7 por fecha de visita. El export llega al 26 nov: noviembre se compara con el 1 al 26 de octubre del mismo export.",
+ "intro": "Reservas de Mesa 24/7 por fecha de visita del 1 al 30 de noviembre, comparadas con el 1 al 31 de octubre.",
  "headline": [
   {
-   "label": "Reservas del 1 al 26 nov",
-   "display": "234",
-   "delta": "+3,5% vs. 1–26 oct (226)",
-   "note": "699 personas · mes completo de octubre: 273",
+   "label": "Reservas del mes",
+   "display": "287",
+   "delta": "+5,1% vs. octubre (273)",
+   "note": "Mesa 24/7 · 838 personas",
    "trend": "up"
   },
   {
    "label": "Reservas finalizadas",
-   "display": "194",
-   "delta": "+26,8% vs. 1–26 oct (153)",
-   "note": "590 personas · 83% del total",
+   "display": "235",
+   "delta": "+21,1% vs. octubre (194)",
+   "note": "692 personas · 82% del total",
    "trend": "up"
   },
   {
@@ -61,9 +61,9 @@ window.REPORTS["boro/2026-11"] = {
   },
   {
    "label": "Reservas del brunch",
-   "display": "50",
-   "delta": "4 domingos (1, 8, 15 y 22 nov) · oct.: 26 en 1 domingo",
-   "note": "139 personas · 34 finalizadas",
+   "display": "60",
+   "delta": "5 domingos (1, 8, 15, 22 y 29 nov) · oct.: 26 en 1 domingo",
+   "note": "168 personas · 43 finalizadas",
    "trend": "up"
   },
   {
@@ -86,103 +86,103 @@ window.REPORTS["boro/2026-11"] = {
    "after": "web",
    "eyebrow": "Reservas",
    "title": "La mesa, <em>por canal</em>",
-   "intro": "Mesa 24/7 · reservas con fecha de visita del 1 al 26 de noviembre (export del 26 nov, 8:55 p. m.).",
+   "intro": "Mesa 24/7 · reservas con fecha de visita del 1 al 30 de noviembre (export del 1 dic, 6:25 p. m.).",
    "items": [
     {
-     "label": "Reservas 1–26 nov",
-     "display": "234",
-     "delta": "+3,5% vs. 1–26 oct (226)",
-     "note": "699 personas",
+     "label": "Reservas del mes",
+     "display": "287",
+     "delta": "+5,1% vs. octubre (273)",
+     "note": "838 personas",
      "trend": "up"
     },
     {
      "label": "Finalizadas",
-     "display": "194",
-     "note": "590 personas · 83% del total"
+     "display": "235",
+     "note": "692 personas · 82% del total"
     },
     {
      "label": "Canceladas / no show",
-     "display": "22 · 11",
-     "note": "7 sin cerrar en el sistema (oct.: 38)"
+     "display": "28 · 13",
+     "note": "11 sin cerrar en el sistema (oct.: 38)"
     },
     {
      "label": "Desde Instagram",
-     "display": "42",
-     "note": "36 finalizadas · 119 personas"
+     "display": "46",
+     "note": "40 finalizadas · 129 personas"
     },
     {
      "label": "Desde wake.com.co",
-     "display": "29",
-     "delta": "Oct. completo: 13",
-     "note": "24 finalizadas",
+     "display": "40",
+     "delta": "Oct.: 13",
+     "note": "32 finalizadas",
      "trend": "up"
     },
     {
      "label": "Widget de reservas",
-     "display": "86",
+     "display": "107",
      "note": "Instagram, wake.com.co, Google, Mesa 24/7 y otros"
     }
    ],
    "charts": [
     {
-     "title": "Reservas por canal · <em>total 234</em>",
+     "title": "Reservas por canal · <em>total 287</em>",
      "single": true,
      "data": [
       {
        "label": "Widget de reservas",
-       "value": 86,
-       "display": "86"
+       "value": 107,
+       "display": "107"
       },
       {
        "label": "Sala de espera",
-       "value": 75,
-       "display": "75"
+       "value": 94,
+       "display": "94"
       },
       {
        "label": "Teléfono",
-       "value": 64,
-       "display": "64"
+       "value": 76,
+       "display": "76"
       },
       {
        "label": "Walk-in",
-       "value": 9,
-       "display": "9"
+       "value": 10,
+       "display": "10"
       }
      ]
     },
     {
-     "title": "Detalle del widget · <em>86 reservas</em>",
+     "title": "Detalle del widget · <em>107 reservas</em>",
      "single": true,
      "data": [
       {
        "label": "Instagram",
-       "value": 42,
-       "display": "42"
+       "value": 46,
+       "display": "46"
       },
       {
        "label": "wake.com.co",
-       "value": 29,
-       "display": "29"
+       "value": 40,
+       "display": "40"
       },
       {
        "label": "Otros / sin ref.",
-       "value": 8,
-       "display": "8"
+       "value": 12,
+       "display": "12"
       },
       {
        "label": "Google",
-       "value": 4,
-       "display": "4"
+       "value": 5,
+       "display": "5"
       },
       {
        "label": "Mesa 24/7",
-       "value": 3,
-       "display": "3"
+       "value": 4,
+       "display": "4"
       }
      ]
     }
    ],
-   "note": "Pendiente: reservas con visita del 27 al 30 nov (nuevo export de Mesa 24/7)."
+   "note": "Se cuenta cada canal de Mesa 24/7, walk-ins incluidos (misma regla que el informe de octubre)."
   },
   {
    "after": "ads",
@@ -193,12 +193,12 @@ window.REPORTS["boro/2026-11"] = {
    "items": [
     {
      "label": "Reservas del brunch",
-     "display": "50",
-     "note": "139 personas · 1 nov 12 · 8 nov 8 · 15 nov 11 · 22 nov 19 · el 29 nov (fuera del corte) ya tenía 5 reservas"
+     "display": "60",
+     "note": "168 personas · 1 nov 12 · 8 nov 8 · 15 nov 11 · 22 nov 19 · 29 nov 10"
     },
     {
      "label": "Finalizadas",
-     "display": "34",
+     "display": "43",
      "note": "Mesa 24/7, estado Finalizada"
     },
     {
@@ -440,9 +440,9 @@ window.REPORTS["boro/2026-11"] = {
   ]
  },
  "milestones": [
-  "Brunch de domingo: 50 reservas y 139 personas en 4 domingos.",
+  "Brunch de domingo: 60 reservas y 168 personas en 5 domingos.",
   "Eventos en Meta: 266 conversaciones de WhatsApp (oct. 91).",
-  "Reservas desde wake.com.co: 29 al 26 nov (oct. completo 13).",
+  "Reservas desde wake.com.co: 40 (oct. 13).",
   "Instagram @boro.medellin: +1.465 seguidores ganados y 1,36% de engagement."
  ],
  "insights": [
@@ -451,11 +451,11 @@ window.REPORTS["boro/2026-11"] = {
    "tag": "A potenciar",
    "learning": {
     "title": "El brunch ya tiene público",
-    "text": "En su primer mes completo el brunch sumó 50 reservas y 139 personas; el 22 nov fue el mejor domingo (19 reservas)."
+    "text": "En su primer mes completo el brunch sumó 60 reservas y 168 personas; el 22 nov fue el mejor domingo (19 reservas)."
    },
    "action": {
     "title": "Sostener el brunch en diciembre",
-    "text": "Mantener pauta e Instagram enfocados en el domingo y medir cada brunch en Mesa 24/7, con noviembre como base (12,5 reservas por domingo)."
+    "text": "Mantener pauta e Instagram enfocados en el domingo y medir cada brunch en Mesa 24/7, con noviembre como base (12 reservas por domingo)."
    }
   },
   {
@@ -472,11 +472,10 @@ window.REPORTS["boro/2026-11"] = {
   }
  ],
  "pending": [
-  "Mesa 24/7: reservas con visita del 27 al 30 nov.",
   "Google Local Store: acciones locales y costo por acción (solo en la interfaz de Google Ads).",
   "Seguidores totales de Instagram y Facebook al 30 nov.",
   "Tripadvisor.",
   "Influencers: enlace y métricas de la publicación que sale en blanco (@veroalkalina, sin confirmar)."
  ],
- "sources": "Mesa 24/7, listado de reservas exportado el 26 nov 2026 8:55 p. m. (fecha de visita; octubre del mismo export) · Meta Ads API v21, insights por conjunto 1–30 nov y 1–31 oct (consulta 1 dic, mismo reparto por nombre de campaña y conjunto que octubre), cuenta Wake Medellín, campañas con “boro” · Google Local Store: costo vía GA4 advertiserAdCost · TikTok Ads: API TikTok for Business por campaña, 1–30 nov y 1–31 oct (consulta 1 dic) · Instagram y Facebook: HighLevel Social Planner (corte 30 nov 4:24 p. m.) · TikTok orgánico: planilla RRSS “WAKE METRICAS REDES GENERAL” · Email: HighLevel, estadísticas por campaña (1 dic) · Influencers: Canva de menciones DAHXKSK2-Ss (solo lo que está en el Canva) · Google: calificación pública vista el 1 dic · TRM promedio noviembre $3.355,76 (octubre $3.199), datos.gov.co."
+ "sources": "Mesa 24/7, listado de reservas exportado el 1 dic 2026 6:25 p. m. (fecha de visita 1–30 nov); octubre: mismo criterio, listado exportado el 26 nov 2026 8:55 p. m. · Meta Ads API v21, insights por conjunto 1–30 nov y 1–31 oct (consulta 1 dic, mismo reparto por nombre de campaña y conjunto que octubre), cuenta Wake Medellín, campañas con “boro” · Google Local Store: costo vía GA4 advertiserAdCost · TikTok Ads: API TikTok for Business por campaña, 1–30 nov y 1–31 oct (consulta 1 dic) · Instagram y Facebook: HighLevel Social Planner (corte 30 nov 4:24 p. m.) · TikTok orgánico: planilla RRSS “WAKE METRICAS REDES GENERAL” · Email: HighLevel, estadísticas por campaña (1 dic) · Influencers: Canva de menciones DAHXKSK2-Ss (solo lo que está en el Canva) · Google: calificación pública vista el 1 dic · TRM promedio noviembre $3.355,76 (octubre $3.199), datos.gov.co."
 };
