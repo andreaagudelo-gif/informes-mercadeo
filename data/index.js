@@ -2,7 +2,7 @@
 window.SITE = {
   title: "Stay Group · Informes de Mercadeo",
   /* Cambia este valor al publicar para que los navegadores no usen archivos viejos (también en index.html e informe.html) */
-  version: "20261130-0741",
+  version: "20261201-1500",
   brands: [
     { slug: "wake-biohotel", name: "Wake BioHotel", color: "#616652" },
     { slug: "silo",          name: "Silo",          color: "#A03914" },
@@ -23,5 +23,7 @@ window.SITE = {
   ],
   defaultMonth: "2026-10",
   /* Informes publicados: "marca/mes" */
-  available: ["wake-biohotel/2026-10", "wake-living/2026-10", "wake-medellin/2026-10", "boro/2026-10", "silo/2026-10", "sastra/2026-10"]
+  available: ["wake-biohotel/2026-10", "wake-living/2026-10", "wake-medellin/2026-10", "boro/2026-10", "silo/2026-10", "sastra/2026-10"],
+  /* Vista previa SIN publicar: solo se ve con el enlace directo informe.html?marca=<slug>&mes=2026-11 (la portada sigue en octubre) */
+  preview: ["wake-biohotel/2026-11", "wake-living/2026-11", "wake-medellin/2026-11", "boro/2026-11", "silo/2026-11", "sastra/2026-11"]
 };

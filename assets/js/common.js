@@ -9,7 +9,9 @@
     s[0]=s[0].replace(/\B(?=(\d{3})+(?!\d))/g,".");
     return (v<0?"−":"")+s.join(",");
   };
-  window.isAvailable = function(b,m){return S.available.indexOf(b+"/"+m)>-1;};
+  /* Vista previa: los informes en S.preview solo se ven con enlace directo (?mes=...) y no cambian la portada por defecto */
+  window.isPreview = function(b,m){return S.available.indexOf(b+"/"+m)<0 && (S.preview||[]).indexOf(b+"/"+m)>-1 && Q.get("mes")===m;};
+  window.isAvailable = function(b,m){return S.available.indexOf(b+"/"+m)>-1 || isPreview(b,m);};
   window.reportUrl = function(b,m){return "informe.html?marca="+encodeURIComponent(b)+"&mes="+encodeURIComponent(m||S.defaultMonth);};
   window.currentBrand = Q.get("marca"); window.currentMonth = Q.get("mes") || S.defaultMonth;
 
@@ -22,7 +24,7 @@
       return '<a class="pill'+(x.slug===b && !isRrss?' active':'')+'" href="'+reportUrl(x.slug,m)+'">'+esc(x.name.replace("Wake ",""))+'</a>';
     }).join("")+'<a class="pill'+(isRrss?' active':'')+'" href="rrss.html">RRSS</a>';
     var opts=S.months.map(function(x){
-      var any=S.available.some(function(k){return k.split("/")[1]===x.slug;});
+      var any=S.available.some(function(k){return k.split("/")[1]===x.slug;}) || (x.slug===m && (S.preview||[]).some(function(k){return k.split("/")[1]===m && Q.get("mes")===m;}));
       return '<option value="'+x.slug+'"'+(x.slug===m?' selected':'')+(any?'':' disabled')+'>'+esc(x.label)+(any?'':' · Próximamente')+'</option>';
     }).join("");
     var mob=S.brands.map(function(x){

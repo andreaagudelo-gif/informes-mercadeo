@@ -1,9 +1,10 @@
 (function(){
   var S=window.SITE; renderNav();
-  loadAll(S.available.filter(function(k){return k.split('/')[1]===currentMonth;}), render);
+  var KEYS=S.available.concat(S.preview||[]).filter(function(k){var p=k.split('/');return p[1]===currentMonth && isAvailable(p[0],p[1]);});
+  loadAll(KEYS, render);
   function render(){
   var m=currentMonth, label=(S.months.filter(function(x){return x.slug===m;})[0]||{}).label||m;
-  var first=S.available.filter(function(k){return k.split("/")[1]===m;})[0];
+  var first=KEYS[0];
   function card(slug,i){
     var b=S.brands.filter(function(x){return x.slug===slug;})[0]; if(!b) return "";
     var k=b.slug+"/"+m, rep=window.REPORTS&&window.REPORTS[k], big=i===0?" main":"";

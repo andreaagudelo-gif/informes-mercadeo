@@ -277,3 +277,5 @@ footer .bottom{border-top:1px solid var(--olive-25);margin-top:36px;padding-top:
 /* Portada: segundo botón hacia el tablero RRSS */
 .cover-actions{display:flex;flex-wrap:wrap;gap:12px;align-items:center}
 .btn.ghost{background:transparent;color:var(--ink);border:1px solid var(--olive-25)}
+
+.shot.noimg{display:flex;align-items:center;justify-content:center;min-height:180px;cursor:default;color:var(--muted);font-size:12px;letter-spacing:.08em;text-transform:uppercase;text-align:center;padding:20px}

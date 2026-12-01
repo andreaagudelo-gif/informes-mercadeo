@@ -21,7 +21,7 @@
     if(t.light) st.setProperty("--light",t.light);
   }
   /* ---------- piezas ---------- */
-  function trendOf(it){ if(it.trend) return it.trend; var d=it.delta||""; return /^[−-]/.test(d)?"down":(/^(Igual|Sept\.|Septiembre|Sin )/.test(d)?"flat":"up"); }
+  function trendOf(it){ if(it.trend) return it.trend; var d=it.delta||""; return /^[−-]/.test(d)?"down":(/^(Igual|Sept\.|Septiembre|Oct\.|Octubre|Sin |Pendiente|PENDIENTE)/.test(d)?"flat":"up"); }
   /* Count-up solo si el texto mostrado se puede reconstruir exactamente con el formato animado */
   function val(it,cls){
     var disp=String(it.display), c=cls||"val";
@@ -80,11 +80,11 @@
   }
   function vbar(data,o){
     o=o||{}; var W=CW(),H=210,L=50,B=30,gw=(W-L)/data.length,bw=Math.min(46,gw*.22);
-    var sc=scale(Math.max.apply(null,data.map(function(d){return Math.max(d.oct,d.sep||0);}))), max=sc.max;
-    var s='<svg viewBox="0 0 '+W+' '+(H+B)+'" role="img" aria-label="'+esc(o.aria||"Octubre vs. septiembre")+'">';
+    var sc=scale(Math.max.apply(null,data.map(function(d){return Math.max(d.cur!=null?d.cur:d.oct,(d.prev!=null?d.prev:d.sep)||0);}))), max=sc.max;
+    var s='<svg viewBox="0 0 '+W+' '+(H+B)+'" role="img" aria-label="'+esc(o.aria||((o.labels||["Octubre","Septiembre"]).join(" vs. ")))+'">';
     for(var g=0;g<=sc.n;g++){var y=H-H*g/sc.n; s+='<line x1="'+L+'" x2="'+W+'" y1="'+y+'" y2="'+y+'" style="stroke:var(--olive-25)"/><text x="'+(L-8)+'" y="'+y+'" text-anchor="end" dominant-baseline="middle">'+fmtCO(max*g/sc.n)+'</text>';}
     data.forEach(function(d,i){var cx=L+gw*i+gw/2;
-      [[d.oct,COLS[0],-bw-3,"Octubre"],[d.sep,COLS[2],3,"Septiembre"]].forEach(function(v){
+      [[d.cur!=null?d.cur:d.oct,COLS[0],-bw-3,(o.labels||["Octubre"])[0]],[d.prev!=null?d.prev:d.sep,COLS[2],3,(o.labels||["","Septiembre"])[1]]].forEach(function(v){
         if(v[0]==null) return; var h=Math.max(1,H*v[0]/max);
         s+='<g class="bar bar-y"><rect x="'+(cx+v[2]).toFixed(1)+'" y="'+(H-h).toFixed(1)+'" width="'+bw.toFixed(1)+'" height="'+h.toFixed(1)+'" style="fill:'+v[1]+'"><title>'+esc(d.label+" · "+v[3]+": "+fmtCO(v[0]))+'</title></rect>'+
         '<text x="'+(cx+v[2]+bw/2).toFixed(1)+'" y="'+(H-h-6).toFixed(1)+'" text-anchor="middle" style="font-size:10px">'+fmtCO(v[0])+'</text></g>';});
@@ -92,7 +92,7 @@
     return s+'</svg>';
   }
   function chartBox(c){
-    var body=c.type==="vbar"?vbar(c.data,{aria:c.title})+'<div class="legend"><span><i style="background:var(--olive)"></i>Octubre</span><span><i style="background:var(--light)"></i>Septiembre</span></div>'
+    var body=c.type==="vbar"?vbar(c.data,{aria:c.title,labels:c.labels})+'<div class="legend"><span><i style="background:var(--olive)"></i>'+esc((c.labels||["Octubre"])[0])+'</span><span><i style="background:var(--light)"></i>'+esc((c.labels||["","Septiembre"])[1])+'</span></div>'
                             :hbar(c.data,{money:c.money,single:c.single,aria:c.title});
     return '<div class="chart"><h3>'+c.title+'</h3>'+body+note(c.note)+'</div>';
   }
@@ -109,7 +109,7 @@
       (x.charts?'<div style="height:28px"></div>'+charts(x.charts):'')+cards(x.cards)+note(x.note)+'</section>';
   }
   function emailCard(e){
-    return '<article class="email reveal"><div class="shot" title="Ampliar"><span class="zoom">Ampliar</span><img src="'+esc(e.image)+'" alt="Captura del email '+esc(e.subject)+'" loading="lazy"></div><div>'+
+    return '<article class="email reveal">'+(e.image?'<div class="shot" title="Ampliar"><span class="zoom">Ampliar</span><img src="'+esc(e.image)+'" alt="Captura del email '+esc(e.subject)+'" loading="lazy"></div>':'<div class="shot noimg"><span>Sin captura del creativo en esta vista previa</span></div>')+'<div>'+
       '<span class="tag fill">'+esc(e.tag)+'</span><h3>'+esc(e.subject)+'</h3><div class="date">'+esc(e.date)+'</div><p class="aud"><b>Audiencia</b>'+esc(e.audience)+'</p>'+
       '<div class="metrics"><div><span>Enviados</span><strong>'+esc(e.sent)+'</strong></div><div><span>Entregados</span><strong>'+esc(e.delivered)+'</strong></div><div><span>Apertura</span><strong>'+esc(e.open)+'</strong><small>'+esc(e.opens)+'</small></div>'+
       '<div><span>CTR</span><strong>'+esc(e.ctr)+'</strong><small>'+esc(e.clicks)+' clics</small></div><div><span>Rebotes</span><strong>'+esc(e.bounce)+'</strong><small>'+esc(e.bounces)+'</small></div><div><span>Bajas</span><strong>'+esc(e.unsubs)+'</strong></div></div>'+
@@ -135,7 +135,7 @@
     var P=r.photos, D=P.dividers||[], T=r.titles||{}, mes=r.month.split(" ")[0].toLowerCase(), h="";
     h+='<header class="hero"><img class="bg" src="'+esc(P.hero)+'" alt="'+esc(P.heroAlt||r.brand)+'" fetchpriority="high"'+(P.heroPos?' style="object-position:'+esc(P.heroPos)+'"':'')+'><div class="content">'+
        /* Sin logo en el hero: la marca aparece una sola vez, en el título */
-       '<div class="eyebrow">Informe mensual de Mercadeo</div><h1>'+esc(r.brand)+'</h1><div class="sub">'+esc(r.month)+'</div><div class="line">'+esc(r.period)+'</div></div><div class="scrollcue" aria-hidden="true"></div></header>';
+       '<div class="eyebrow">Informe mensual de Mercadeo'+(isPreview(b,m)?' · Vista previa (sin publicar)':'')+'</div><h1>'+esc(r.brand)+'</h1><div class="sub">'+esc(r.month)+'</div><div class="line">'+esc(r.period)+'</div></div><div class="scrollcue" aria-hidden="true"></div></header>';
     // Otras marcas del mismo grupo (propiedad)
     var grp=window.groupOf?groupOf(b):null, sib=grp?grp.brands.filter(function(x){return x!==b;}):[];
     if(sib.length){
