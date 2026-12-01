@@ -47,9 +47,9 @@ window.REPORTS["wake-living/2026-11"] = {
   },
   {
    "label": "ROI",
-   "display": "29,6x",
-   "delta": "Octubre: 36,2x",
-   "note": "Ingresos sitio web / inversión total de pauta · sin fee",
+   "display": "23,4x",
+   "delta": "Octubre con la misma regla: 28,6x",
+   "note": "Ingresos sitio web / (pauta + fee Contravía $2,15 M = $10,18 M)",
    "trend": "down"
   },
   {
@@ -141,9 +141,9 @@ window.REPORTS["wake-living/2026-11"] = {
    },
    {
     "label": "ROI",
-    "display": "29,6x",
-    "delta": "Octubre: 36,2x",
-    "note": "Ingresos sitio web / inversión del mes · sin fee",
+    "display": "23,4x",
+    "delta": "Octubre: 28,6x",
+    "note": "Ingresos sitio web / (pauta + fee de Contravía)",
     "trend": "down"
    },
    {
@@ -223,7 +223,7 @@ window.REPORTS["wake-living/2026-11"] = {
     "note": "AON $693.882 · Bodas $493.904 · perfil general $295.170 · nuevas: Long Stay web $316.478, Long Stay WhatsApp $271.187 (55 conversaciones) y Black Friday $338.651. No incluye la cuenta DRIM."
    }
   ],
-  "roiNote": "ROI = ingresos del sitio web en COP ($237,99 M) / inversión total en pauta ($8,03 M). Sin fee de agencia. Octubre, con la misma regla: 36,2x."
+  "roiNote": "ROI = ingresos del sitio web en COP ($237,99 M) / (inversión total en pauta $8,03 M + fee de Contravía $2,15 M = $10,18 M). Octubre, con la misma regla: 28,6x (el informe de octubre lo publicó sin fee: 36,2x). Nota: sin fee, noviembre da 29,6x."
  },
  "social": {
   "instagram": {
@@ -462,12 +462,12 @@ window.REPORTS["wake-living/2026-11"] = {
    "n": "01",
    "tag": "Oportunidad de mejora",
    "learning": {
-    "title": "La venta web cedió frente a octubre",
-    "text": "El sitio quedó en 75 reservas y US$70.920 (−13,8% y −22,2% vs. octubre). El ROI pasó de 36,2x a 29,6x, con una inversión casi igual ($8,03 M vs. $8,04 M)."
+    "title": "La venta directa puede recuperar su ritmo",
+    "text": "El sitio sumó 75 reservas y US$70.920 (−13,8% y −22,2% vs. octubre), con una inversión casi igual ($8,03 M vs. $8,04 M). El ROI con fee fue 23,4x (oct. 28,6x con la misma regla) y el canal web llegó a 29,4% de los ingresos por check-in (oct. 35,9%)."
    },
    "action": {
-    "title": "Mirar el embudo de noviembre",
-    "text": "Revisar con Contravía las campañas nuevas (Long Stay y Black Friday) frente a AON, y entender por qué la participación del canal web bajó a 29,4% (oct. 35,9%)."
+    "title": "Vamos a reactivar la venta directa",
+    "text": "Vamos a unir Long Stay y Black Friday en un solo mensaje para diciembre, enviado por email a nuestra base de contactos, por WhatsApp e Instagram, con enlace al motor de reservas. Cada semana revisaremos reservas web y participación del canal con noviembre como base (75 reservas; 29,4%)."
    }
   },
   {
@@ -478,13 +478,13 @@ window.REPORTS["wake-living/2026-11"] = {
     "text": "La campaña nueva Long Stay por WhatsApp generó 55 conversaciones con $271.187."
    },
    "action": {
-    "title": "Medir la conversión a reserva",
-    "text": "Etiquetar en HighLevel las conversaciones de Long Stay y cruzarlas con las reservas de Cloudbeds de diciembre para ver cuántas cierran."
+    "title": "Vamos a acompañar cada conversación hasta la reserva",
+    "text": "Vamos a etiquetar en HighLevel las conversaciones de Long Stay, dar seguimiento por WhatsApp a quienes preguntaron y cruzarlas con las reservas de Cloudbeds de diciembre para ver cuántas se concretan."
    }
   }
  ],
  "pending": [
   "Seguidores de Facebook al corte exacto del 30 nov (hay total en vivo al 1 dic; el token de Meta no lee insights de página)."
  ],
- "sources": "GA4 Wake Living (oct+nov, misma consulta) e inversión Google Ads vía GA4 advertiserAdCost (serie diaria 1–30 nov) · Meta Ads API v21, insights por conjunto 1–30 nov y 1–31 oct (consulta 1 dic, mismo reparto por nombre de campaña y conjunto que octubre), cuenta Wake Living (DRIM no se suma) · Cloudbeds: listado de reservas creadas el 1–30 nov (export 1 dic 2026 1:35 p. m.), fuente “Sitio web o motor de reservas”, sin canceladas; octubre: mismas reglas, cifras publicadas (exports del 3/11/2026) · Participación web de Living: export de Cloudbeds por fecha de llegada 1–30 nov (1 dic), estadías con check-out u hospedadas, igual que octubre · TikTok Ads: API TikTok for Business por campaña, 1–30 nov y 1–31 oct (consulta 1 dic) · Instagram y Facebook (alcance, impresiones, interacciones): HighLevel Social Planner (corte 30 nov 4:24 p. m.) · Instagram, seguidores totales al 30 nov: Meta Business Suite (lectura 1 dic ~2:35 p. m.) · TikTok orgánico: planilla RRSS “WAKE METRICAS REDES GENERAL” · Email: HighLevel, estadísticas por campaña (1 dic) · Influencers: Canva de menciones DAHXKSK2-Ss (solo lo que está en el Canva) · Google: calificación pública vista el 1 dic · Tripadvisor: ficha pública, 1 dic · Facebook: total de seguidores por Meta Graph API, 1 dic (en vivo) · Contactos asociados: HighLevel, búsqueda de contactos por Hotel Propiedad / Sub Propiedad, foto del 1 dic · TRM promedio noviembre $3.355,76 (octubre $3.199), datos.gov.co. · Booking.com: extranet, reseñas de huéspedes (lectura 1 dic 2026 2:47 p. m.; comparado con la foto del 3 nov del informe de octubre) · Expedia Partner Central: reseñas posteriores a la estadía (lectura 1 dic 2026 2:53 p. m.; misma comparación)"
+ "sources": "GA4 Wake Living (oct+nov, misma consulta) e inversión Google Ads vía GA4 advertiserAdCost (serie diaria 1–30 nov) · Meta Ads API v21, insights por conjunto 1–30 nov y 1–31 oct (consulta 1 dic, mismo reparto por nombre de campaña y conjunto que octubre), cuenta Wake Living (DRIM no se suma) · Cloudbeds: listado de reservas creadas el 1–30 nov (export 1 dic 2026 1:35 p. m.), fuente “Sitio web o motor de reservas”, sin canceladas; octubre: mismas reglas, cifras publicadas (exports del 3/11/2026) · Participación web de Living: export de Cloudbeds por fecha de llegada 1–30 nov (1 dic), estadías con check-out u hospedadas, igual que octubre · TikTok Ads: API TikTok for Business por campaña, 1–30 nov y 1–31 oct (consulta 1 dic) · Instagram y Facebook (alcance, impresiones, interacciones): HighLevel Social Planner (corte 30 nov 4:24 p. m.) · Instagram, seguidores totales al 30 nov: Meta Business Suite (lectura 1 dic ~2:35 p. m.) · TikTok orgánico: planilla RRSS “WAKE METRICAS REDES GENERAL” · Email: HighLevel, estadísticas por campaña (1 dic) · Influencers: Canva de menciones DAHXKSK2-Ss (solo lo que está en el Canva) · Google: calificación pública vista el 1 dic · Tripadvisor: ficha pública, 1 dic · Facebook: total de seguidores por Meta Graph API, 1 dic (en vivo) · Contactos asociados: HighLevel, búsqueda de contactos por Hotel Propiedad / Sub Propiedad, foto del 1 dic · TRM promedio noviembre $3.355,76 (octubre $3.199), datos.gov.co. · Fee de Contravía (entra al ROI): valor mensual acordado, BioHotel $4,1 M y Living $2,15 M (sin factura de noviembre) · Booking.com: extranet, reseñas de huéspedes (lectura 1 dic 2026 2:47 p. m.; comparado con la foto del 3 nov del informe de octubre) · Expedia Partner Central: reseñas posteriores a la estadía (lectura 1 dic 2026 2:53 p. m.; misma comparación)"
 };

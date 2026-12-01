@@ -511,8 +511,8 @@ window.REPORTS["boro/2026-11"] = {
     "text": "En su primer mes completo el brunch sumó 60 reservas y 168 personas; el 22 nov fue el mejor domingo (19 reservas)."
    },
    "action": {
-    "title": "Sostener el brunch en diciembre",
-    "text": "Mantener pauta e Instagram enfocados en el domingo y medir cada brunch en Mesa 24/7, con noviembre como base (12 reservas por domingo)."
+    "title": "Vamos a llenar cada domingo de brunch",
+    "text": "Vamos a mostrar el brunch cada semana en Instagram, invitar por email a nuestra base de contactos y a los huéspedes de Wake, y medir cada domingo en Mesa 24/7, con noviembre como base (12 reservas por domingo)."
    }
   },
   {
@@ -520,11 +520,11 @@ window.REPORTS["boro/2026-11"] = {
    "tag": "Oportunidad de mejora",
    "learning": {
     "title": "Eventos: de conversación a venta",
-    "text": "eventos_boro_V2 invirtió $3,01 M y generó 266 conversaciones ($11.332 c/u). Falta saber cuántas se convierten en eventos."
+    "text": "La campaña de eventos de Boro invirtió $3,01 M y generó 266 conversaciones ($11.332 c/u). El siguiente paso es conocer cuántas se convierten en eventos."
    },
    "action": {
-    "title": "Medir cierres de eventos",
-    "text": "Cruzar las conversaciones con el pipeline de eventos de HighLevel (cotizaciones y ganadas) antes de subir más la inversión."
+    "title": "Vamos a dar seguimiento a cada consulta de eventos",
+    "text": "Vamos a cruzar las conversaciones con el pipeline de eventos de HighLevel (cotizaciones y ganadas) y a responder cada consulta con una propuesta de menú para eventos."
    }
   }
  ],

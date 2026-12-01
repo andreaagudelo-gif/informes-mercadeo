@@ -416,8 +416,8 @@ window.REPORTS["sastra/2026-11"] = {
     "text": "Con −0,7% de inversión en tráfico web, las visitas a la landing subieron +7,1% y el costo por visita bajó a $88."
    },
    "action": {
-    "title": "Convertir visitas en contactos",
-    "text": "Medir en HighLevel los contactos nuevos con Sub Propiedad = Sastra por semana y probar un formulario más corto en la landing."
+    "title": "Vamos a convertir visitas en contactos",
+    "text": "Vamos a revisar cada semana en HighLevel los contactos nuevos de Sastra y a acortar el formulario de la landing para que dejar los datos tome menos pasos."
    }
   },
   {
@@ -428,8 +428,8 @@ window.REPORTS["sastra/2026-11"] = {
     "text": "Vivir cansado llegó a 111 contactos con 9,9% de apertura y sin clics."
    },
    "action": {
-    "title": "Un botón, una acción",
-    "text": "En el próximo envío usar un solo mensaje y un botón de agenda, tomando como referencia el formato corto de Manu News."
+    "title": "Vamos a enviar un mensaje, un botón",
+    "text": "Vamos a enviar el próximo correo con un solo mensaje y un botón de agenda, con el formato corto de Manu News como modelo, y a medir aperturas y clics."
    }
   }
  ],

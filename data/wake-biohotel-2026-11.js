@@ -48,10 +48,10 @@ window.REPORTS["wake-biohotel/2026-11"] = {
   },
   {
    "label": "ROI",
-   "display": "14,0x",
-   "delta": "Octubre con la misma regla: 17,3x",
-   "note": "Ingresos sitio web ($207,80 M COP) / inversión en pauta · sin fee",
-   "trend": "flat"
+   "display": "10,9x",
+   "delta": "Octubre con la misma regla: 13,4x",
+   "note": "Ingresos sitio web ($207,80 M COP) / (pauta + fee Contravía $4,10 M = $18,99 M)",
+   "trend": "down"
   },
   {
    "label": "Ingresos sitio web",
@@ -134,8 +134,10 @@ window.REPORTS["wake-biohotel/2026-11"] = {
    },
    {
     "label": "ROI",
-    "display": "14,0x",
-    "note": "Ingresos sitio web / inversión en pauta · sin fee"
+    "display": "10,9x",
+    "delta": "Octubre: 13,4x",
+    "note": "Ingresos sitio web / (pauta + fee de Contravía)",
+    "trend": "down"
    },
    {
     "label": "Sesiones desde pauta",
@@ -239,7 +241,7 @@ window.REPORTS["wake-biohotel/2026-11"] = {
     "note": "Alcance BioHotel $247.804 + add-to-cart (nueva) $348.399: 13 agregados al carrito (no son reservas)"
    }
   ],
-  "roiNote": "ROI = ingresos del sitio web en COP ($207,80 M) / inversión en pauta ($14,89 M), con TikTok y los conjuntos de las campañas compartidas. No incluye el fee de agencia. Octubre con la misma regla y la misma fuente: 17,3x."
+  "roiNote": "ROI = ingresos del sitio web en COP ($207,80 M) / (inversión en pauta $14,89 M + fee de Contravía $4,10 M = $18,99 M), con TikTok y los conjuntos de las campañas compartidas. Octubre con la misma regla y la misma fuente: 13,4x (el informe de octubre lo publicó sin fee: 17,3x). Nota: sin fee, noviembre da 14,0x."
  },
  "social": {
   "instagram": {
@@ -465,12 +467,12 @@ window.REPORTS["wake-biohotel/2026-11"] = {
    "n": "01",
    "tag": "Oportunidad de mejora",
    "learning": {
-    "title": "Convertir el tráfico nuevo en reservas",
-    "text": "Las sesiones de pauta subieron +62,3% (26.639), pero las reservas web fueron 66 (oct. 100) y el ROI pasó a 14,0x (oct. 17,3x con la misma fuente). El ticket por reserva subió a US$938."
+    "title": "Más visitas al sitio, a convertirlas en reservas",
+    "text": "Las sesiones de pauta subieron +62,3% (26.639); las reservas web fueron 66 (oct. 100), el ticket por reserva subió a US$938 y el canal web llegó a 16,2% de los ingresos del hotel (IDeaS). El ROI con fee fue 10,9x (oct. 13,4x con la misma regla)."
    },
    "action": {
-    "title": "Optimizar la conversión del motor",
-    "text": "Con Contravía, revisar qué campañas traen las sesiones nuevas (Meta y TikTok) y moverlas hacia ventas y remarketing con fechas. Medir en diciembre reservas por sesión de pauta, con noviembre como base."
+    "title": "Vamos a impulsar la venta directa",
+    "text": "Vamos a lanzar una oferta con fechas para los fines de semana y puentes de diciembre y a comunicarla por email a nuestra base de contactos, Instagram y TikTok, con enlace directo al motor de reservas. Cada semana contaremos las reservas web con el hotel, con noviembre como base (66 reservas)."
    }
   },
   {
@@ -478,11 +480,11 @@ window.REPORTS["wake-biohotel/2026-11"] = {
    "tag": "A potenciar",
    "learning": {
     "title": "Eventos por WhatsApp",
-    "text": "El conjunto de eventos de BioHotel generó 190 conversaciones con $976.438 ($5.139 c/u; oct. 71 a $3.988)."
+    "text": "La campaña de eventos de BioHotel generó 190 conversaciones con $976.438 ($5.139 c/u; oct. 71 a $3.988)."
    },
    "action": {
-    "title": "Llevar las conversaciones a cotización",
-    "text": "Cruzar cada semana estas conversaciones con el pipeline de eventos en HighLevel, para medir cuántas pasan a cotización y cuántas se ganan."
+    "title": "Vamos a llevar cada conversación a una cotización",
+    "text": "Cada semana revisaremos en HighLevel cuántas conversaciones de eventos pasan a cotización y cuántas se ganan, y enviaremos una propuesta de eventos lista para responder a cada consulta."
    }
   }
  ],
@@ -490,5 +492,5 @@ window.REPORTS["wake-biohotel/2026-11"] = {
   "Seguidores de Facebook al corte exacto del 30 nov (hay total en vivo al 1 dic; el token de Meta no lee insights de página).",
   "Influencers: enlaces y métricas de las 4 publicaciones que salen en blanco en el Canva."
  ],
- "sources": "GA4 Wake BioHotel (oct+nov, misma consulta; octubre reproduce lo publicado) e inversión Google Ads vía GA4 advertiserAdCost (serie diaria 1–30 nov) · Meta Ads API v21, insights por conjunto 1–30 nov y 1–31 oct (consulta 1 dic, mismo reparto por nombre de campaña y conjunto que octubre) · Opera Cloud por API OHIP, canal Web directa SynXis, reservas creadas en el mes sin canceladas (oct y nov con la misma fuente) · TikTok Ads: API TikTok for Business por campaña, 1–30 nov y 1–31 oct (consulta 1 dic) · Instagram y Facebook (alcance, impresiones, interacciones): HighLevel Social Planner (corte 30 nov 4:24 p. m.) · Instagram, seguidores totales al 30 nov: Meta Business Suite (lectura 1 dic ~2:35 p. m.) · TikTok orgánico: planilla RRSS “WAKE METRICAS REDES GENERAL” · Email: HighLevel, estadísticas por campaña (1 dic) · Influencers: Canva de menciones DAHXKSK2-Ss (solo lo que está en el Canva) · Google: calificación pública vista el 1 dic · Tripadvisor: ficha pública, 1 dic · Facebook: total de seguidores por Meta Graph API, 1 dic (en vivo) · Contactos asociados: HighLevel, búsqueda de contactos por Hotel Propiedad / Sub Propiedad, foto del 1 dic · TRM promedio noviembre $3.355,76 (octubre $3.199), datos.gov.co. · Booking.com: extranet, reseñas de huéspedes (lectura 1 dic 2026 2:47 p. m.; comparado con la foto del 3 nov del informe de octubre) · Expedia Partner Central: reseñas posteriores a la estadía (lectura 1 dic 2026 2:53 p. m.; misma comparación) · IDeaS Optix (Analysis, plantilla Standard, fecha de estadía, USD, As Of 1 dic 2026 2:45 p. m.): participación del canal web (código WEB)"
+ "sources": "GA4 Wake BioHotel (oct+nov, misma consulta; octubre reproduce lo publicado) e inversión Google Ads vía GA4 advertiserAdCost (serie diaria 1–30 nov) · Meta Ads API v21, insights por conjunto 1–30 nov y 1–31 oct (consulta 1 dic, mismo reparto por nombre de campaña y conjunto que octubre) · Opera Cloud por API OHIP, canal Web directa SynXis, reservas creadas en el mes sin canceladas (oct y nov con la misma fuente) · TikTok Ads: API TikTok for Business por campaña, 1–30 nov y 1–31 oct (consulta 1 dic) · Instagram y Facebook (alcance, impresiones, interacciones): HighLevel Social Planner (corte 30 nov 4:24 p. m.) · Instagram, seguidores totales al 30 nov: Meta Business Suite (lectura 1 dic ~2:35 p. m.) · TikTok orgánico: planilla RRSS “WAKE METRICAS REDES GENERAL” · Email: HighLevel, estadísticas por campaña (1 dic) · Influencers: Canva de menciones DAHXKSK2-Ss (solo lo que está en el Canva) · Google: calificación pública vista el 1 dic · Tripadvisor: ficha pública, 1 dic · Facebook: total de seguidores por Meta Graph API, 1 dic (en vivo) · Contactos asociados: HighLevel, búsqueda de contactos por Hotel Propiedad / Sub Propiedad, foto del 1 dic · TRM promedio noviembre $3.355,76 (octubre $3.199), datos.gov.co. · Fee de Contravía (entra al ROI): valor mensual acordado, BioHotel $4,1 M y Living $2,15 M (sin factura de noviembre) · Booking.com: extranet, reseñas de huéspedes (lectura 1 dic 2026 2:47 p. m.; comparado con la foto del 3 nov del informe de octubre) · Expedia Partner Central: reseñas posteriores a la estadía (lectura 1 dic 2026 2:53 p. m.; misma comparación) · IDeaS Optix (Analysis, plantilla Standard, fecha de estadía, USD, As Of 1 dic 2026 2:45 p. m.): participación del canal web (código WEB)"
 };

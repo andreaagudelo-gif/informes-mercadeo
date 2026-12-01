@@ -50,7 +50,7 @@ window.REPORTS["wake-medellin/2026-11"] = {
    "label": "ROI",
    "display": "9,3x",
    "delta": "Octubre con la misma regla: 7,9x",
-   "note": "Ingresos web ($160,34 M) / (pauta + fee Contravía $4,1 M = $17,20 M) · sin fee: 12,2x (oct. 10,7x)",
+   "note": "Ingresos web ($160,34 M) / (pauta + fee Contravía $4,1 M = $17,20 M)",
    "trend": "up"
   },
   {
@@ -138,7 +138,7 @@ window.REPORTS["wake-medellin/2026-11"] = {
     "label": "ROI",
     "display": "9,3x",
     "delta": "Octubre: 7,9x",
-    "note": "Con TikTok y fee de Contravía · sin fee: 12,2x (oct. 10,7x)",
+    "note": "Con TikTok y fee de Contravía",
     "trend": "up"
    },
    {
@@ -250,7 +250,7 @@ window.REPORTS["wake-medellin/2026-11"] = {
     "note": "Ventas $1,79 M · eventos_wake_V2 $2,10 M (204 conversaciones) · stay longer (nueva) $519.604 · aptos $321.789 · perfil $286.620 · trafico_all $488.094"
    }
   ],
-  "roiNote": "ROI = ingresos web ($160,34 M COP) / (Meta + Google + TikTok + fee de Contravía $4,1 M = $17,20 M). Sin fee: 12,2x (oct. 10,7x). Octubre con la misma regla y la misma fuente: 7,9x; el fee es el valor acordado (sin factura de noviembre). Google no incluye la campaña wkcomer de la cuenta Wake Comercios."
+  "roiNote": "ROI = ingresos web ($160,34 M COP) / (Meta + Google + TikTok + fee de Contravía $4,1 M = $17,20 M). Octubre con la misma regla y la misma fuente: 7,9x; nota: sin fee, 12,2x (oct. 10,7x); el fee es el valor acordado (sin factura de noviembre). Google no incluye la campaña wkcomer de la cuenta Wake Comercios."
  },
  "social": {
   "instagram": {
@@ -486,23 +486,35 @@ window.REPORTS["wake-medellin/2026-11"] = {
    "tag": "A potenciar",
    "learning": {
     "title": "Más venta web con menos sesiones",
-    "text": "Con 120.894 sesiones (−6,6%), las reservas web subieron a 61 y el ROI a 9,3x con fee (oct. 7,9x)."
+    "text": "Con 120.894 sesiones (−6,6%), las reservas web subieron a 61 y el ROI a 9,3x con fee (oct. 7,9x). El canal web es 3,5% de los ingresos del hotel (IDeaS): hay espacio para crecer."
    },
    "action": {
-    "title": "Escalar lo que convierte",
-    "text": "Con Contravía, identificar qué campañas de Google y Meta trajeron las reservas de noviembre y darles más peso en diciembre, con el ROI de noviembre como base."
+    "title": "Vamos a darle más espacio a la venta directa",
+    "text": "Vamos a publicar ofertas para estadías de diciembre y enero en Instagram, email y el sitio, con el motor de reservas a un clic, y a seguir cada semana las reservas web con el hotel, con noviembre como base (61 reservas; ROI 9,3x)."
    }
   },
   {
    "n": "02",
    "tag": "Oportunidad de mejora",
    "learning": {
-    "title": "Entregabilidad de la base Medellín",
+    "title": "Llegar a más contactos por email",
     "text": "Social Wholeness llegó a 208 de 1.915 contactos y el reenvío a 214 de 936; quienes lo recibieron abrieron 14,4% y 16,4%."
    },
    "action": {
-    "title": "Depurar la base antes del próximo envío",
-    "text": "Limpiar rebotes y contactos inválidos de la base Wake Medellín en HighLevel y volver a enviar a la base depurada; medir entrega y apertura."
+    "title": "Vamos a depurar nuestra base antes del próximo envío",
+    "text": "Vamos a limpiar en HighLevel los contactos inválidos de la base Wake Medellín y a reenviar la campaña a la base depurada, para que más personas vean nuestras ofertas. Mediremos entrega y apertura."
+   }
+  },
+  {
+   "n": "03",
+   "tag": "Oportunidad de mejora",
+   "learning": {
+    "title": "Reseñas: cada una cuenta",
+    "text": "En Booking entraron 2 reseñas en noviembre (promedio 5,5) y la nota quedó en 8,5 con 11 reseñas; en Expedia entró 1 reseña de 10. Con pocas reseñas, cada una mueve la nota."
+   },
+   "action": {
+    "title": "Vamos a trabajar la reputación con el hotel",
+    "text": "Vamos a revisar con el equipo del hotel las reseñas de noviembre, responder cada una y, al salir, invitar a los huéspedes satisfechos a dejar su opinión en Booking y Expedia."
    }
   }
  ],

@@ -476,23 +476,23 @@ window.REPORTS["silo/2026-11"] = {
    "tag": "A potenciar",
    "learning": {
     "title": "Eventos gana tracción",
-    "text": "eventos_silo_V2 pasó de 22 a 119 conversaciones, con $8.544 por conversación."
+    "text": "La campaña de eventos de Silo pasó de 22 a 119 conversaciones, con $8.544 por conversación."
    },
    "action": {
-    "title": "Llevar eventos a cotización",
-    "text": "Cruzar las conversaciones de eventos de Silo con el pipeline de HighLevel para medir cotizaciones y cierres en diciembre."
+    "title": "Vamos a convertir esas conversaciones en eventos",
+    "text": "Vamos a cruzar cada semana las conversaciones de eventos de Silo con el pipeline de HighLevel y a enviar una propuesta a cada consulta, para medir cotizaciones y cierres en diciembre."
    }
   },
   {
    "n": "02",
    "tag": "Oportunidad de mejora",
    "learning": {
-    "title": "WhatsApp y Menuapp, a ajustar",
-    "text": "Las conversaciones de WhatsApp quedaron en 154 (oct. 254) y las visitas a Menuapp en 6.187 (oct. 9.878), con $57.934 más en Meta."
+    "title": "WhatsApp y Menuapp, con espacio para crecer",
+    "text": "Las conversaciones de WhatsApp fueron 154 (oct. 254) y las visitas a Menuapp 6.187 (oct. 9.878), con $57.934 más en Meta."
    },
    "action": {
-    "title": "Revisar creativos y audiencias",
-    "text": "Comparar las dos audiencias nuevas de WhatsApp (advantage y lookalike festivo) y renovar creativos de Menuapp, con noviembre como línea base."
+    "title": "Vamos a llevar más comensales al menú y al WhatsApp",
+    "text": "Vamos a renovar las publicaciones de Instagram con el menú del día, destacar el enlace de Menuapp y el botón de WhatsApp en el perfil y las historias, y comparar diciembre con noviembre como base."
    }
   }
  ],
