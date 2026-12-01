@@ -62,9 +62,10 @@ window.REPORTS["sastra/2026-11"] = {
   },
   {
    "label": "Contactos asociados",
-   "display": "PENDIENTE",
-   "note": "HighLevel · Sub Propiedad = Sastra · consulta por hacer (oct.: 98)",
-   "trend": "flat"
+   "display": "118",
+   "delta": "+20,4% vs. octubre (98)",
+   "note": "HighLevel · Sub Propiedad = Sastra · foto de la base al 1 dic (oct.: foto del 3 nov) · 22 contactos nuevos en noviembre (oct. 31)",
+   "trend": "up"
   },
   {
    "label": "Visualizaciones TikTok",
@@ -231,9 +232,10 @@ window.REPORTS["sastra/2026-11"] = {
    "items": [
     {
      "label": "Seguidores",
-     "display": "PENDIENTE",
-     "note": "Total al 30 nov sin dato (Meta: falta acceso de lectura a la cuenta) · +122 ganados en noviembre (oct. +255, HighLevel)",
-     "trend": "flat"
+     "display": "4.435",
+     "delta": "+37 vs. oct. (4.398, corte 9 nov) · neto 3–30 nov +45",
+     "note": "Meta Business Suite · total al 30 nov. Neto 3–30 nov = 117 nuevos − 72 que dejaron de seguir (28 días, no incluye 1–2 nov). HighLevel: +122 ganados en noviembre (no resta bajas)",
+     "trend": "up"
     },
     {
      "label": "Alcance",
@@ -266,10 +268,17 @@ window.REPORTS["sastra/2026-11"] = {
    "handle": "Sastra (página)",
    "items": [
     {
+     "label": "Seguidores",
+     "display": "162",
+     "delta": "Oct.: 148 (Business Suite, total al 8–9 nov)",
+     "note": "Meta Graph API · total en vivo al 1 dic (no es el corte exacto del 30 nov)",
+     "trend": "flat"
+    },
+    {
      "label": "Seguidores ganados en noviembre",
      "display": "+25",
      "delta": "Oct. +62",
-     "note": "HighLevel Social Planner · total de seguidores PENDIENTE",
+     "note": "HighLevel Social Planner",
      "trend": "flat"
     },
     {
@@ -340,8 +349,10 @@ window.REPORTS["sastra/2026-11"] = {
   "kpis": [
    {
     "label": "Contactos asociados",
-    "display": "PENDIENTE",
-    "note": "HighLevel · Sub Propiedad = Sastra (oct.: 98)"
+    "display": "118",
+    "delta": "+20,4% vs. octubre (98)",
+    "note": "HighLevel · Sub Propiedad = Sastra · foto de la base al 1 dic (oct.: foto del 3 nov) · 22 contactos nuevos en noviembre (oct. 31)",
+    "trend": "up"
    },
    {
     "label": "Envíos de Sastra",
@@ -423,9 +434,8 @@ window.REPORTS["sastra/2026-11"] = {
   }
  ],
  "pending": [
-  "Contactos asociados en HighLevel (Sub Propiedad = Sastra).",
-  "Seguidores totales de Instagram y Facebook al 30 nov.",
+  "Seguidores de Facebook al corte exacto del 30 nov (hay total en vivo al 1 dic; el token de Meta no lee insights de página).",
   "Enlace y métricas de la publicación de embajador que sale en blanco en el Canva."
  ],
- "sources": "Meta Ads API v21, insights por conjunto 1–30 nov y 1–31 oct (consulta 1 dic, mismo reparto por nombre de campaña y conjunto que octubre), cuenta Wake BioHotel (campaña de tráfico web Sastra y conjunto Sastra de perfil_all) · TikTok Ads API (oct. y nov.) · GA4 Wake BioHotel, landing con “sastra” · TikTok Ads: API TikTok for Business por campaña, 1–30 nov y 1–31 oct (consulta 1 dic) · Instagram y Facebook: HighLevel Social Planner (corte 30 nov 4:24 p. m.) · TikTok orgánico: planilla RRSS “WAKE METRICAS REDES GENERAL” · Email: HighLevel, estadísticas por campaña (1 dic) · Influencers: Canva de menciones DAHXKSK2-Ss (solo lo que está en el Canva) · Google: calificación pública vista el 1 dic · TRM promedio noviembre $3.355,76 (octubre $3.199), datos.gov.co."
+ "sources": "Meta Ads API v21, insights por conjunto 1–30 nov y 1–31 oct (consulta 1 dic, mismo reparto por nombre de campaña y conjunto que octubre), cuenta Wake BioHotel (campaña de tráfico web Sastra y conjunto Sastra de perfil_all) · TikTok Ads API (oct. y nov.) · GA4 Wake BioHotel, landing con “sastra” · TikTok Ads: API TikTok for Business por campaña, 1–30 nov y 1–31 oct (consulta 1 dic) · Instagram y Facebook (alcance, impresiones, interacciones): HighLevel Social Planner (corte 30 nov 4:24 p. m.) · Instagram, seguidores totales al 30 nov: Meta Business Suite (lectura 1 dic ~2:35 p. m.) · TikTok orgánico: planilla RRSS “WAKE METRICAS REDES GENERAL” · Email: HighLevel, estadísticas por campaña (1 dic) · Influencers: Canva de menciones DAHXKSK2-Ss (solo lo que está en el Canva) · Google: calificación pública vista el 1 dic · Tripadvisor: ficha pública, 1 dic · Facebook: total de seguidores por Meta Graph API, 1 dic (en vivo) · Contactos asociados: HighLevel, búsqueda de contactos por Hotel Propiedad / Sub Propiedad, foto del 1 dic · TRM promedio noviembre $3.355,76 (octubre $3.199), datos.gov.co."
 };

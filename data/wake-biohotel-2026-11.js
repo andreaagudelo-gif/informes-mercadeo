@@ -37,7 +37,7 @@ window.REPORTS["wake-biohotel/2026-11"] = {
   "web": "Más tráfico, <em>reservas por convertir</em>",
   "ads": "Inversión y <em>retorno</em>"
  },
- "intro": "Reservas e ingresos = lo reservado en noviembre en el motor SynXis (Opera Cloud por API, fecha de creación, sin canceladas), aunque la estadía sea posterior. Octubre se recalculó con la misma fuente.",
+ "intro": "Reservas e ingresos = lo reservado en noviembre en el motor SynXis (Opera Cloud por API, fecha de creación, sin canceladas), aunque la estadía sea posterior. Octubre se recalculó con la misma fuente. La participación del canal web viene de IDeaS por fecha de estadía (lo hospedado en el mes, sea cual sea la fecha de reserva), así que no cuadra con las reservas e ingresos web de arriba, que son por fecha de creación.",
  "headline": [
   {
    "label": "Inversión en pauta",
@@ -98,9 +98,10 @@ window.REPORTS["wake-biohotel/2026-11"] = {
    },
    {
     "label": "Participación canal web",
-    "display": "PENDIENTE",
-    "note": "IDeaS de noviembre aún no está en la caja",
-    "trend": "flat"
+    "display": "16,2%",
+    "delta": "−1,5 pp vs. oct. (17,7%, misma consulta de IDeaS) · publicado en octubre: 17,8%",
+    "note": "IDeaS Optix, por fecha de estadía: web US$39.995 de US$246.196 (oct. US$59.598 de US$336.313) · habitaciones 11,2% (oct. 14,7%)",
+    "trend": "down"
    },
    {
     "label": "Sesiones totales",
@@ -246,9 +247,10 @@ window.REPORTS["wake-biohotel/2026-11"] = {
    "items": [
     {
      "label": "Seguidores",
-     "display": "PENDIENTE",
-     "note": "Total al 30 nov sin dato (Meta: falta acceso de lectura a la cuenta) · +413 ganados en noviembre (oct. +596, HighLevel)",
-     "trend": "flat"
+     "display": "17.476",
+     "delta": "+180 vs. oct. (17.296, corte 9 nov) · neto 3–30 nov +234",
+     "note": "Meta Business Suite · total al 30 nov. Neto 3–30 nov = 413 nuevos − 179 que dejaron de seguir (28 días, no incluye 1–2 nov). HighLevel: +413 ganados en noviembre (no resta bajas)",
+     "trend": "up"
     },
     {
      "label": "Alcance",
@@ -281,10 +283,17 @@ window.REPORTS["wake-biohotel/2026-11"] = {
    "handle": "Wake BioHotel (página)",
    "items": [
     {
+     "label": "Seguidores",
+     "display": "396",
+     "delta": "Oct.: 378 (Business Suite, total al 8–9 nov)",
+     "note": "Meta Graph API · total en vivo al 1 dic (no es el corte exacto del 30 nov)",
+     "trend": "flat"
+    },
+    {
      "label": "Seguidores ganados en noviembre",
      "display": "+23",
      "delta": "Oct. +61",
-     "note": "HighLevel Social Planner · total de seguidores PENDIENTE",
+     "note": "HighLevel Social Planner",
      "trend": "flat"
     },
     {
@@ -351,31 +360,39 @@ window.REPORTS["wake-biohotel/2026-11"] = {
   "others": [
    {
     "name": "Tripadvisor",
-    "score": "PENDIENTE",
-    "scale": "",
-    "reviews": "consulta por hacer"
+    "score": "4,6",
+    "scale": "/5",
+    "reviews": "37 opiniones",
+    "delta": "Oct. 4,6 · 34 opiniones",
+    "trend": "flat"
    },
    {
     "name": "Booking",
-    "score": "PENDIENTE",
-    "scale": "",
-    "reviews": "consulta por hacer"
+    "score": "8,9",
+    "scale": "/10",
+    "reviews": "54 reseñas",
+    "delta": "Igual vs. foto del 3 nov (8,9 · 49 reseñas) · +5 reseñas · nuevas en noviembre: 4, promedio 8,5 (10,0, 8,0, 10,0, 6,0)",
+    "trend": "flat"
    },
    {
     "name": "Expedia",
-    "score": "PENDIENTE",
-    "scale": "",
-    "reviews": "consulta por hacer"
+    "score": "9,4",
+    "scale": "/10",
+    "reviews": "61 reseñas",
+    "delta": "+0,2 vs. foto del 3 nov (9,2 · 55 reseñas) · +6 reseñas · nuevas en noviembre: 6, promedio 10,0",
+    "trend": "up"
    }
   ],
-  "snapshot": "Calificación pública de Google al 1 dic 2026 · Tripadvisor, Booking y Expedia pendientes"
+  "snapshot": "Calificaciones públicas · Google, Tripadvisor, Booking y Expedia vistos el 1 dic 2026 (Booking y Expedia: extranet)"
  },
  "crm": {
   "kpis": [
    {
     "label": "Contactos asociados",
-    "display": "PENDIENTE",
-    "note": "HighLevel · Hotel Propiedad = Wake BioHotel · consulta por hacer (oct.: 5.428)"
+    "display": "6.036",
+    "delta": "+11,2% vs. octubre (5.428)",
+    "note": "HighLevel · Hotel Propiedad = Wake BioHotel · foto de la base al 1 dic (oct.: foto del 3 nov) · 604 contactos nuevos en noviembre (oct. 416)",
+    "trend": "up"
    },
    {
     "label": "Envíos a la base BioHotel",
@@ -470,11 +487,8 @@ window.REPORTS["wake-biohotel/2026-11"] = {
   }
  ],
  "pending": [
-  "Participación del canal web (IDeaS noviembre).",
-  "Seguidores totales de Instagram y Facebook al 30 nov: el usuario de sistema de Meta aún no lee la cuenta de Instagram.",
-  "Contactos asociados en HighLevel.",
-  "Tripadvisor, Booking y Expedia.",
+  "Seguidores de Facebook al corte exacto del 30 nov (hay total en vivo al 1 dic; el token de Meta no lee insights de página).",
   "Influencers: enlaces y métricas de las 4 publicaciones que salen en blanco en el Canva."
  ],
- "sources": "GA4 Wake BioHotel (oct+nov, misma consulta; octubre reproduce lo publicado) e inversión Google Ads vía GA4 advertiserAdCost (serie diaria 1–30 nov) · Meta Ads API v21, insights por conjunto 1–30 nov y 1–31 oct (consulta 1 dic, mismo reparto por nombre de campaña y conjunto que octubre) · Opera Cloud por API OHIP, canal Web directa SynXis, reservas creadas en el mes sin canceladas (oct y nov con la misma fuente) · TikTok Ads: API TikTok for Business por campaña, 1–30 nov y 1–31 oct (consulta 1 dic) · Instagram y Facebook: HighLevel Social Planner (corte 30 nov 4:24 p. m.) · TikTok orgánico: planilla RRSS “WAKE METRICAS REDES GENERAL” · Email: HighLevel, estadísticas por campaña (1 dic) · Influencers: Canva de menciones DAHXKSK2-Ss (solo lo que está en el Canva) · Google: calificación pública vista el 1 dic · TRM promedio noviembre $3.355,76 (octubre $3.199), datos.gov.co."
+ "sources": "GA4 Wake BioHotel (oct+nov, misma consulta; octubre reproduce lo publicado) e inversión Google Ads vía GA4 advertiserAdCost (serie diaria 1–30 nov) · Meta Ads API v21, insights por conjunto 1–30 nov y 1–31 oct (consulta 1 dic, mismo reparto por nombre de campaña y conjunto que octubre) · Opera Cloud por API OHIP, canal Web directa SynXis, reservas creadas en el mes sin canceladas (oct y nov con la misma fuente) · TikTok Ads: API TikTok for Business por campaña, 1–30 nov y 1–31 oct (consulta 1 dic) · Instagram y Facebook (alcance, impresiones, interacciones): HighLevel Social Planner (corte 30 nov 4:24 p. m.) · Instagram, seguidores totales al 30 nov: Meta Business Suite (lectura 1 dic ~2:35 p. m.) · TikTok orgánico: planilla RRSS “WAKE METRICAS REDES GENERAL” · Email: HighLevel, estadísticas por campaña (1 dic) · Influencers: Canva de menciones DAHXKSK2-Ss (solo lo que está en el Canva) · Google: calificación pública vista el 1 dic · Tripadvisor: ficha pública, 1 dic · Facebook: total de seguidores por Meta Graph API, 1 dic (en vivo) · Contactos asociados: HighLevel, búsqueda de contactos por Hotel Propiedad / Sub Propiedad, foto del 1 dic · TRM promedio noviembre $3.355,76 (octubre $3.199), datos.gov.co. · Booking.com: extranet, reseñas de huéspedes (lectura 1 dic 2026 2:47 p. m.; comparado con la foto del 3 nov del informe de octubre) · Expedia Partner Central: reseñas posteriores a la estadía (lectura 1 dic 2026 2:53 p. m.; misma comparación) · IDeaS Optix (Analysis, plantilla Standard, fecha de estadía, USD, As Of 1 dic 2026 2:45 p. m.): participación del canal web (código WEB)"
 };

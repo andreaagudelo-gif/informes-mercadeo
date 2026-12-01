@@ -67,21 +67,68 @@ window.REPORTS["boro/2026-11"] = {
    "trend": "up"
   },
   {
-   "label": "Conversaciones de eventos",
-   "display": "266",
-   "delta": "+192,3% vs. octubre (91)",
-   "note": "Meta · eventos_boro_V2 · $11.332 c/u",
+   "label": "Acciones locales",
+   "display": "1.978",
+   "delta": "+117,6% vs. octubre (909)",
+   "note": "Google Local Store · cómo llegar + llamadas · $728 por acción (oct. $607)",
    "trend": "up"
   },
   {
-   "label": "Seguidores ganados Instagram",
-   "display": "+1.465",
-   "delta": "Oct. +1.269",
-   "note": "@boro.medellin · HighLevel · total al 30 nov PENDIENTE",
+   "label": "Seguidores Instagram",
+   "display": "11.778",
+   "delta": "+1.040 vs. oct. (10.738, corte 9 nov)",
+   "note": "@boro.medellin · Business Suite al 30 nov · neto 3–30 nov +1.381 · HighLevel +1.465 ganados",
    "trend": "up"
   }
  ],
  "blocks": [
+  {
+   "after": "ads",
+   "eyebrow": "Google Local Store",
+   "title": "Google Local Store, <em>del mapa al local</em>",
+   "intro": "Campaña local de Boro en Google: cuántas personas pidieron indicaciones o llamaron.",
+   "items": [
+    {
+     "label": "Inversión",
+     "display": "$1,44 M",
+     "delta": "+161,2% vs. octubre ($551.424)",
+     "trend": "up",
+     "note": "2026_09_contravia_boro_local-store"
+    },
+    {
+     "label": "Acciones locales",
+     "display": "1.978",
+     "delta": "+117,6% vs. octubre (909)",
+     "trend": "up",
+     "note": "Cómo llegar + llamadas · $728 por acción (oct. $607)"
+    },
+    {
+     "label": "Cómo llegar",
+     "display": "1.539",
+     "delta": "+84,1% vs. octubre (836)",
+     "trend": "up"
+    },
+    {
+     "label": "Llamadas",
+     "display": "439",
+     "delta": "+501,4% vs. octubre (73)",
+     "trend": "up"
+    },
+    {
+     "label": "Impresiones",
+     "display": "55.052",
+     "delta": "+95,1% vs. octubre (28.215)",
+     "trend": "up"
+    },
+    {
+     "label": "Clics",
+     "display": "3.504",
+     "delta": "+118,5% vs. octubre (1.604)",
+     "trend": "up"
+    }
+   ],
+   "note": "Google Ads (interfaz, MCC Stay Group), cuenta Wake Medellín 576-174-6192, 1–30 nov vs. 1–31 oct. Acciones locales = indicaciones para llegar + llamadas (misma definición que octubre); la campaña no mide visitas a tienda. Esta inversión ya está en la inversión de Boro y no se suma a la de Wake Medellín."
+  },
   {
    "after": "web",
    "eyebrow": "Reservas",
@@ -230,7 +277,7 @@ window.REPORTS["boro/2026-11"] = {
     "label": "Clics en enlace Meta",
     "display": "12.325",
     "delta": "+4,1% vs. oct. (11.834)",
-    "note": "Acciones locales de Google: PENDIENTE (solo en la interfaz)",
+    "note": "Las acciones locales de Google van en el bloque Google Local Store",
     "trend": "up"
    },
    {
@@ -257,7 +304,7 @@ window.REPORTS["boro/2026-11"] = {
      },
      {
       "label": "Google Local Store",
-      "value": 1439976,
+      "value": 1440338,
       "display": "$1,44 M"
      },
      {
@@ -293,11 +340,11 @@ window.REPORTS["boro/2026-11"] = {
      },
      {
       "label": "Acciones locales",
-      "display": "PENDIENTE"
+      "display": "1.978"
      }
     ],
-    "delta": "+161,1% inversión vs. octubre ($551.424)",
-    "note": "2026_09_contravia_boro_local-store · acciones (cómo llegar, llamadas) solo en la interfaz"
+    "delta": "+161,2% inversión · +117,6% acciones vs. octubre ($551.424 · 909)",
+    "note": "2026_09_contravia_boro_local-store · cómo llegar + llamadas"
    }
   ]
  },
@@ -307,9 +354,10 @@ window.REPORTS["boro/2026-11"] = {
    "items": [
     {
      "label": "Seguidores",
-     "display": "PENDIENTE",
-     "note": "Total al 30 nov sin dato (Meta: falta acceso de lectura a la cuenta) · +1.465 ganados en noviembre (oct. +1.269, HighLevel)",
-     "trend": "flat"
+     "display": "11.778",
+     "delta": "+1.040 vs. oct. (10.738, corte 9 nov) · neto 3–30 nov +1.381",
+     "note": "Meta Business Suite · total al 30 nov. Neto 3–30 nov = 1.535 nuevos − 154 que dejaron de seguir (28 días, no incluye 1–2 nov). HighLevel: +1.465 ganados en noviembre (no resta bajas)",
+     "trend": "up"
     },
     {
      "label": "Alcance",
@@ -342,10 +390,17 @@ window.REPORTS["boro/2026-11"] = {
    "handle": "Boro (página)",
    "items": [
     {
+     "label": "Seguidores",
+     "display": "321",
+     "delta": "Oct.: 179 (Business Suite, total al 8–9 nov)",
+     "note": "Meta Graph API · total en vivo al 1 dic (no es el corte exacto del 30 nov)",
+     "trend": "flat"
+    },
+    {
      "label": "Seguidores ganados en noviembre",
      "display": "+168",
      "delta": "Oct. +21",
-     "note": "HighLevel Social Planner · total de seguidores PENDIENTE",
+     "note": "HighLevel Social Planner",
      "trend": "flat"
     },
     {
@@ -378,12 +433,14 @@ window.REPORTS["boro/2026-11"] = {
   "others": [
    {
     "name": "Tripadvisor",
-    "score": "PENDIENTE",
-    "scale": "",
-    "reviews": "consulta por hacer"
+    "score": "4,5",
+    "scale": "/5",
+    "reviews": "25 opiniones",
+    "delta": "Oct. 2,6 · 7 opiniones",
+    "trend": "flat"
    }
   ],
-  "snapshot": "Calificación pública de Google al 1 dic 2026 · Tripadvisor pendiente"
+  "snapshot": "Calificaciones públicas · Google y Tripadvisor (ficha del restaurante) vistos el 1 dic 2026"
  },
  "crm": {
   "kpis": [
@@ -472,10 +529,8 @@ window.REPORTS["boro/2026-11"] = {
   }
  ],
  "pending": [
-  "Google Local Store: acciones locales y costo por acción (solo en la interfaz de Google Ads).",
-  "Seguidores totales de Instagram y Facebook al 30 nov.",
-  "Tripadvisor.",
+  "Seguidores de Facebook al corte exacto del 30 nov (hay total en vivo al 1 dic; el token de Meta no lee insights de página).",
   "Influencers: enlace y métricas de la publicación que sale en blanco (@veroalkalina, sin confirmar)."
  ],
- "sources": "Mesa 24/7, listado de reservas exportado el 1 dic 2026 6:25 p. m. (fecha de visita 1–30 nov); octubre: mismo criterio, listado exportado el 26 nov 2026 8:55 p. m. · Meta Ads API v21, insights por conjunto 1–30 nov y 1–31 oct (consulta 1 dic, mismo reparto por nombre de campaña y conjunto que octubre), cuenta Wake Medellín, campañas con “boro” · Google Local Store: costo vía GA4 advertiserAdCost · TikTok Ads: API TikTok for Business por campaña, 1–30 nov y 1–31 oct (consulta 1 dic) · Instagram y Facebook: HighLevel Social Planner (corte 30 nov 4:24 p. m.) · TikTok orgánico: planilla RRSS “WAKE METRICAS REDES GENERAL” · Email: HighLevel, estadísticas por campaña (1 dic) · Influencers: Canva de menciones DAHXKSK2-Ss (solo lo que está en el Canva) · Google: calificación pública vista el 1 dic · TRM promedio noviembre $3.355,76 (octubre $3.199), datos.gov.co."
+ "sources": "Mesa 24/7, listado de reservas exportado el 1 dic 2026 6:25 p. m. (fecha de visita 1–30 nov); octubre: mismo criterio, listado exportado el 26 nov 2026 8:55 p. m. · Meta Ads API v21, insights por conjunto 1–30 nov y 1–31 oct (consulta 1 dic, mismo reparto por nombre de campaña y conjunto que octubre), cuenta Wake Medellín, campañas con “boro” · Google Local Store: Google Ads (interfaz, cuenta Wake Medellín, 1–30 nov y 1–31 oct, consulta 1 dic) · Instagram: Meta Business Suite, total al 30 nov (1 dic) · TikTok Ads: API TikTok for Business por campaña, 1–30 nov y 1–31 oct (consulta 1 dic) · Instagram y Facebook (alcance, impresiones, interacciones): HighLevel Social Planner (corte 30 nov 4:24 p. m.) · Instagram, seguidores totales al 30 nov: Meta Business Suite (lectura 1 dic ~2:35 p. m.) · TikTok orgánico: planilla RRSS “WAKE METRICAS REDES GENERAL” · Email: HighLevel, estadísticas por campaña (1 dic) · Influencers: Canva de menciones DAHXKSK2-Ss (solo lo que está en el Canva) · Google: calificación pública vista el 1 dic · Tripadvisor: ficha pública, 1 dic · Facebook: total de seguidores por Meta Graph API, 1 dic (en vivo) · Contactos asociados: HighLevel, búsqueda de contactos por Hotel Propiedad / Sub Propiedad, foto del 1 dic · TRM promedio noviembre $3.355,76 (octubre $3.199), datos.gov.co."
 };

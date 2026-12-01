@@ -41,9 +41,9 @@ window.REPORTS["silo/2026-11"] = {
  "headline": [
   {
    "label": "Inversión en pauta",
-   "display": "$4,90 M",
-   "delta": "+4,9% vs. octubre ($4,67 M)",
-   "note": "COP · Meta $3,34 M + Google Local Store $987.994 + TikTok $577.705",
+   "display": "$4,91 M",
+   "delta": "+5,0% vs. octubre ($4,67 M)",
+   "note": "COP · Meta $3,34 M + Google Local Store $993.886 + TikTok $577.705",
    "trend": "up"
   },
   {
@@ -69,16 +69,17 @@ window.REPORTS["silo/2026-11"] = {
   },
   {
    "label": "Visitas al local",
-   "display": "PENDIENTE",
-   "note": "Google Local Store ($987.994): dato solo en la interfaz de Google Ads (oct. 289)",
-   "trend": "flat"
+   "display": "394",
+   "delta": "+18,0% vs. octubre (334)",
+   "note": "Google Local Store · $2.523 por visita (oct. $1.739)",
+   "trend": "up"
   },
   {
-   "label": "Seguidores ganados Instagram",
-   "display": "+480",
-   "delta": "Oct. +665",
-   "note": "@silo.cocina · HighLevel · total al 30 nov PENDIENTE",
-   "trend": "down"
+   "label": "Seguidores Instagram",
+   "display": "10.808",
+   "delta": "+308 vs. oct. (10.500, corte 9 nov)",
+   "note": "@silo.cocina · Business Suite al 30 nov · neto 3–30 nov +383 · HighLevel +480 ganados",
+   "trend": "up"
   }
  ],
  "ads": {
@@ -86,8 +87,8 @@ window.REPORTS["silo/2026-11"] = {
   "top": [
    {
     "label": "Inversión pauta Silo",
-    "display": "$4,90 M",
-    "delta": "+4,9% vs. oct. ($4,67 M)",
+    "display": "$4,91 M",
+    "delta": "+5,0% vs. oct. ($4,67 M)",
     "note": "COP · Meta incluye conjuntos Silo de perfil_all ($758.477) y eventos_all ($1,02 M)",
     "trend": "up"
    },
@@ -125,8 +126,8 @@ window.REPORTS["silo/2026-11"] = {
      },
      {
       "label": "Google Local Store",
-      "value": 987994,
-      "display": "$987.994"
+      "value": 993886,
+      "display": "$993.886"
      },
      {
       "label": "TikTok Ads",
@@ -188,15 +189,15 @@ window.REPORTS["silo/2026-11"] = {
     "rows": [
      {
       "label": "Inversión",
-      "display": "$987.994"
+      "display": "$993.886"
      },
      {
       "label": "Visitas al local",
-      "display": "PENDIENTE"
+      "display": "394"
      }
     ],
-    "delta": "+70,1% inversión vs. octubre ($580.695)",
-    "note": "Visitas, impresiones y clics: solo en la interfaz de Google Ads"
+    "delta": "+71,2% inversión · +18,0% visitas vs. octubre ($580.693 · 334)",
+    "note": "2023-08_contravia_Local-Store_Silo · detalle en el bloque Google Local Store"
    },
    {
     "name": "TikTok Ads",
@@ -215,15 +216,65 @@ window.REPORTS["silo/2026-11"] = {
    }
   ]
  },
+ "blocks": [
+  {
+   "after": "ads",
+   "eyebrow": "Google Local Store",
+   "title": "Google Local Store, <em>del mapa a la mesa</em>",
+   "intro": "Campaña local de Silo en Google: visitas al restaurante, indicaciones y llamadas.",
+   "items": [
+    {
+     "label": "Inversión",
+     "display": "$993.886",
+     "delta": "+71,2% vs. octubre ($580.693)",
+     "trend": "up",
+     "note": "2023-08_contravia_Local-Store_Silo"
+    },
+    {
+     "label": "Visitas al local",
+     "display": "394",
+     "delta": "+18,0% vs. octubre (334)",
+     "trend": "up",
+     "note": "$2.523 por visita (oct. $1.739)"
+    },
+    {
+     "label": "Impresiones",
+     "display": "832.162",
+     "delta": "+47,2% vs. octubre (565.313)",
+     "trend": "up"
+    },
+    {
+     "label": "Clics",
+     "display": "1.278",
+     "delta": "+328,9% vs. octubre (298)",
+     "trend": "up"
+    },
+    {
+     "label": "Cómo llegar",
+     "display": "327",
+     "delta": "Octubre: sin dato en la consulta",
+     "trend": "flat"
+    },
+    {
+     "label": "Llamadas",
+     "display": "41",
+     "delta": "Octubre: sin dato en la consulta",
+     "trend": "flat"
+    }
+   ],
+   "note": "Google Ads (interfaz, MCC Stay Group), cuenta Wake BioHotel 415-601-6994, 1–30 nov vs. 1–31 oct. Visitas al local con impresión: 378 (oct. 313). Conversiones totales 762 = visitas + indicaciones + llamadas; en octubre solo había visitas. Octubre se muestra con la misma consulta del 1 dic: el informe publicado de octubre decía 289 visitas ($2.009 por visita) y Google las reestimó a 334. Esta inversión ya está en la inversión de Silo y no se suma a la de Wake BioHotel."
+  }
+ ],
  "social": {
   "instagram": {
    "handle": "@silo.cocina",
    "items": [
     {
      "label": "Seguidores",
-     "display": "PENDIENTE",
-     "note": "Total al 30 nov sin dato (Meta: falta acceso de lectura a la cuenta) · +480 ganados en noviembre (oct. +665, HighLevel)",
-     "trend": "flat"
+     "display": "10.808",
+     "delta": "+308 vs. oct. (10.500, corte 9 nov) · neto 3–30 nov +383",
+     "note": "Meta Business Suite · total al 30 nov. Neto 3–30 nov = 504 nuevos − 121 que dejaron de seguir (28 días, no incluye 1–2 nov). HighLevel: +480 ganados en noviembre (no resta bajas)",
+     "trend": "up"
     },
     {
      "label": "Alcance",
@@ -256,10 +307,17 @@ window.REPORTS["silo/2026-11"] = {
    "handle": "Silo (página)",
    "items": [
     {
+     "label": "Seguidores",
+     "display": "444",
+     "delta": "Oct.: 427 (Business Suite, total al 8–9 nov)",
+     "note": "Meta Graph API · total en vivo al 1 dic (no es el corte exacto del 30 nov)",
+     "trend": "flat"
+    },
+    {
      "label": "Seguidores ganados en noviembre",
      "display": "+26",
      "delta": "Oct. +43",
-     "note": "HighLevel Social Planner · total de seguidores PENDIENTE",
+     "note": "HighLevel Social Planner",
      "trend": "flat"
     },
     {
@@ -326,25 +384,28 @@ window.REPORTS["silo/2026-11"] = {
   "others": [
    {
     "name": "Tripadvisor",
-    "score": "PENDIENTE",
-    "scale": "",
-    "reviews": "consulta pública por hacer",
-    "delta": "Pendiente en esta vista previa"
+    "score": "5,0",
+    "scale": "/5",
+    "reviews": "51 opiniones",
+    "delta": "Igual que octubre (5,0 · 51 opiniones)",
+    "trend": "flat"
    }
   ],
-  "snapshot": "Calificación pública de Google al 1 dic 2026 · Tripadvisor pendiente (oct. 5,0/5)"
+  "snapshot": "Calificaciones públicas · Google y Tripadvisor vistos el 1 dic 2026"
  },
  "crm": {
   "kpis": [
    {
-    "label": "Envíos de Silo",
-    "display": "1",
-    "note": "Cuando cae la noche (19 nov)"
+    "label": "Contactos asociados",
+    "display": "798",
+    "delta": "+8,7% vs. octubre (734)",
+    "note": "HighLevel · Sub Propiedad = Silo · foto de la base al 1 dic (oct.: foto del 3 nov) · 67 contactos nuevos en noviembre (oct. 70)",
+    "trend": "up"
    },
    {
     "label": "Apertura",
     "display": "17,3%",
-    "note": "139 aperturas de 805 entregados"
+    "note": "Cuando cae la noche (19 nov, 1 envío) · 139 aperturas de 805 entregados"
    },
    {
     "label": "CTR",
@@ -436,9 +497,7 @@ window.REPORTS["silo/2026-11"] = {
   }
  ],
  "pending": [
-  "Google Local Store: visitas al local, impresiones y clics (solo en la interfaz de Google Ads).",
-  "Seguidores totales de Instagram y Facebook al 30 nov.",
-  "Tripadvisor."
+  "Seguidores de Facebook al corte exacto del 30 nov (hay total en vivo al 1 dic; el token de Meta no lee insights de página)."
  ],
- "sources": "Meta Ads API v21, insights por conjunto 1–30 nov y 1–31 oct (consulta 1 dic, mismo reparto por nombre de campaña y conjunto que octubre), cuentas Wake BioHotel (campañas y conjuntos Silo) · TikTok Ads API (oct. y nov.) · Google Local Store: costo vía GA4 advertiserAdCost · TikTok Ads: API TikTok for Business por campaña, 1–30 nov y 1–31 oct (consulta 1 dic) · Instagram y Facebook: HighLevel Social Planner (corte 30 nov 4:24 p. m.) · TikTok orgánico: planilla RRSS “WAKE METRICAS REDES GENERAL” · Email: HighLevel, estadísticas por campaña (1 dic) · Influencers: Canva de menciones DAHXKSK2-Ss (solo lo que está en el Canva) · Google: calificación pública vista el 1 dic · TRM promedio noviembre $3.355,76 (octubre $3.199), datos.gov.co."
+ "sources": "Meta Ads API v21, insights por conjunto 1–30 nov y 1–31 oct (consulta 1 dic, mismo reparto por nombre de campaña y conjunto que octubre), cuentas Wake BioHotel (campañas y conjuntos Silo) · TikTok Ads API (oct. y nov.) · Google Local Store: Google Ads (interfaz, cuenta Wake BioHotel, 1–30 nov y 1–31 oct, consulta 1 dic) · Instagram: Meta Business Suite, total al 30 nov (1 dic) · TikTok Ads: API TikTok for Business por campaña, 1–30 nov y 1–31 oct (consulta 1 dic) · Instagram y Facebook (alcance, impresiones, interacciones): HighLevel Social Planner (corte 30 nov 4:24 p. m.) · Instagram, seguidores totales al 30 nov: Meta Business Suite (lectura 1 dic ~2:35 p. m.) · TikTok orgánico: planilla RRSS “WAKE METRICAS REDES GENERAL” · Email: HighLevel, estadísticas por campaña (1 dic) · Influencers: Canva de menciones DAHXKSK2-Ss (solo lo que está en el Canva) · Google: calificación pública vista el 1 dic · Tripadvisor: ficha pública, 1 dic · Facebook: total de seguidores por Meta Graph API, 1 dic (en vivo) · Contactos asociados: HighLevel, búsqueda de contactos por Hotel Propiedad / Sub Propiedad, foto del 1 dic · TRM promedio noviembre $3.355,76 (octubre $3.199), datos.gov.co."
 };

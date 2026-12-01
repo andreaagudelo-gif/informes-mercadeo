@@ -36,7 +36,7 @@ window.REPORTS["wake-living/2026-11"] = {
  "titles": {
   "web": "Venta <em>directa</em>"
  },
- "intro": "Reservas e ingresos web = lo reservado en noviembre en Cloudbeds (fuente “Sitio web o motor de reservas”, sin canceladas), aunque la estadía sea después. La participación del canal web (check-ins de noviembre) sigue pendiente.",
+ "intro": "Reservas e ingresos web = lo reservado en noviembre en Cloudbeds (fuente “Sitio web o motor de reservas”, sin canceladas), aunque la estadía sea después. La participación del canal web se calcula con los ingresos efectivos de los check-ins de noviembre (estadías con check-out u hospedadas), igual que octubre.",
  "headline": [
   {
    "label": "Inversión en pauta",
@@ -97,9 +97,10 @@ window.REPORTS["wake-living/2026-11"] = {
    },
    {
     "label": "Participación canal web",
-    "display": "PENDIENTE",
-    "note": "Se calcula con los check-ins del mes en Cloudbeds (hace falta un export por fecha de llegada)",
-    "trend": "flat"
+    "display": "29,4%",
+    "delta": "−6,5 pp vs. oct. (35,9%) · check-ins de noviembre",
+    "note": "Cloudbeds · check-ins de noviembre: web US$38.493 de US$131.090",
+    "trend": "down"
    },
    {
     "label": "Noches vendidas",
@@ -230,9 +231,10 @@ window.REPORTS["wake-living/2026-11"] = {
    "items": [
     {
      "label": "Seguidores",
-     "display": "PENDIENTE",
-     "note": "Total al 30 nov sin dato (Meta: falta acceso de lectura a la cuenta) · +459 ganados en noviembre (oct. +507, HighLevel)",
-     "trend": "flat"
+     "display": "22.124",
+     "delta": "+122 vs. oct. (22.002, corte 9 nov) · neto 3–30 nov +180",
+     "note": "Meta Business Suite · total al 30 nov. Neto 3–30 nov = 442 nuevos − 262 que dejaron de seguir (28 días, no incluye 1–2 nov). HighLevel: +459 ganados en noviembre (no resta bajas)",
+     "trend": "up"
     },
     {
      "label": "Alcance",
@@ -265,10 +267,17 @@ window.REPORTS["wake-living/2026-11"] = {
    "handle": "Wake Living (página)",
    "items": [
     {
+     "label": "Seguidores",
+     "display": "1.302",
+     "delta": "Oct.: 1.253 (Business Suite, total al 8–9 nov)",
+     "note": "Meta Graph API · total en vivo al 1 dic (no es el corte exacto del 30 nov)",
+     "trend": "flat"
+    },
+    {
      "label": "Seguidores ganados en noviembre",
      "display": "+67",
      "delta": "Oct. +102",
-     "note": "HighLevel Social Planner · total de seguidores PENDIENTE",
+     "note": "HighLevel Social Planner",
      "trend": "flat"
     },
     {
@@ -335,31 +344,39 @@ window.REPORTS["wake-living/2026-11"] = {
   "others": [
    {
     "name": "Tripadvisor",
-    "score": "PENDIENTE",
-    "scale": "",
-    "reviews": "consulta por hacer"
+    "score": "3,9",
+    "scale": "/5",
+    "reviews": "35 opiniones",
+    "delta": "Igual que octubre (3,9 · 35 opiniones)",
+    "trend": "flat"
    },
    {
     "name": "Booking",
-    "score": "PENDIENTE",
-    "scale": "",
-    "reviews": "consulta por hacer"
+    "score": "8,6",
+    "scale": "/10",
+    "reviews": "283 reseñas",
+    "delta": "+0,1 vs. foto del 3 nov (8,5 · 286 reseñas) · −3 reseñas · sin reseñas nuevas en noviembre (la última, 13/10/2026)",
+    "trend": "up"
    },
    {
     "name": "Expedia",
-    "score": "PENDIENTE",
-    "scale": "",
-    "reviews": "consulta por hacer"
+    "score": "9,0",
+    "scale": "/10",
+    "reviews": "246 reseñas",
+    "delta": "Igual vs. foto del 3 nov (9,0 · 238 reseñas) · +8 reseñas · nuevas en noviembre: 8, promedio 10,0 (una reseña del 1 dic, 2/10, queda fuera del mes)",
+    "trend": "flat"
    }
   ],
-  "snapshot": "Calificación pública de Google al 1 dic 2026 · Tripadvisor, Booking y Expedia pendientes"
+  "snapshot": "Calificaciones públicas · Google, Tripadvisor, Booking y Expedia vistos el 1 dic 2026 (Booking y Expedia: extranet)"
  },
  "crm": {
   "kpis": [
    {
     "label": "Contactos asociados",
-    "display": "PENDIENTE",
-    "note": "HighLevel · Hotel Propiedad = Wake Living · consulta por hacer (oct.: 10.284)"
+    "display": "10.328",
+    "delta": "+0,4% vs. octubre (10.284)",
+    "note": "HighLevel · Hotel Propiedad = Wake Living · foto de la base al 1 dic (oct.: foto del 3 nov) · 58 contactos nuevos en noviembre (oct. 211)",
+    "trend": "up"
    },
    {
     "label": "Envíos a la base Living",
@@ -450,7 +467,7 @@ window.REPORTS["wake-living/2026-11"] = {
    },
    "action": {
     "title": "Mirar el embudo de noviembre",
-    "text": "Revisar con Contravía las campañas nuevas (Long Stay y Black Friday) frente a AON, y completar la participación del canal web con los check-ins de Cloudbeds."
+    "text": "Revisar con Contravía las campañas nuevas (Long Stay y Black Friday) frente a AON, y entender por qué la participación del canal web bajó a 29,4% (oct. 35,9%)."
    }
   },
   {
@@ -467,10 +484,7 @@ window.REPORTS["wake-living/2026-11"] = {
   }
  ],
  "pending": [
-  "Participación del canal web (check-ins de noviembre en Cloudbeds).",
-  "Seguidores totales de Instagram y Facebook al 30 nov.",
-  "Contactos asociados en HighLevel.",
-  "Tripadvisor, Booking y Expedia."
+  "Seguidores de Facebook al corte exacto del 30 nov (hay total en vivo al 1 dic; el token de Meta no lee insights de página)."
  ],
- "sources": "GA4 Wake Living (oct+nov, misma consulta) e inversión Google Ads vía GA4 advertiserAdCost (serie diaria 1–30 nov) · Meta Ads API v21, insights por conjunto 1–30 nov y 1–31 oct (consulta 1 dic, mismo reparto por nombre de campaña y conjunto que octubre), cuenta Wake Living (DRIM no se suma) · Cloudbeds: listado de reservas creadas el 1–30 nov (export 1 dic 2026 1:35 p. m.), fuente “Sitio web o motor de reservas”, sin canceladas; octubre: mismas reglas, cifras publicadas (exports del 3/11/2026) · TikTok Ads: API TikTok for Business por campaña, 1–30 nov y 1–31 oct (consulta 1 dic) · Instagram y Facebook: HighLevel Social Planner (corte 30 nov 4:24 p. m.) · TikTok orgánico: planilla RRSS “WAKE METRICAS REDES GENERAL” · Email: HighLevel, estadísticas por campaña (1 dic) · Influencers: Canva de menciones DAHXKSK2-Ss (solo lo que está en el Canva) · Google: calificación pública vista el 1 dic · TRM promedio noviembre $3.355,76 (octubre $3.199), datos.gov.co."
+ "sources": "GA4 Wake Living (oct+nov, misma consulta) e inversión Google Ads vía GA4 advertiserAdCost (serie diaria 1–30 nov) · Meta Ads API v21, insights por conjunto 1–30 nov y 1–31 oct (consulta 1 dic, mismo reparto por nombre de campaña y conjunto que octubre), cuenta Wake Living (DRIM no se suma) · Cloudbeds: listado de reservas creadas el 1–30 nov (export 1 dic 2026 1:35 p. m.), fuente “Sitio web o motor de reservas”, sin canceladas; octubre: mismas reglas, cifras publicadas (exports del 3/11/2026) · Participación web de Living: export de Cloudbeds por fecha de llegada 1–30 nov (1 dic), estadías con check-out u hospedadas, igual que octubre · TikTok Ads: API TikTok for Business por campaña, 1–30 nov y 1–31 oct (consulta 1 dic) · Instagram y Facebook (alcance, impresiones, interacciones): HighLevel Social Planner (corte 30 nov 4:24 p. m.) · Instagram, seguidores totales al 30 nov: Meta Business Suite (lectura 1 dic ~2:35 p. m.) · TikTok orgánico: planilla RRSS “WAKE METRICAS REDES GENERAL” · Email: HighLevel, estadísticas por campaña (1 dic) · Influencers: Canva de menciones DAHXKSK2-Ss (solo lo que está en el Canva) · Google: calificación pública vista el 1 dic · Tripadvisor: ficha pública, 1 dic · Facebook: total de seguidores por Meta Graph API, 1 dic (en vivo) · Contactos asociados: HighLevel, búsqueda de contactos por Hotel Propiedad / Sub Propiedad, foto del 1 dic · TRM promedio noviembre $3.355,76 (octubre $3.199), datos.gov.co. · Booking.com: extranet, reseñas de huéspedes (lectura 1 dic 2026 2:47 p. m.; comparado con la foto del 3 nov del informe de octubre) · Expedia Partner Central: reseñas posteriores a la estadía (lectura 1 dic 2026 2:53 p. m.; misma comparación)"
 };
