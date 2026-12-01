@@ -99,7 +99,7 @@ window.REPORTS["wake-living/2026-11"] = {
     "label": "Participación canal web",
     "display": "29,4%",
     "delta": "−6,5 pp vs. oct. (35,9%) · check-ins de noviembre",
-    "note": "Cloudbeds · check-ins de noviembre: web US$38.493 de US$131.090",
+    "note": "Cloudbeds · estadías con llegada en noviembre: web US$38.493 de US$131.090 (ver nota)",
     "trend": "down"
    },
    {
@@ -127,7 +127,7 @@ window.REPORTS["wake-living/2026-11"] = {
     "trend": "flat"
    }
   ],
-  "note": "Ticket promedio web: US$946 por reserva (oct. US$1.047). Cloudbeds: reservas creadas del 1 al 30 nov, fuente “Sitio web o motor de reservas”, sin canceladas."
+  "note": "Ticket promedio web: US$946 por reserva (oct. US$1.047). Cloudbeds: reservas creadas del 1 al 30 nov, fuente “Sitio web o motor de reservas”, sin canceladas. Dos bases distintas: las reservas e ingresos web (US$70.920) cuentan lo reservado en noviembre aunque la estadía sea después; la participación del canal web (29,4%: US$38.493 de US$131.090) cuenta los ingresos de las estadías con llegada en noviembre (Checked Out u Hospedado), igual que en octubre. Revenue (Operación) reporta US$40.666 y 30,17% por ingresos de las noches de noviembre; la diferencia sería de criterio de corte (suma las noches de noviembre de estadías que llegaron en octubre y deja fuera las de diciembre). Prorrateando por noche con los exports de Cloudbeds, el cálculo da entre US$40,2 mil y US$41,0 mil y entre 29,9% y 30,2%; no reproduce la cifra exacta, por eso se mantiene el método de octubre."
  },
  "ads": {
   "intro": "Google y Meta Ads · noviembre vs. octubre · cuenta Meta de Wake Living (DRIM no se suma).",

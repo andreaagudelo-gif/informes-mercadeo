@@ -143,6 +143,13 @@ window.REPORTS["boro/2026-11"] = {
      "trend": "up"
     },
     {
+     "label": "Reservas digitales",
+     "display": "183",
+     "delta": "63,8% del total · oct. 191 (70,0%)",
+     "note": "Widget 107 + Teléfono 76 (oct. 98 + 93) · 142 finalizadas (oct. 125)",
+     "trend": "down"
+    },
+    {
      "label": "Finalizadas",
      "display": "235",
      "note": "692 personas · 82% del total"
@@ -163,11 +170,6 @@ window.REPORTS["boro/2026-11"] = {
      "delta": "Oct.: 13",
      "note": "32 finalizadas",
      "trend": "up"
-    },
-    {
-     "label": "Widget de reservas",
-     "display": "107",
-     "note": "Instagram, wake.com.co, Google, Mesa 24/7 y otros"
     }
    ],
    "charts": [
@@ -229,7 +231,7 @@ window.REPORTS["boro/2026-11"] = {
      ]
     }
    ],
-   "note": "Se cuenta cada canal de Mesa 24/7, walk-ins incluidos (misma regla que el informe de octubre)."
+   "note": "Se cuenta cada canal de Mesa 24/7, walk-ins incluidos (misma regla que el informe de octubre). Digitales = reservas hechas por el widget o por teléfono según el origen en Mesa 24/7; el resto son sala de espera y walk-in."
   },
   {
    "after": "ads",
@@ -254,6 +256,52 @@ window.REPORTS["boro/2026-11"] = {
      "note": "68 personas en el primer domingo (25 oct)"
     }
    ]
+  },
+  {
+   "after": "email",
+   "eyebrow": "Base de contactos",
+   "title": "Contactos de Boro, <em>de dónde vienen</em>",
+   "intro": "HighLevel · contactos con Sub Propiedad = Boro, foto del 1 dic. Un origen por contacto.",
+   "items": [
+    {
+     "label": "Contactos de Boro",
+     "display": "876",
+     "delta": "462 nuevos en noviembre",
+     "note": "Sin cifra de octubre: Boro no se reportó en ese informe",
+     "trend": "up"
+    },
+    {
+     "label": "Mesa 24/7",
+     "display": "605",
+     "delta": "412 nuevos en noviembre",
+     "note": "Comensales que reservaron (etiqueta mesa247)"
+    },
+    {
+     "label": "Factura electrónica",
+     "display": "193",
+     "delta": "2 nuevos en noviembre",
+     "note": "Fuente «[Boro] Factura electrónica»"
+    },
+    {
+     "label": "Comensales",
+     "display": "51",
+     "delta": "42 nuevos en noviembre",
+     "note": "Fuente «[Boro] Comensales»"
+    },
+    {
+     "label": "Memoria Boro",
+     "display": "6",
+     "delta": "5 nuevos en noviembre",
+     "note": "Fuente «[Boro] Memoria Boro»"
+    },
+    {
+     "label": "Otras listas",
+     "display": "21",
+     "delta": "1 nuevo en noviembre",
+     "note": "Ferias, convenios y contactos de Wake"
+    }
+   ],
+   "note": "Origen por prioridad: etiqueta mesa247, luego factura electrónica, luego Comensales o Memoria Boro; quienes tienen dos orígenes cuentan en el primero. Los nuevos incluyen cargas de Mesa 24/7 del 10 nov (173) y el 19 nov (136). El envío «Cena a cuatro manos» (5.631 enviados) fue más amplio que esta base: salió a la base de Boro y a otros contactos locales; HighLevel no muestra por API el detalle de esa audiencia."
   }
  ],
  "ads": {
@@ -445,6 +493,11 @@ window.REPORTS["boro/2026-11"] = {
  "crm": {
   "kpis": [
    {
+    "label": "Contactos de Boro",
+    "display": "876",
+    "note": "462 nuevos en noviembre · HighLevel, Sub Propiedad = Boro"
+   },
+   {
     "label": "Envíos de Boro",
     "display": "1",
     "note": "Cena a cuatro manos (27–29 nov)"
@@ -466,7 +519,7 @@ window.REPORTS["boro/2026-11"] = {
     "tag": "Evento",
     "subject": "Cena a cuatro manos",
     "date": "27–29 nov (envío escalonado)",
-    "audience": "Base de comensales y huéspedes Boro",
+    "audience": "Base de Boro (comensales y huéspedes) y otros contactos locales",
     "sent": "5.631",
     "delivered": "5.473",
     "open": "10,7%",
@@ -532,5 +585,5 @@ window.REPORTS["boro/2026-11"] = {
   "Seguidores de Facebook al corte exacto del 30 nov (hay total en vivo al 1 dic; el token de Meta no lee insights de página).",
   "Influencers: enlace y métricas de la publicación que sale en blanco (@veroalkalina, sin confirmar)."
  ],
- "sources": "Mesa 24/7, listado de reservas exportado el 1 dic 2026 6:25 p. m. (fecha de visita 1–30 nov); octubre: mismo criterio, listado exportado el 26 nov 2026 8:55 p. m. · Meta Ads API v21, insights por conjunto 1–30 nov y 1–31 oct (consulta 1 dic, mismo reparto por nombre de campaña y conjunto que octubre), cuenta Wake Medellín, campañas con “boro” · Google Local Store: Google Ads (interfaz, cuenta Wake Medellín, 1–30 nov y 1–31 oct, consulta 1 dic) · Instagram: Meta Business Suite, total al 30 nov (1 dic) · TikTok Ads: API TikTok for Business por campaña, 1–30 nov y 1–31 oct (consulta 1 dic) · Instagram y Facebook (alcance, impresiones, interacciones): HighLevel Social Planner (corte 30 nov 4:24 p. m.) · Instagram, seguidores totales al 30 nov: Meta Business Suite (lectura 1 dic ~2:35 p. m.) · TikTok orgánico: planilla RRSS “WAKE METRICAS REDES GENERAL” · Email: HighLevel, estadísticas por campaña (1 dic) · Influencers: Canva de menciones DAHXKSK2-Ss (solo lo que está en el Canva) · Google: calificación pública vista el 1 dic · Tripadvisor: ficha pública, 1 dic · Facebook: total de seguidores por Meta Graph API, 1 dic (en vivo) · Contactos asociados: HighLevel, búsqueda de contactos por Hotel Propiedad / Sub Propiedad, foto del 1 dic · TRM promedio noviembre $3.355,76 (octubre $3.199), datos.gov.co."
+ "sources": "Mesa 24/7, listado de reservas exportado el 1 dic 2026 6:25 p. m. (fecha de visita 1–30 nov); octubre: mismo criterio, listado exportado el 26 nov 2026 8:55 p. m. · Meta Ads API v21, insights por conjunto 1–30 nov y 1–31 oct (consulta 1 dic, mismo reparto por nombre de campaña y conjunto que octubre), cuenta Wake Medellín, campañas con “boro” · Google Local Store: Google Ads (interfaz, cuenta Wake Medellín, 1–30 nov y 1–31 oct, consulta 1 dic) · Instagram: Meta Business Suite, total al 30 nov (1 dic) · TikTok Ads: API TikTok for Business por campaña, 1–30 nov y 1–31 oct (consulta 1 dic) · Instagram y Facebook (alcance, impresiones, interacciones): HighLevel Social Planner (corte 30 nov 4:24 p. m.) · Instagram, seguidores totales al 30 nov: Meta Business Suite (lectura 1 dic ~2:35 p. m.) · TikTok orgánico: planilla RRSS “WAKE METRICAS REDES GENERAL” · Email: HighLevel, estadísticas por campaña (1 dic) · Influencers: Canva de menciones DAHXKSK2-Ss (solo lo que está en el Canva) · Google: calificación pública vista el 1 dic · Tripadvisor: ficha pública, 1 dic · Facebook: total de seguidores por Meta Graph API, 1 dic (en vivo) · Contactos asociados: HighLevel, búsqueda de contactos por Hotel Propiedad / Sub Propiedad, foto del 1 dic · TRM promedio noviembre $3.355,76 (octubre $3.199), datos.gov.co. · Reservas digitales = Widget + Teléfono según la columna Vía de Mesa 24/7 (nov: export 1 dic; oct: export 26 nov) · Contactos de Boro: HighLevel, búsqueda por Sub Propiedad = Boro, origen por fuente y etiquetas, foto del 1 dic (sin datos personales)"
 };

@@ -99,7 +99,7 @@ window.REPORTS["wake-biohotel/2026-11"] = {
    {
     "label": "Participación canal web",
     "display": "16,2%",
-    "delta": "−1,5 pp vs. oct. (17,7%, misma consulta de IDeaS) · publicado en octubre: 17,8%",
+    "delta": "−1,5 pp vs. oct. (17,7%, misma consulta de IDeaS) · en octubre se publicó 17,8% (IDeaS reprocesó el mes)",
     "note": "IDeaS Optix, por fecha de estadía: web US$39.995 de US$246.196 (oct. US$59.598 de US$336.313) · habitaciones 11,2% (oct. 14,7%)",
     "trend": "down"
    },

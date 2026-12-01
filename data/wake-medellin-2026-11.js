@@ -99,7 +99,7 @@ window.REPORTS["wake-medellin/2026-11"] = {
    {
     "label": "Participación canal web",
     "display": "3,5%",
-    "delta": "−2,1 pp vs. oct. (5,6%, misma consulta de IDeaS) · el informe de octubre decía 0,5%",
+    "delta": "−2,1 pp vs. oct. (5,6%, misma consulta de IDeaS) · en octubre se publicó 0,5%, lo que mostraba Optix entonces; IDeaS lo reprocesó",
     "note": "IDeaS Optix, por fecha de estadía: web US$6.084 de US$175.079 (oct. US$12.980 de US$233.491) · habitaciones 2,7% (oct. 4,7%)",
     "trend": "down"
    },
