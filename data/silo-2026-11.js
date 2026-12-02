@@ -1,4 +1,4 @@
-/* Informe Silo · Noviembre 2026 · VISTA PREVIA (sin publicar). Generado por /workspace/informes_2026-11/gen/gen.py el 1 dic 2026 */
+/* Informe Silo · Noviembre 2026 · APROBADO (Caro 1 dic, Vero 2 dic 2026). Generado por /workspace/informes_2026-11/gen/gen.py el 1 dic 2026 */
 window.REPORTS = window.REPORTS || {};
 window.REPORTS["silo/2026-11"] = {
  "theme": {
