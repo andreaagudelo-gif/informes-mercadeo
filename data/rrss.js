@@ -23,7 +23,7 @@ window.RRSS = {
     ],
     "weeksNote": "Impresiones por semana, lunes a domingo. La primera (26 oct – 1 nov) solo tiene un día de noviembre. El lunes 30 nov abre la semana del 30 nov al 6 dic y solo cuenta en el total del mes, por eso las cinco semanas no suman el mes.",
     "source": "HighLevel (Social Planner) para las cuentas conectadas en la subcuenta Wake. Interacciones = me gusta + comentarios + compartidos. HighLevel no da métricas por publicación ni cuenta historias. Seguidores = seguidores ganados en el periodo. Parrillas: Notion (30 nov 2026). Métricas al corte del 30 nov, 4:30 p. m. (hora Bogotá).",
-    "version": "20261201-2530"
+    "version": "20261202-1745"
   },
   "diagnosis": {
     "title": "Cierre de noviembre: hallazgos, diagnóstico y oportunidades",

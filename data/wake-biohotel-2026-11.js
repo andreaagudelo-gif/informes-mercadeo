@@ -445,16 +445,48 @@ window.REPORTS["wake-biohotel/2026-11"] = {
   "footnote": "Apertura y CTR sobre entregados; rebotes sobre enviados. HighLevel, resultados al 1 dic 2026."
  },
  "influencers": {
-  "intro": "Menciones de noviembre según el Canva de menciones. Las 4 publicaciones del Canva salen en blanco al exportar, así que van como mención sin métricas.",
-  "stories": [
+  "intro": "Menciones de noviembre según el Canva de menciones (solo lo que está en el Canva). Dos publicaciones traen captura con métricas visibles; las otras dos salen en blanco al exportar y van como mención.",
+  "posts": [
    {
-    "format": "Menciones en Instagram",
-    "title": "@el_indulgist, Dra. Alejandra Rodríguez y Lina Agudelo",
-    "text": "El Canva destaca las menciones del fotógrafo Juanma Agudo @el_indulgist (24,9k seguidores), la Dra. Alejandra Rodríguez (3k) y la neuróloga experta en sueño Lina Agudelo (13,9k). Son 4 publicaciones incrustadas que Canva exporta en blanco: sin enlace ni métricas.",
-    "source": "Canva de menciones, p. 11 (noviembre)",
-    "images": []
+    "handle": "@el_indulgist",
+    "name": "Juanma Agudo",
+    "format": "Video en Instagram (reel)",
+    "date": "Noviembre (sin fecha en la captura)",
+    "caption": "Video con la leyenda «take me to…» · audio «Take Me (To The Moon)» de Ian Asher y D A N N Y",
+    "image": "assets/img/nov26/infl-biohotel-indulgist.jpg",
+    "source": "Canva de menciones, p. 11",
+    "metrics": [
+     {
+      "label": "Seguidores",
+      "display": "24,9k"
+     },
+     {
+      "label": "Me gusta",
+      "display": "52"
+     }
+    ]
+   },
+   {
+    "handle": "@neurologa.linagudelo",
+    "name": "Lina Agudelo",
+    "format": "Video en Instagram (reel, en colaboración con @neuromas_…)",
+    "date": "Noviembre (sin fecha en la captura)",
+    "caption": "Texto en el video: «¿Se puede hackear el sueño?» · audio original",
+    "image": "assets/img/nov26/infl-biohotel-linaagudelo.jpg",
+    "source": "Canva de menciones, p. 11",
+    "metrics": [
+     {
+      "label": "Seguidores",
+      "display": "13,9k"
+     },
+     {
+      "label": "Me gusta",
+      "display": "42"
+     }
+    ]
    }
-  ]
+  ],
+  "note": "El Canva también nombra a la Dra. Alejandra Rodríguez (3k seguidores). Quedan 2 publicaciones incrustadas que Canva exporta en blanco: sin cuenta, enlace ni métricas. Los me gusta son los que muestra la captura en el Canva."
  },
  "milestones": [
   "Sesiones del sitio: 33.291 (+43,8%), con 26.639 desde pauta.",
@@ -490,7 +522,7 @@ window.REPORTS["wake-biohotel/2026-11"] = {
  ],
  "pending": [
   "Seguidores de Facebook al corte exacto del 30 nov (hay total en vivo al 1 dic; el token de Meta no lee insights de página).",
-  "Influencers: enlaces y métricas de las 4 publicaciones que salen en blanco en el Canva."
+  "Influencers: enlaces y métricas de las 2 publicaciones que salen en blanco en el Canva."
  ],
  "sources": "GA4 Wake BioHotel (oct+nov, misma consulta; octubre reproduce lo publicado) e inversión Google Ads vía GA4 advertiserAdCost (serie diaria 1–30 nov) · Meta Ads API v21, insights por conjunto 1–30 nov y 1–31 oct (consulta 1 dic, mismo reparto por nombre de campaña y conjunto que octubre) · Opera Cloud por API OHIP, canal Web directa SynXis, reservas creadas en el mes sin canceladas (oct y nov con la misma fuente) · TikTok Ads: API TikTok for Business por campaña, 1–30 nov y 1–31 oct (consulta 1 dic) · Instagram y Facebook (alcance, impresiones, interacciones): HighLevel Social Planner (corte 30 nov 4:24 p. m.) · Instagram, seguidores totales al 30 nov: Meta Business Suite (lectura 1 dic ~2:35 p. m.) · TikTok orgánico: planilla RRSS “WAKE METRICAS REDES GENERAL” · Email: HighLevel, estadísticas por campaña (1 dic) · Influencers: Canva de menciones DAHXKSK2-Ss (solo lo que está en el Canva) · Google: calificación pública vista el 1 dic · Tripadvisor: ficha pública, 1 dic · Facebook: total de seguidores por Meta Graph API, 1 dic (en vivo) · Contactos asociados: HighLevel, búsqueda de contactos por Hotel Propiedad / Sub Propiedad, foto del 1 dic · TRM promedio noviembre $3.355,76 (octubre $3.199), datos.gov.co. · Fee de Contravía (entra al ROI): valor mensual acordado, BioHotel $4,1 M y Living $2,15 M (sin factura de noviembre) · Booking.com: extranet, reseñas de huéspedes (lectura 1 dic 2026 2:47 p. m.; comparado con la foto del 3 nov del informe de octubre) · Expedia Partner Central: reseñas posteriores a la estadía (lectura 1 dic 2026 2:53 p. m.; misma comparación) · IDeaS Optix (Analysis, plantilla Standard, fecha de estadía, USD, As Of 1 dic 2026 2:45 p. m.): participación del canal web (código WEB)"
 };
