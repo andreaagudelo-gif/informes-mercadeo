@@ -2,32 +2,34 @@
 window.RRSS = {
   "schemaVersion": 2,
   "meta": {
-    "title": "Informe orgánico RRSS – Semana del 30 nov al 6 dic 2026",
-    "subtitle": "Métricas orgánicas de Facebook e Instagram de la semana del 30 nov al 6 dic 2026, frente a la del 23 al 29 nov (vía HighLevel), y las creatividades de la parrilla de diciembre de cada marca, con lo que viene desde el 7 dic (Notion).",
-    "period": "30 nov – 6 dic 2026",
-    "comparePeriod": "23–29 nov 2026",
+    "title": "Informe orgánico RRSS – Semana del 7 al 13 dic 2026",
+    "subtitle": "Métricas orgánicas de Facebook e Instagram de la semana del 7 al 13 dic 2026, frente a la del 30 nov al 6 dic (vía HighLevel), y las creatividades de la parrilla de diciembre de cada marca, con lo que viene desde el 14 dic (Notion).",
+    "period": "7–13 dic 2026",
+    "comparePeriod": "30 nov – 6 dic 2026",
     "currentMonth": "Diciembre",
-    "nextMonth": "Diciembre (desde el 7 dic)",
-    "updatedAt": "2026-12-07 08:15 (hora Colombia)",
+    "nextMonth": "Diciembre (desde el 14 dic)",
+    "periodLabel": "Semana del 7 al 13 dic 2026 vs 30 nov–6 dic",
+    "diagEyebrow": "Semana del 7 al 13 dic 2026",
+    "metricsTitle": "Métricas de la semana del 7 al 13 dic 2026 vs 30 nov–6 dic",
+    "creativesTitle": "Creatividades de diciembre",
+    "upcomingTitle": "Lo que viene en diciembre (desde el 14 dic)",
+    "updatedAt": "2026-12-14 07:45 (hora Colombia)",
     "weeks": [
-      "23–29 nov",
-      "30 nov – 6 dic"
+      "30 nov – 6 dic",
+      "7–13 dic"
     ],
-    "weeksNote": "Impresiones por semana (7 días cada una). El domingo 6 de Instagram aparece en 0 seguidores en las seis marcas (dato posiblemente aún sin cargar).",
-    "source": "HighLevel (Social Planner) para las cuentas conectadas en la subcuenta Wake. Interacciones = me gusta + comentarios + compartidos. HighLevel no da métricas por publicación ni cuenta historias. Seguidores = seguidores ganados en el periodo. Parrillas: Notion (7 dic 2026; las piezas del 30 nov de Wake BioHotel, Silo y Sastra, de la lectura del 2 dic).",
-    "metricsTitle": "Métricas de la semana 30 nov – 6 dic 2026",
-    "creativesTitle": "Creatividades de Diciembre",
-    "upcomingTitle": "Lo que viene en Diciembre (desde el 7 dic)",
-    "version": "20261207-0830"
+    "weeksNote": "Impresiones por semana (7 días cada una). El domingo 13 de Instagram aparece en 0 seguidores en las seis marcas (dato posiblemente aún sin cargar).",
+    "source": "HighLevel (Social Planner) para las cuentas conectadas en la subcuenta Wake. Interacciones = me gusta + comentarios + compartidos. HighLevel no da métricas por publicación ni cuenta historias. Seguidores = seguidores ganados en el periodo. Parrillas: Notion (parrillas de diciembre de las seis marcas, leídas el 14 dic 2026).",
+    "version": "20261214-0745"
   },
   "diagnosis": {
     "title": "Hallazgos y oportunidades de la semana",
-    "caption": "Semana 30 nov – 6 dic frente a 23–29 nov (7 días contra 7 días), ambas leídas hoy en HighLevel Social Planner. Interacciones = me gusta + comentarios + compartidos. Tasa de interacción IG = interacciones IG / alcance IG. El domingo 6 de Instagram aparece en 0 seguidores en las seis marcas (dato posiblemente aún sin cargar).",
+    "caption": "Semana 7–13 dic frente a 30 nov – 6 dic (7 días contra 7 días), ambas leídas hoy en HighLevel Social Planner. Interacciones = me gusta + comentarios + compartidos. Tasa de interacción IG = interacciones IG / alcance IG. El domingo 13 de Instagram aparece en 0 seguidores en las seis marcas (dato posiblemente aún sin cargar).",
     "blocks": [
       {
         "type": "callout",
         "lead": "Lo más importante de la semana",
-        "text": "El alcance total (Facebook + Instagram) de las seis marcas bajó 21,5% (571.419 → 448.489) y las impresiones 16,1% (761.316 → 638.420), aunque se publicó más (32 publicaciones entre las dos redes, antes 30). Creció solo Wake BioHotel +21,9% (20.128). Bajaron Wake Medellín −31,8% (177.087), Boro −31,4% (69.265), Wake Living −10,0% (58.983), Silo −8,0% (54.501), Sastra −1,6% (68.525). Wake BioHotel fue la marca que mejor respondió: su alcance subió 21,9% (16.516 → 20.128), sus interacciones en Instagram pasaron de 87 a 280 (me gusta de 69 a 249) y su tasa de interacción en Instagram de 0,98% a 2,42%. Fue la semana de Living by the light (reel, 2 dic) y Fachada iluminada (3 dic). Boro publicó todos los días hábiles (5 publicaciones por red, antes 2): sus interacciones en Instagram casi se duplicaron (564 → 1094) y su tasa de interacción en Instagram subió de 1,44% a 2,59%, la más alta del grupo; pero su alcance total bajó 31,4% y el de Facebook 56,2% (61.728 → 27.020)."
+        "text": "El alcance total (Facebook + Instagram) de las seis marcas subió 9,6% (453.939 → 497.305) y las impresiones 7,0% (647.971 → 693.587), con 34 publicaciones entre las dos redes (antes 32). Creció el alcance de Boro +50,6% (106.261), Wake Living +18,9% (71.315), Wake Medellín +5,4% (188.495), Silo +0,8% (55.609). Bajó en Wake BioHotel −20,7% (16.202), Sastra −13,9% (59.423). Boro explica la mayor parte del aumento (82% del alcance ganado por el grupo): su alcance subió 50,6% (70.574 → 106.261) con menos publicaciones (3 por red, antes 5), pero sus interacciones en Instagram bajaron de 1.116 a 635 y su tasa de interacción en Instagram de 2,56% a 1,03%. Más gente vio la marca, pero reaccionó menos. Las interacciones totales del grupo bajaron 23,2% (2.934 → 2.254). Cayeron sobre todo en Boro (−40,8%), Wake BioHotel (−42,6%) y Wake Living (−19,0%); subieron en Silo (+12,1%) y Sastra (+17,3%). Facebook sigue en 0 comentarios en las seis marcas; en Instagram hubo 19 comentarios (antes 19)."
       },
       {
         "type": "table",
@@ -43,97 +45,102 @@ window.RRSS = {
         "rows": [
           [
             "Boro",
-            "101.000 → 69.265 (−31,4%)",
-            "2 / 2 → 5 / 5",
-            "61.728 → 27.020",
-            "39.272 → 42.245",
-            "564 → 1.094",
-            "455 → 292"
+            "70.574 → 106.261 (+50,6%)",
+            "5 / 5 → 3 / 3",
+            "27.020 → 44.497",
+            "43.554 → 61.764",
+            "1.116 → 635",
+            "352 → 382"
           ],
           [
             "Wake Living",
-            "65.502 → 58.983 (−9,9%)",
+            "59.959 → 71.315 (+18,9%)",
             "2 / 2 → 2 / 2",
-            "34.103 → 31.176",
-            "31.399 → 27.807",
-            "182 → 285",
-            "132 → 77"
+            "31.176 → 34.237",
+            "28.783 → 37.078",
+            "287 → 208",
+            "89 → 81"
           ],
           [
             "Wake Medellín",
-            "259.490 → 177.087 (−31,8%)",
-            "4 / 4 → 4 / 4",
-            "153.734 → 110.446",
-            "105.756 → 66.641",
-            "1.034 → 696",
-            "537 → 261"
+            "178.815 → 188.495 (+5,4%)",
+            "4 / 4 → 5 / 5",
+            "110.446 → 133.890",
+            "68.369 → 54.605",
+            "702 → 701",
+            "282 → 200"
           ],
           [
             "Wake BioHotel",
-            "16.516 → 20.128 (+21,9%)",
+            "20.430 → 16.202 (−20,7%)",
             "2 / 2 → 2 / 2",
-            "7.646 → 8.542",
-            "8.870 → 11.586",
-            "87 → 280",
-            "99 → 94"
+            "8.542 → 5.927",
+            "11.888 → 10.275",
+            "282 → 164",
+            "109 → 66"
           ],
           [
             "Silo",
-            "59.238 → 54.501 (−8,0%)",
-            "3 / 3 → 2 / 2",
-            "45.075 → 40.248",
-            "14.163 → 14.253",
-            "201 → 156",
-            "114 → 124"
+            "55.168 → 55.609 (+0,8%)",
+            "2 / 2 → 3 / 3",
+            "40.248 → 36.999",
+            "14.920 → 18.610",
+            "164 → 198",
+            "144 → 120"
           ],
           [
             "Sastra",
-            "69.673 → 68.525 (−1,6%)",
-            "2 / 2 → 1 / 1",
-            "64.142 → 64.421",
-            "5.531 → 4.104",
-            "75 → 30",
-            "22 → 18"
+            "68.993 → 59.423 (−13,9%)",
+            "1 / 1 → 2 / 2",
+            "64.421 → 53.188",
+            "4.572 → 6.235",
+            "30 → 48",
+            "19 → 27"
           ]
         ]
       },
       {
         "type": "callout",
-        "lead": "1. Creatividad y formato: Repetir lo que movió a Wake BioHotel y a Boro, y diferenciar 'Living by the light'",
-        "text": "Wake BioHotel (reel Living by the light + post Fachada iluminada) y Boro (publicación diaria) fueron las dos marcas con mayor salto de interacción en Instagram: 87 → 280 y 564 → 1094. HighLevel no da métricas por pieza, así que no podemos atribuirlo a una sola. Propongo mantener reel de gancho fuerte + post de imagen iluminada de Navidad en Wake BioHotel y la cadencia de Boro en Instagram. Como Living by the light y Fachada iluminada están en la parrilla de diciembre de Wake Living, Wake Medellín y Wake BioHotel, conviene darle a cada marca un ángulo visual propio (cada una con su plano y su copy) para que no se vea repetido."
+        "lead": "1. Creatividad y formato: Boro: convertir el alcance en conversación",
+        "text": "Boro ganó alcance (106.261, +50,6%) pero su tasa de interacción en Instagram cayó de 2,56% a 1,03% y los me gusta de 1.004 a 540. Las piezas de la semana fueron mayormente de la serie Cuatro manos con pauta. Propongo intercalar contenido que invite a reaccionar (plato en primer plano con pregunta, detrás de cámara de los chefs, encuesta en historias) y retomar la cadencia de 5 días, que en la semana anterior dio 1.116 interacciones en Instagram."
       },
       {
         "type": "callout",
-        "lead": "2. Creatividad y formato: Boro: adaptar el contenido de Facebook",
-        "text": "Boro publicó 5 piezas por red, pero el alcance de Facebook cayó 56,2% (61.728 → 27.020) mientras el de Instagram subió 7,6%. Propongo no replicar idéntico cada reel en las dos redes: en Facebook, un carrusel o un video más largo con el plato o la cena a cuatro manos, y probar 1 o 2 horarios distintos."
+        "lead": "2. Creatividad y formato: Living by the light: un ángulo propio por marca",
+        "text": "La serie Living by the light salió en la misma semana en Wake Living, Wake Medellín y Wake BioHotel. Wake BioHotel, que publicó solo piezas de la serie, perdió 20,7% de alcance y su tasa de interacción en Instagram bajó de 2,37% a 1,60%; Wake Living bajó de 1,00% a 0,56%. HighLevel no da métricas por pieza, así que no podemos atribuirlo a una sola, pero conviene que cada marca tenga su propio plano, su gancho en los primeros segundos y su copy, y alternar la serie con piezas de experiencia (desayuno, habitaciones, naturaleza en BioHotel)."
       },
       {
         "type": "callout",
-        "lead": "3. Copy: Cerrar los copys con pregunta y completar los que faltan",
-        "text": "Los comentarios en Instagram quedaron en 19 (antes 17) frente a 166.636 de alcance, y Facebook sigue en 0 comentarios en las seis marcas. Propongo cerrar cada copy con una pregunta fácil y usar stickers de pregunta y encuesta en historias. En Notion siguen sin copy: Boro Post 1 Cuatro manos 1 (reel con pauta, 1 dic), Post 4 Cuatro manos 2 (carrusel con pauta, 4 dic) y Post 5 Cuatro manos 3 (reel con pauta, 7 dic); Silo Post 3 Brunch 25 y 1 (carrusel con pauta, 7 dic) y Post 5 Brunch 25 (30 nov)."
+        "lead": "3. Creatividad y formato: Silo: repetir lo que se comparte",
+        "text": "Silo fue la marca con más compartidos en Instagram en proporción a su alcance (52 compartidos sobre 18.610 de alcance; Wake Medellín, segunda, 143 sobre 54.605). Sus compartidos subieron de 31 a 52 y su Instagram creció 24,7% de alcance (14.920 → 18.610) con Post 3 Brunch 25 y 1, Post 4 Cócteles y Post 5 Festive. Propongo mantener reels de producto (cócteles, platos) con un dato útil para guardar o enviar a alguien, y llevar esa lógica al Brunch del 25."
       },
       {
         "type": "callout",
-        "lead": "4. Diseño y producción: Destrabar lo pendiente de la semana y lo del lunes 7",
-        "text": "Boro: Post 13 Cena a cuatro manos 3, Historia 8 Cena a cuatro manos 4 y la Historia extra Festive (30 nov) figuran Completadas pero sin archivo en Drive; Historia 3 Brunch (5 dic) sigue en revisión y sin archivo, e Historia 4 Cuatro manos (7 dic) sin archivo. Silo: Post 5 Brunch 25 en progreso desde el 30 nov. Wake BioHotel: Post 2 Decoración de navidad (4 dic) y Post 4 Living by the light 2 (9 dic) están En ajustes. Sastra: Post 2 Diciembre no pasa en una noche (9 dic) en Pausado y la Historia 4 video (30 nov) sin archivo."
+        "lead": "4. Copy: Copys que pidan respuesta y completar los que faltan",
+        "text": "Facebook sigue en 0 comentarios en las seis marcas y en Instagram hubo 19 comentarios frente a 188.567 de alcance. Propongo cerrar cada copy con una pregunta fácil y usar stickers de pregunta y encuesta en historias. En Notion siguen sin copy piezas de feed con pauta o próximas: Boro: Post 6 - Cuatro manos 4 (9 dic), Post 6B - Cuatro manos con platos (11 dic), Post 5 - Cuatro manos 3 (12 dic), Post 9 - Recap cuatro manos (15 dic), Post 2 - Festive 1 (17 dic); Silo: Post 3 - Brunch 25 y 1 (7 dic), Post 7 - Brunch 25 de diciembre (17 dic)."
       },
       {
         "type": "callout",
-        "lead": "5. Planeación: Wake Medellín: fechar todas las piezas y vigilar el alcance",
-        "text": "Wake Medellín publicó 4 por red y la parrilla solo tiene 2 piezas de feed con fecha en la semana; conviene registrar en Notion las otras 2 para poder comparar parrilla vs. publicado. Su alcance volvió a 177.087 (−31,8%), el nivel de la semana del 16–22 nov (179.999). Wake Living (−10,0%) y Silo (−8,0%) también bajaron: revisar con pauta si hubo cambios de inversión, porque HighLevel no separa orgánico de pagado."
+        "lead": "5. Diseño y producción: Destrabar lo pendiente desde el 14 dic",
+        "text": "Piezas desde el 14 dic que no están listas o no tienen archivo en Drive: Boro: Post 9 - Recap cuatro manos (15 dic, En proceso, sin archivo, sin copy), Historia 5 - brunch (19 dic, En revisión); Wake Living: Historia 3 - Reel (21 dic, Completada, sin archivo); Silo: Post 6 - Postres (14 dic, En ajustes), Corrección highlight (18 dic, Sin iniciar, sin archivo), Historia 4 - Brunch 25 y 1 (23 dic, Sin iniciar, sin archivo), Historia 5 - Fin de año (28 dic, Completada, sin archivo); Sastra: Post 4 - Los primeros 30 segundos en el cold plunge (15 dic, Pausado, sin archivo), Historia 4 - Repost video de la médica (21 dic, Sin iniciar, sin archivo), Post 6 - La mesa de diciembre, sin prohibiciones (Colaboración Silo) (21 dic, Pausado, sin archivo), Post 7 - Tres mitos de la recuperación (28 dic, Pausado, sin archivo), Post 10 - Longevity (sin fecha, Pausado, sin archivo, sin copy)."
       },
       {
         "type": "callout",
-        "lead": "6. Seguimiento: Seguidores ganados a la baja y dato del domingo",
-        "text": "Los seguidores ganados bajaron en cinco de las seis marcas (Boro 455 → 292, Wake Living 132 → 77, Wake Medellín 537 → 261, Wake BioHotel 99 → 94 y Sastra 22 → 18); solo subió Silo (114 → 124). El domingo 6 de Instagram aparece en 0 en todas, así que la cifra está subestimada; la releeremos el próximo lunes. Propongo un llamado a seguir la cuenta en los reels con más alcance y en historias destacadas."
+        "lead": "6. Planeación: Wake Medellín y Boro: parrilla y publicado deben coincidir",
+        "text": "Wake Medellín publicó 5 por red y la parrilla solo tenía 3 piezas de feed con fecha en la semana (pasó lo mismo la semana anterior): conviene registrar en Notion todo lo que sale para poder comparar. En Boro faltaron 2 de las 5 piezas de feed planeadas (viernes 11 y sábado 12); si se usaron solo como pauta, conviene marcarlo en Notion. HighLevel no separa orgánico de pagado: revisar con pauta los saltos de alcance de Boro (+50,6%) y Wake Living (+18,9%)."
+      },
+      {
+        "type": "callout",
+        "lead": "7. Seguimiento: Seguidores ganados y dato del domingo",
+        "text": "Los seguidores ganados subieron solo en Boro (352 → 382) y Sastra (19 → 27); bajaron en Wake Living (89 → 81), Wake Medellín (282 → 200), Wake BioHotel (109 → 66) y Silo (144 → 120). El domingo 13 de Instagram aparece en 0 en todas, así que la cifra está subestimada; la releeremos el próximo lunes. Propongo un llamado a seguir la cuenta en los reels con más alcance y en historias destacadas."
       },
       {
         "type": "text",
-        "text": "HighLevel no entrega métricas por publicación (las piezas no se publican desde su planificador) ni cuenta historias. Por eso las cifras son por semana y por red, y las historias no se pueden medir aquí: sin dato. Seguidores = seguidores ganados en el periodo. HighLevel no separa alcance orgánico de pagado. El domingo 6 de Instagram aparece en 0 seguidores en las seis marcas: posiblemente el dato aún no se carga."
+        "text": "HighLevel no entrega métricas por publicación (las piezas no se publican desde su planificador) ni cuenta historias. Por eso las cifras son por semana y por red, y las historias no se pueden medir aquí: sin dato. Seguidores = seguidores ganados en el periodo. HighLevel no separa alcance orgánico de pagado. El domingo 13 de Instagram aparece en 0 seguidores en las seis marcas: posiblemente el dato aún no se carga."
       },
       {
         "type": "text",
-        "text": "La semana 23–29 nov se volvió a leer hoy en HighLevel para comparar las dos semanas con el mismo corte; por eso puede diferir un poco del informe del 30 nov (por ejemplo, alcance total de Boro: 101.000 hoy, 99.632 el 30 nov)."
+        "text": "La semana 30 nov – 6 dic se volvió a leer hoy en HighLevel para comparar las dos semanas con el mismo corte; por eso puede diferir un poco del informe del 7 dic (por ejemplo, alcance total de Boro: 70.574 hoy, 69.265 el 7 dic)."
       }
     ]
   },
@@ -146,100 +153,69 @@ window.RRSS = {
       "metrics": {
         "facebook": {
           "account": "Boro Medellín",
-          "posts": 5,
-          "impressions": 34788,
-          "impressionsChangePct": -52.68,
-          "reach": 27020,
-          "reachChangePct": -56.23,
-          "likes": 111,
+          "posts": 3,
+          "impressions": 54156,
+          "impressionsChangePct": 55.67,
+          "reach": 44497,
+          "reachChangePct": 64.68,
+          "likes": 96,
           "comments": 0,
-          "shares": 11,
-          "followersGained": 47,
-          "interactionsChangePct": -31.07,
+          "shares": 2,
+          "followersGained": 36,
+          "interactionsChangePct": -19.67,
           "weeklyImpressions": [
-            73514,
-            34788
+            34788,
+            54156
           ]
         },
         "instagram": {
           "account": "@boro.medellin",
-          "posts": 5,
-          "impressions": 90076,
-          "impressionsChangePct": 28.01,
-          "reach": 42245,
-          "reachChangePct": 7.57,
-          "likes": 984,
-          "comments": 8,
-          "shares": 102,
-          "followersGained": 245,
-          "interactionsChangePct": 93.97,
+          "posts": 3,
+          "impressions": 123269,
+          "impressionsChangePct": 32.56,
+          "reach": 61764,
+          "reachChangePct": 41.81,
+          "likes": 540,
+          "comments": 5,
+          "shares": 90,
+          "followersGained": 346,
+          "interactionsChangePct": -43.1,
           "weeklyImpressions": [
-            70367,
-            90076
+            92994,
+            123269
           ]
         },
-        "totalImpressionsChangePct": -13.22,
-        "totalReachChangePct": -31.42
+        "totalImpressionsChangePct": 38.85,
+        "totalReachChangePct": 50.57
       },
       "metricsNote": null,
-      "diagnosis": "Alcance total 69.265 (−31,4%; antes 101.000). Facebook 27.020 (−56,2%), Instagram 42.245 (+7,6%). Impresiones 124.864 (−13,2%). Publicaciones: 5 por red, de lunes a viernes (antes 2). La parrilla tenía 5 piezas de feed en la semana: Post 13 Cena a cuatro manos 3 (30 nov), Post 1 Cuatro manos 1 (reel con pauta, 1 dic, estado Pautado), Post 3 Jaime Plaza 3 (reel, 3 dic), Post 4 Cuatro manos 2 (carrusel con pauta, 4 dic) y Post 10 Festive 5 (sábado 5 dic; HighLevel no muestra publicación el sábado, sí una el miércoles 2, sin pieza con esa fecha en Notion). Interacciones en Instagram: 1.094 (antes 564): 984 me gusta, 8 comentarios (antes 2) y 102 compartidos (antes 96). Tasa de interacción en Instagram 2,59% (antes 1,44%). En Facebook, 122 interacciones (antes 177). Seguidores ganados: 292 (antes 455), 245 de ellos en Instagram. Historias de la semana (HighLevel no mide historias: sin dato): Historia extra Festive y Historia 8 Cena a cuatro manos 4 (30 nov) Completadas sin archivo; Historia 1 Cuatro manos (3 dic) y Historia 2 Festive 2 (4 dic) Completadas; Historia 3 Brunch (5 dic) en revisión sin archivo.",
+      "diagnosis": "Alcance total 106.261 (+50,6%; antes 70.574). Facebook 44.497 (+64,7%), Instagram 61.764 (+41,8%). Impresiones 177.425 (+38,8%). Es la marca con mayor alza de alcance de la semana. 3 publicaciones por red (lunes 7, miércoles 9, jueves 10; antes 5). La parrilla tenía 5 piezas de feed con fecha en la semana: Post extra - Fotos limpias (sin formato, 7 dic, Completada); Post 6 - Cuatro manos 4 (carrusel con pauta, 9 dic, Pautado); Post 7 - Festive 4 (reel, 10 dic, Completada); Post 6B - Cuatro manos con platos (carrusel con pauta, 11 dic, Pautado); Post 5 - Cuatro manos 3 (reel con pauta, 12 dic, Pautado). HighLevel no muestra publicación el viernes 11 ni el sábado 12. Interacciones en Instagram: 635 (antes 1.116): 540 me gusta, 5 comentarios (antes 8) y 90 compartidos (antes 104). Tasa de interacción en Instagram 1,03% (antes 2,56%). En Facebook, 98 interacciones (antes 122). Seguidores ganados: 382 (antes 352), 346 de ellos en Instagram. Historias de la semana (HighLevel no mide historias: sin dato): Historia extra - Chef en casa (historias, 7 dic, Completada); Historia 4 - Cuatro manos (historias con pauta, 7 dic, Pautado); Historia 5 - Festive 3 (historias, 8 dic, Completada); Historia 3 - Cuatro manos (historias con pauta, 10 dic, Pautado); Historia extra - Chef en casa (historias, 11 dic, Completada); Historia 3 - brunch (historias, 12 dic, Programado).",
       "parrillaCurrent": "https://app.notion.com/p/41b6a11aa4fb804d9517fc035ae87659",
       "parrillaUpcoming": "https://app.notion.com/p/41b6a11aa4fb804d9517fc035ae87659",
       "creatives": [
         {
-          "date": "2026-11-30",
-          "title": "Historia extra - Festive",
-          "format": "Historias",
+          "date": "2026-12-07",
+          "title": "Post extra - Fotos limpias",
+          "format": "",
           "status": "Completed",
-          "copy": "",
+          "copy": "Desde Diacá, en Guatemala, Débora Fadul ha construido una propuesta gastronómica que reivindica los ingredientes nativos, los saberes ancestrales y el trabajo de los pequeños productores. Una cocina que encuentra en la biodiversidad de su país nuevas posibilidades de expresión.\n\nReconocida como la mejor chef femenina de Latinoamérica 2026, su visión se encuentra con la de Jaime Rodríguez en una misma convicción: conocer el territorio para transformar el producto sin perder su esencia.\n\nEste 12 de diciembre, se reúnen en Boro en una cena a cuatro manos.\nReserve su mesa a través del enlace en nuestra biografía.",
           "images": [
             {
-              "id": "ph_4256a11aa4fb80bdb3c0f0d181c2daf5",
-              "src": "assets/img/rrss/ph_4256a11aa4fb80bdb3c0f0d181c2daf5.jpg"
+              "id": "1wSa53p_f6oLOBeg-8zW9wopw8oVDZ3YA",
+              "src": "assets/img/rrss/1wSa53p_f6oLOBeg-8zW9wopw8oVDZ3YA.jpg"
             }
           ],
           "links": [
             {
-              "label": "Carpeta Drive",
-              "url": "https://drive.google.com/drive/folders/1jRHwKLOH4cmCCj0ImaLAVDm54VTfXKwR?usp=sharing"
-            }
-          ],
-          "notion": "https://app.notion.com/p/4256a11aa4fb80bdb3c0f0d181c2daf5"
-        },
-        {
-          "date": "2026-11-30",
-          "title": "Post 13 - Cena a cuatro manos 3",
-          "format": "Post, Pauta",
-          "status": "Completed",
-          "copy": "Una mesa. Cuatro manos. Dos maneras de entender la cocina.\n\nJaime Rodríguez recibe en Boro a \\[Nombre del chef invitado\\] para un encuentro que reúne dos miradas sobre el producto, la técnica y el territorio.\n\n\\[Fecha\\] · Boro, Medellín.\nReservas e información a través del enlace en nuestra biografía.",
-          "images": [
+              "label": "Archivo 1",
+              "url": "https://drive.google.com/file/d/1wSa53p_f6oLOBeg-8zW9wopw8oVDZ3YA/view"
+            },
             {
-              "id": "ph_7fb6a11aa4fb82258b7201a2e31c6209",
-              "src": "assets/img/rrss/ph_7fb6a11aa4fb82258b7201a2e31c6209.jpg"
+              "label": "Archivo 2",
+              "url": "https://drive.google.com/file/d/1o6XUmwOEDmPJ2UFP-ApDakZZDDhnTP_b/view"
             }
           ],
-          "links": [
-            {
-              "label": "Carpeta Drive",
-              "url": "https://drive.google.com/drive/folders/1o4D3JG_towfUE3sg27UO9ubh3NoUBeIw?usp=drive_link"
-            }
-          ],
-          "notion": "https://app.notion.com/p/7fb6a11aa4fb82258b7201a2e31c6209"
-        },
-        {
-          "date": "2026-11-30",
-          "title": "Historia 8 - Cena a cuatro manos 4",
-          "format": "Historias, Pauta",
-          "status": "Completed",
-          "copy": "H1: DOS COCINAS RECONOCIDAS INTERNACIONALMENTE.\nH2: DÉBORA FADUL\nChef de Diacá, Guatemala. \n#37 Latin America’s 50 best restaurants 2025.\nThe Best Terroir Award 2025.\n3 Cuchillos · The Best Chef Awards.\nH3: JAIME RODRÍGUEZ\nChef de Celele, Cartagena.\n#31 · The World's 50 Best Restaurants 2026.\n3 Cuchillos · The Best Chef Awards 2025\nThe Best Terroir Award 2024\nH4: UNA CENA A CUATRO MANOS\n8 tiempos con maridaje.\n\n12 de diciembre · BORO, MEDELLÍN\n\\$450.000\nSin maridaje: \\$350.000\n\nRESERVE SU CUPO",
-          "images": [
-            {
-              "id": "ph_3f96a11aa4fb80f9be3bebc31ca09e6a",
-              "src": "assets/img/rrss/ph_3f96a11aa4fb80f9be3bebc31ca09e6a.jpg"
-            }
-          ],
-          "links": [],
-          "notion": "https://app.notion.com/p/3f96a11aa4fb80f9be3bebc31ca09e6a"
+          "notion": "https://app.notion.com/p/42f6a11aa4fb80d9b281ff3b7b0e694d"
         },
         {
           "date": "2026-12-11",
@@ -353,7 +329,7 @@ window.RRSS = {
           "date": "2026-12-11",
           "title": "Post 6B - Cuatro manos con platos",
           "format": "Carrusel, Pauta",
-          "status": "Completed",
+          "status": "Pautado",
           "copy": "",
           "images": [
             {
@@ -373,7 +349,7 @@ window.RRSS = {
           "date": "2026-12-10",
           "title": "Historia 3 - Cuatro manos",
           "format": "Historias, Pauta",
-          "status": "Completed",
+          "status": "Pautado",
           "copy": "",
           "images": [
             {
@@ -393,7 +369,7 @@ window.RRSS = {
           "date": "2026-12-07",
           "title": "Historia 4 - Cuatro manos",
           "format": "Historias, Pauta",
-          "status": "Completed",
+          "status": "Pautado",
           "copy": "",
           "images": [
             {
@@ -413,7 +389,7 @@ window.RRSS = {
           "date": "2026-12-09",
           "title": "Post 6 - Cuatro manos 4",
           "format": "Carrusel, Pauta",
-          "status": "Under review",
+          "status": "Pautado",
           "copy": "",
           "images": [
             {
@@ -457,18 +433,23 @@ window.RRSS = {
           "copy": "",
           "images": [
             {
-              "id": "ph_41b6a11aa4fb80f9be6cfd9b576c8aec",
-              "src": "assets/img/rrss/ph_41b6a11aa4fb80f9be6cfd9b576c8aec.jpg"
+              "id": "1-2hiYYBj8xYxe8SVtdFGanMLBlhkv-nN",
+              "src": "assets/img/rrss/1-2hiYYBj8xYxe8SVtdFGanMLBlhkv-nN.jpg"
             }
           ],
-          "links": [],
+          "links": [
+            {
+              "label": "Carpeta Drive",
+              "url": "https://drive.google.com/drive/folders/1I_6OIM0c_9AxJjtWiBveynmTDe8r92Fw?usp=drive_link"
+            }
+          ],
           "notion": "https://app.notion.com/p/41b6a11aa4fb80f9be6cfd9b576c8aec"
         },
         {
           "date": "2026-12-12",
           "title": "Historia 3 - brunch",
           "format": "Historias",
-          "status": "Under review",
+          "status": "Programado",
           "copy": "",
           "images": [
             {
@@ -488,22 +469,31 @@ window.RRSS = {
           "date": "2026-12-15",
           "title": "Historia 4 - reservas",
           "format": "Historias",
-          "status": "Not started",
+          "status": "Completed",
           "copy": "",
           "images": [
             {
-              "id": "ph_41b6a11aa4fb80d39e8bdf0210b5c9fa",
-              "src": "assets/img/rrss/ph_41b6a11aa4fb80d39e8bdf0210b5c9fa.jpg"
+              "id": "16Emx57xgPISV3R3ReGKVLwWrx-6cgVMF",
+              "src": "assets/img/rrss/16Emx57xgPISV3R3ReGKVLwWrx-6cgVMF.jpg"
             }
           ],
-          "links": [],
+          "links": [
+            {
+              "label": "Archivo 1",
+              "url": "https://drive.google.com/file/d/16Emx57xgPISV3R3ReGKVLwWrx-6cgVMF/view"
+            },
+            {
+              "label": "Archivo 2",
+              "url": "https://drive.google.com/file/d/1tVRVxOk1a5fJZBlr4RW-QZ8KIYXfV76K/view"
+            }
+          ],
           "notion": "https://app.notion.com/p/41b6a11aa4fb80d39e8bdf0210b5c9fa"
         },
         {
           "date": "2026-12-03",
           "title": "Historia 1 - cuatro manos",
           "format": "Historias, Pauta",
-          "status": "Completed",
+          "status": "Pautado",
           "copy": "",
           "images": [
             {
@@ -527,11 +517,16 @@ window.RRSS = {
           "copy": "",
           "images": [
             {
-              "id": "ph_41b6a11aa4fb803cb202f2360575cbf4",
-              "src": "assets/img/rrss/ph_41b6a11aa4fb803cb202f2360575cbf4.jpg"
+              "id": "1dgCLaHp0rY2Fcwgs206loJ0TET5J1Iwb",
+              "src": "assets/img/rrss/1dgCLaHp0rY2Fcwgs206loJ0TET5J1Iwb.jpg"
             }
           ],
-          "links": [],
+          "links": [
+            {
+              "label": "Carpeta Drive",
+              "url": "https://drive.google.com/drive/folders/1BGbLCIschYqJ-vnzo75I9RPW4BWxIp34?usp=drive_link"
+            }
+          ],
           "notion": "https://app.notion.com/p/41b6a11aa4fb803cb202f2360575cbf4"
         },
         {
@@ -559,7 +554,7 @@ window.RRSS = {
           "notion": "https://app.notion.com/p/41b6a11aa4fb80ed8281c456c8c4b708"
         },
         {
-          "date": "2026-12-08",
+          "date": "2026-12-16",
           "title": "Post 5 - Platos",
           "format": "Carrusel",
           "status": "Completed",
@@ -586,7 +581,7 @@ window.RRSS = {
           "date": "2026-12-04",
           "title": "Post 4 - Cuatro manos 2",
           "format": "Carrusel, Pauta",
-          "status": "Completed",
+          "status": "Pautado",
           "copy": "",
           "images": [
             {
@@ -606,7 +601,7 @@ window.RRSS = {
           "date": "2026-12-28",
           "title": "Post 11 - Festive 6",
           "format": "Reel",
-          "status": "Not started",
+          "status": "Completed",
           "copy": "Celebre Navidad y Año Nuevo en Boro con dos propuestas gastronómicas de Jaime Rodríguez:\n24 DE DICIEMBRE\n5 tiempos + maridaje.\nCOP \\$550.000 por persona · 76 cupos.\n\n31 DE DICIEMBRE\n7 tiempos + maridaje de vinos y cócteles + música en vivo + brindis con espumoso + uvas de medianoche.\nCOP \\$750.000 por persona · 70 cupos.\n\nBoro · Provenza, Medellín.\nCupos limitados. Reserve su mesa.",
           "images": [
             {
@@ -618,6 +613,10 @@ window.RRSS = {
             {
               "label": "Archivo 1",
               "url": "https://drive.google.com/file/d/1n_jIt4baydDgflx0cSWmSiR4bU9upZRM/view"
+            },
+            {
+              "label": "Carpeta Drive",
+              "url": "https://drive.google.com/drive/folders/1292T3xQHVMnfAYcklnYqUYe7wntKYkCc?usp=share_link"
             }
           ],
           "notion": "https://app.notion.com/p/41b6a11aa4fb80449d6be6ceb5a06023"
@@ -670,7 +669,7 @@ window.RRSS = {
           "date": "2026-12-15",
           "title": "Post 9 - Recap cuatro manos",
           "format": "Reel, Pauta",
-          "status": "Not started",
+          "status": "In progress",
           "copy": "",
           "images": [
             {
@@ -706,10 +705,10 @@ window.RRSS = {
           "notion": "https://app.notion.com/p/41b6a11aa4fb80438a3cc4566d1bbff8"
         },
         {
-          "date": "2026-12-07",
+          "date": "2026-12-12",
           "title": "Post 5 - Cuatro manos 3",
           "format": "Reel, Pauta",
-          "status": "Completed",
+          "status": "Pautado",
           "copy": "",
           "images": [
             {
@@ -776,70 +775,6 @@ window.RRSS = {
       ],
       "upcoming": [
         {
-          "date": "2026-12-11",
-          "title": "Historia extra - Chef en casa",
-          "format": "Historias",
-          "status": "Completed",
-          "copy": "",
-          "images": [
-            {
-              "id": "1sIPo3Dyyn2msRx1c1kVXH92Fd5uyGa-L",
-              "src": "assets/img/rrss/1sIPo3Dyyn2msRx1c1kVXH92Fd5uyGa-L.jpg"
-            }
-          ],
-          "links": [
-            {
-              "label": "Archivo 1",
-              "url": "https://drive.google.com/file/d/1sIPo3Dyyn2msRx1c1kVXH92Fd5uyGa-L/view"
-            }
-          ],
-          "notion": "https://app.notion.com/p/4296a11aa4fb80c68d69ef5c367c6cdb"
-        },
-        {
-          "date": "2026-12-07",
-          "title": "Historia extra - Chef en casa",
-          "format": "Historias",
-          "status": "Completed",
-          "copy": "",
-          "images": [
-            {
-              "id": "1m5qSdeZrcL1eaGMaVxuEGx08i3XoaRh0",
-              "src": "assets/img/rrss/1m5qSdeZrcL1eaGMaVxuEGx08i3XoaRh0.jpg"
-            }
-          ],
-          "links": [
-            {
-              "label": "Archivo 1",
-              "url": "https://drive.google.com/file/d/1m5qSdeZrcL1eaGMaVxuEGx08i3XoaRh0/view"
-            }
-          ],
-          "notion": "https://app.notion.com/p/4296a11aa4fb807098d9e074ef88b665"
-        },
-        {
-          "date": "2026-12-08",
-          "title": "Historia 5 - Festive 3",
-          "format": "Historias",
-          "status": "Completed",
-          "copy": "",
-          "images": [
-            {
-              "id": "17AYPj_9UUNaKu1R12gYlT96iE9Farvy1",
-              "src": "assets/img/rrss/17AYPj_9UUNaKu1R12gYlT96iE9Farvy1.jpg"
-            }
-          ],
-          "links": [
-            {
-              "label": "Archivo 1",
-              "url": "https://drive.google.com/file/d/17AYPj_9UUNaKu1R12gYlT96iE9Farvy1/view"
-            },
-            {
-              "label": "Archivo 2",
-              "url": "https://drive.google.com/file/d/1M2mIse_EYGVqSPg9ru81hiofhc_7C-Jz/view"
-            }
-          ],
-          "notion": "https://app.notion.com/p/4256a11aa4fb80a2bcf7c8986e216b58"
-        },
-        {
           "date": "2026-12-17",
           "title": "Post 2 - Festive 1",
           "format": "Carrusel",
@@ -858,86 +793,6 @@ window.RRSS = {
             }
           ],
           "notion": "https://app.notion.com/p/4256a11aa4fb80d28776f15da3189caa"
-        },
-        {
-          "date": "2026-12-11",
-          "title": "Post 6B - Cuatro manos con platos",
-          "format": "Carrusel, Pauta",
-          "status": "Completed",
-          "copy": "",
-          "images": [
-            {
-              "id": "1a25PUyjhsYw-d_2UcQ3bKRKcr0upNUKe",
-              "src": "assets/img/rrss/1a25PUyjhsYw-d_2UcQ3bKRKcr0upNUKe.jpg"
-            }
-          ],
-          "links": [
-            {
-              "label": "Carpeta Drive",
-              "url": "https://drive.google.com/drive/folders/1SeBn0Qulgu8wY8SwItBjaD2lrprNjQq6?usp=drive_link"
-            }
-          ],
-          "notion": "https://app.notion.com/p/4236a11aa4fb80f4a019f58e2c0f8b6a"
-        },
-        {
-          "date": "2026-12-10",
-          "title": "Historia 3 - Cuatro manos",
-          "format": "Historias, Pauta",
-          "status": "Completed",
-          "copy": "",
-          "images": [
-            {
-              "id": "1iiZ1zkWRIO1kxajjt1IrlcQUrG1hvZW4",
-              "src": "assets/img/rrss/1iiZ1zkWRIO1kxajjt1IrlcQUrG1hvZW4.jpg"
-            }
-          ],
-          "links": [
-            {
-              "label": "Carpeta Drive",
-              "url": "https://drive.google.com/drive/folders/1iPGuZJ3yQZ09Wr6JgoQ4oajQ0oHLBe8y?usp=drive_link"
-            }
-          ],
-          "notion": "https://app.notion.com/p/4216a11aa4fb80ac9369e14d040932d5"
-        },
-        {
-          "date": "2026-12-07",
-          "title": "Historia 4 - Cuatro manos",
-          "format": "Historias, Pauta",
-          "status": "Completed",
-          "copy": "",
-          "images": [
-            {
-              "id": "1a25PUyjhsYw-d_2UcQ3bKRKcr0upNUKe",
-              "src": "assets/img/rrss/1a25PUyjhsYw-d_2UcQ3bKRKcr0upNUKe.jpg"
-            }
-          ],
-          "links": [
-            {
-              "label": "Carpeta Drive",
-              "url": "https://drive.google.com/drive/folders/1SeBn0Qulgu8wY8SwItBjaD2lrprNjQq6?usp=drive_link"
-            }
-          ],
-          "notion": "https://app.notion.com/p/4216a11aa4fb80f79ddecfcddd787f48"
-        },
-        {
-          "date": "2026-12-09",
-          "title": "Post 6 - Cuatro manos 4",
-          "format": "Carrusel, Pauta",
-          "status": "Under review",
-          "copy": "",
-          "images": [
-            {
-              "id": "1ZIovk6Darw6ABam4CT2xuVNOzg4IzaZ0",
-              "src": "assets/img/rrss/1ZIovk6Darw6ABam4CT2xuVNOzg4IzaZ0.jpg"
-            }
-          ],
-          "links": [
-            {
-              "label": "Archivo 1",
-              "url": "https://drive.google.com/file/d/1ZIovk6Darw6ABam4CT2xuVNOzg4IzaZ0/view"
-            }
-          ],
-          "notion": "https://app.notion.com/p/4216a11aa4fb8075b0a4f2a4f9e1838b"
         },
         {
           "date": "2026-12-28",
@@ -967,46 +822,40 @@ window.RRSS = {
           "copy": "",
           "images": [
             {
-              "id": "ph_41b6a11aa4fb80f9be6cfd9b576c8aec",
-              "src": "assets/img/rrss/ph_41b6a11aa4fb80f9be6cfd9b576c8aec.jpg"
-            }
-          ],
-          "links": [],
-          "notion": "https://app.notion.com/p/41b6a11aa4fb80f9be6cfd9b576c8aec"
-        },
-        {
-          "date": "2026-12-12",
-          "title": "Historia 3 - brunch",
-          "format": "Historias",
-          "status": "Under review",
-          "copy": "",
-          "images": [
-            {
-              "id": "1ffFgt2xJzCGzVlqH--bUfaFwqZYPT8q-",
-              "src": "assets/img/rrss/1ffFgt2xJzCGzVlqH--bUfaFwqZYPT8q-.jpg"
+              "id": "1-2hiYYBj8xYxe8SVtdFGanMLBlhkv-nN",
+              "src": "assets/img/rrss/1-2hiYYBj8xYxe8SVtdFGanMLBlhkv-nN.jpg"
             }
           ],
           "links": [
             {
               "label": "Carpeta Drive",
-              "url": "https://drive.google.com/drive/folders/1ePi3O2dYU3ZjhMVS_GrO6Do6YG8E2rwE?usp=share_link"
+              "url": "https://drive.google.com/drive/folders/1I_6OIM0c_9AxJjtWiBveynmTDe8r92Fw?usp=drive_link"
             }
           ],
-          "notion": "https://app.notion.com/p/41b6a11aa4fb80aa8c5fc774e95dac8a"
+          "notion": "https://app.notion.com/p/41b6a11aa4fb80f9be6cfd9b576c8aec"
         },
         {
           "date": "2026-12-15",
           "title": "Historia 4 - reservas",
           "format": "Historias",
-          "status": "Not started",
+          "status": "Completed",
           "copy": "",
           "images": [
             {
-              "id": "ph_41b6a11aa4fb80d39e8bdf0210b5c9fa",
-              "src": "assets/img/rrss/ph_41b6a11aa4fb80d39e8bdf0210b5c9fa.jpg"
+              "id": "16Emx57xgPISV3R3ReGKVLwWrx-6cgVMF",
+              "src": "assets/img/rrss/16Emx57xgPISV3R3ReGKVLwWrx-6cgVMF.jpg"
             }
           ],
-          "links": [],
+          "links": [
+            {
+              "label": "Archivo 1",
+              "url": "https://drive.google.com/file/d/16Emx57xgPISV3R3ReGKVLwWrx-6cgVMF/view"
+            },
+            {
+              "label": "Archivo 2",
+              "url": "https://drive.google.com/file/d/1tVRVxOk1a5fJZBlr4RW-QZ8KIYXfV76K/view"
+            }
+          ],
           "notion": "https://app.notion.com/p/41b6a11aa4fb80d39e8bdf0210b5c9fa"
         },
         {
@@ -1034,7 +883,7 @@ window.RRSS = {
           "notion": "https://app.notion.com/p/41b6a11aa4fb80ed8281c456c8c4b708"
         },
         {
-          "date": "2026-12-08",
+          "date": "2026-12-16",
           "title": "Post 5 - Platos",
           "format": "Carrusel",
           "status": "Completed",
@@ -1061,7 +910,7 @@ window.RRSS = {
           "date": "2026-12-28",
           "title": "Post 11 - Festive 6",
           "format": "Reel",
-          "status": "Not started",
+          "status": "Completed",
           "copy": "Celebre Navidad y Año Nuevo en Boro con dos propuestas gastronómicas de Jaime Rodríguez:\n24 DE DICIEMBRE\n5 tiempos + maridaje.\nCOP \\$550.000 por persona · 76 cupos.\n\n31 DE DICIEMBRE\n7 tiempos + maridaje de vinos y cócteles + música en vivo + brindis con espumoso + uvas de medianoche.\nCOP \\$750.000 por persona · 70 cupos.\n\nBoro · Provenza, Medellín.\nCupos limitados. Reserve su mesa.",
           "images": [
             {
@@ -1073,6 +922,10 @@ window.RRSS = {
             {
               "label": "Archivo 1",
               "url": "https://drive.google.com/file/d/1n_jIt4baydDgflx0cSWmSiR4bU9upZRM/view"
+            },
+            {
+              "label": "Carpeta Drive",
+              "url": "https://drive.google.com/drive/folders/1292T3xQHVMnfAYcklnYqUYe7wntKYkCc?usp=share_link"
             }
           ],
           "notion": "https://app.notion.com/p/41b6a11aa4fb80449d6be6ceb5a06023"
@@ -1101,7 +954,7 @@ window.RRSS = {
           "date": "2026-12-15",
           "title": "Post 9 - Recap cuatro manos",
           "format": "Reel, Pauta",
-          "status": "Not started",
+          "status": "In progress",
           "copy": "",
           "images": [
             {
@@ -1111,54 +964,6 @@ window.RRSS = {
           ],
           "links": [],
           "notion": "https://app.notion.com/p/41b6a11aa4fb809693f3c62bd6728a56"
-        },
-        {
-          "date": "2026-12-10",
-          "title": "Post 7 - Festive 4",
-          "format": "Reel",
-          "status": "Completed",
-          "copy": "Este diciembre, Boro presenta dos encuentros gastronómicos para celebrar las festividades con la cocina de Jaime Rodríguez:\n24 DE DICIEMBRE · NAVIDAD\nMenú de 5 tiempos con maridaje.\nCOP \\$550.000 por persona · 76 cupos.\n\n31 DE DICIEMBRE · FIN DE AÑO\nMenú de 7 tiempos con maridaje de vinos y cócteles, música en vivo, brindis con espumoso y uvas de medianoche.\nCOP \\$750.000 por persona · 70 cupos.\n\nBoro · Provenza, Medellín.\nReserve su lugar.",
-          "images": [
-            {
-              "id": "1V36-sDz9a9CC2gRdN-DPyYkQvbYgFyO2",
-              "src": "assets/img/rrss/1V36-sDz9a9CC2gRdN-DPyYkQvbYgFyO2.jpg"
-            }
-          ],
-          "links": [
-            {
-              "label": "Archivo 1",
-              "url": "https://drive.google.com/file/d/1V36-sDz9a9CC2gRdN-DPyYkQvbYgFyO2/view"
-            },
-            {
-              "label": "Carpeta Drive",
-              "url": "https://drive.google.com/drive/folders/1myOojwYHStOzfSPQ6STV1cX1jBvPpOhL?usp=share_link"
-            }
-          ],
-          "notion": "https://app.notion.com/p/41b6a11aa4fb80438a3cc4566d1bbff8"
-        },
-        {
-          "date": "2026-12-07",
-          "title": "Post 5 - Cuatro manos 3",
-          "format": "Reel, Pauta",
-          "status": "Completed",
-          "copy": "",
-          "images": [
-            {
-              "id": "1Ecsl7mDWpb_RQJEw025fJ9Hwmf0OzB-e",
-              "src": "assets/img/rrss/1Ecsl7mDWpb_RQJEw025fJ9Hwmf0OzB-e.jpg"
-            }
-          ],
-          "links": [
-            {
-              "label": "Archivo 1",
-              "url": "https://drive.google.com/file/d/1Ecsl7mDWpb_RQJEw025fJ9Hwmf0OzB-e/view"
-            },
-            {
-              "label": "Carpeta Drive",
-              "url": "https://drive.google.com/drive/folders/19oNB8zh_7Vjzlw64JAh1t8vlVXMfeZ8l?usp=share_link"
-            }
-          ],
-          "notion": "https://app.notion.com/p/41b6a11aa4fb80f49ff7f863baaef08d"
         }
       ]
     },
@@ -1171,81 +976,45 @@ window.RRSS = {
         "facebook": {
           "account": "Wake",
           "posts": 2,
-          "impressions": 38116,
-          "impressionsChangePct": -10.43,
-          "reach": 31176,
-          "reachChangePct": -8.58,
-          "likes": 45,
+          "impressions": 40269,
+          "impressionsChangePct": 5.65,
+          "reach": 34237,
+          "reachChangePct": 9.82,
+          "likes": 61,
           "comments": 0,
           "shares": 0,
-          "followersGained": 11,
-          "interactionsChangePct": -48.86,
+          "followersGained": 12,
+          "interactionsChangePct": 35.56,
           "weeklyImpressions": [
-            42555,
-            38116
+            38116,
+            40269
           ]
         },
         "instagram": {
           "account": "@wake.living",
           "posts": 2,
-          "impressions": 39172,
-          "impressionsChangePct": -2.64,
-          "reach": 27807,
-          "reachChangePct": -11.44,
-          "likes": 256,
-          "comments": 1,
-          "shares": 28,
-          "followersGained": 66,
-          "interactionsChangePct": 56.59,
+          "impressions": 40215,
+          "impressionsChangePct": -0.99,
+          "reach": 37078,
+          "reachChangePct": 28.82,
+          "likes": 189,
+          "comments": 2,
+          "shares": 17,
+          "followersGained": 69,
+          "interactionsChangePct": -27.53,
           "weeklyImpressions": [
-            40233,
-            39172
+            40618,
+            40215
           ]
         },
-        "totalImpressionsChangePct": -6.64,
-        "totalReachChangePct": -9.95
+        "totalImpressionsChangePct": 2.22,
+        "totalReachChangePct": 18.94
       },
       "metricsNote": null,
-      "diagnosis": "Alcance total 58.983 (−10,0%; antes 65.502). Facebook 31.176 (−8,6%), Instagram 27.807 (−11,4%). Impresiones 77.288 (−6,6%). 2 publicaciones por red (miércoles 2 y viernes 4), igual que la semana anterior: coinciden con Post 1 Detalles (carrusel, 2 dic) y Post 2 Living by the light 1 (reel, 4 dic), ambos Completados con copy. Interacciones en Instagram: 285 (antes 182): 256 me gusta, 1 comentario (antes 2) y 28 compartidos (antes 13). Tasa de interacción en Instagram 1,02% (antes 0,58%). En Facebook, 45 interacciones (antes 88). Seguidores ganados: 77 (antes 132), 66 de ellos en Instagram. Historia 5 Vistas (30 nov) Completada (sin dato de HighLevel).",
+      "diagnosis": "Alcance total 71.315 (+18,9%; antes 59.959). Facebook 34.237 (+9,8%), Instagram 37.078 (+28,8%). Impresiones 80.484 (+2,2%). 2 publicaciones por red (miércoles 9, viernes 11; antes 2). La parrilla tenía 2 piezas de feed con fecha en la semana: Post 3 - Living by the light 3 (reel, 9 dic, Completada); Post 6 - Tomas profesionales (reel, 11 dic, Completada). Interacciones en Instagram: 208 (antes 287): 189 me gusta, 2 comentarios (antes 1) y 17 compartidos (antes 29). Tasa de interacción en Instagram 0,56% (antes 1,00%). En Facebook, 61 interacciones (antes 45). Seguidores ganados: 81 (antes 89), 69 de ellos en Instagram. Historias de la semana (HighLevel no mide historias: sin dato): Historia 1 - Fachada (historias, 7 dic, Completada).",
       "parrillaCurrent": "https://app.notion.com/p/4166a11aa4fb80be8806f0aa20d0b0cc",
       "parrillaUpcoming": "https://app.notion.com/p/4166a11aa4fb80be8806f0aa20d0b0cc",
       "creatives": [
-        {
-          "date": "2026-11-30",
-          "title": "Historia 5 - Vistas",
-          "format": "Historias",
-          "status": "Completed",
-          "copy": "",
-          "images": [
-            {
-              "id": "1DTW7ICF2bEJnZA3NrENOBUf4irxYev79",
-              "src": "assets/img/rrss/1DTW7ICF2bEJnZA3NrENOBUf4irxYev79.jpg"
-            },
-            {
-              "id": "1xSqWsQ4rQ_Ob4eKrbrQD2jqKBt77E1zj",
-              "src": "assets/img/rrss/1xSqWsQ4rQ_Ob4eKrbrQD2jqKBt77E1zj.jpg"
-            },
-            {
-              "id": "14IIvH3JiubSg9YuojXpnM0g4uieBmFDG",
-              "src": "assets/img/rrss/14IIvH3JiubSg9YuojXpnM0g4uieBmFDG.jpg"
-            }
-          ],
-          "links": [
-            {
-              "label": "Archivo 1",
-              "url": "https://drive.google.com/file/d/1DTW7ICF2bEJnZA3NrENOBUf4irxYev79/view"
-            },
-            {
-              "label": "Archivo 2",
-              "url": "https://drive.google.com/file/d/1xSqWsQ4rQ_Ob4eKrbrQD2jqKBt77E1zj/view"
-            },
-            {
-              "label": "Archivo 3",
-              "url": "https://drive.google.com/file/d/14IIvH3JiubSg9YuojXpnM0g4uieBmFDG/view"
-            }
-          ],
-          "notion": "https://app.notion.com/p/3eb6a11aa4fb80e0b0c9ca7c8f8cba52"
-        },
         {
           "date": "2026-12-28",
           "title": "Historia 4 - Fin de año",
@@ -1357,7 +1126,7 @@ window.RRSS = {
           "date": "2026-12-11",
           "title": "Post 6 - Tomas profesionales",
           "format": "Reel",
-          "status": "Not started",
+          "status": "Completed",
           "copy": "From the spaces we move through to the moments we make our own.\n\nA quieter way to experience the city.\nWake Living.",
           "images": [
             {
@@ -1369,6 +1138,10 @@ window.RRSS = {
             {
               "label": "Archivo 1",
               "url": "https://drive.google.com/file/d/1FEROk-Gj6VPYOUTBOwf6r_m66b5BRBtQ/view"
+            },
+            {
+              "label": "Carpeta Drive",
+              "url": "https://drive.google.com/drive/folders/1MCgWjt0CHrXCDIDD9Y4gGVzCOG0syH1w?usp=share_link"
             }
           ],
           "notion": "https://app.notion.com/p/4166a11aa4fb8051abeec014ad809de1"
@@ -1376,19 +1149,27 @@ window.RRSS = {
         {
           "date": "2026-12-18",
           "title": "Post 5 - Fotos Mateo Soto",
-          "format": "Post",
-          "status": "En ajustes",
+          "format": "Carrusel",
+          "status": "Completed",
           "copy": "A different perspective.\nWhere architecture meets Medellín’s skyline.\n\nWake Living.",
           "images": [
             {
-              "id": "1-8wLoyfy7P1xPWJkTEsodVIOYm4A2dlT",
-              "src": "assets/img/rrss/1-8wLoyfy7P1xPWJkTEsodVIOYm4A2dlT.jpg"
+              "id": "1X5sqSVSDmCrXTPOXhKteYDs-zokcBXku",
+              "src": "assets/img/rrss/1X5sqSVSDmCrXTPOXhKteYDs-zokcBXku.jpg"
             }
           ],
           "links": [
             {
               "label": "Archivo 1",
-              "url": "https://drive.google.com/file/d/1-8wLoyfy7P1xPWJkTEsodVIOYm4A2dlT/view"
+              "url": "https://drive.google.com/file/d/1X5sqSVSDmCrXTPOXhKteYDs-zokcBXku/view"
+            },
+            {
+              "label": "Archivo 2",
+              "url": "https://drive.google.com/file/d/1sKc41vX1C7XicEAv0bJs3s3QHQuAXLAw/view"
+            },
+            {
+              "label": "Archivo 3",
+              "url": "https://drive.google.com/file/d/1Ytg1jsyfPCiomv53lh_9rY2PW5G5AMxH/view"
             }
           ],
           "notion": "https://app.notion.com/p/4166a11aa4fb80d9a2f7d9f358ac0c25"
@@ -1547,26 +1328,6 @@ window.RRSS = {
           "notion": "https://app.notion.com/p/4166a11aa4fb80beb5b5d390220d3996"
         },
         {
-          "date": "2026-12-07",
-          "title": "Historia 1 - Fachada",
-          "format": "Historias",
-          "status": "Completed",
-          "copy": "",
-          "images": [
-            {
-              "id": "1HGTkq4hJe7qYR-oyl1Ilo2KneHPUiXKS",
-              "src": "assets/img/rrss/1HGTkq4hJe7qYR-oyl1Ilo2KneHPUiXKS.jpg"
-            }
-          ],
-          "links": [
-            {
-              "label": "Archivo 1",
-              "url": "https://drive.google.com/file/d/1HGTkq4hJe7qYR-oyl1Ilo2KneHPUiXKS/view"
-            }
-          ],
-          "notion": "https://app.notion.com/p/4166a11aa4fb8035b707eec8655f3a08"
-        },
-        {
           "date": "2026-12-28",
           "title": "Post 7 - One Pah",
           "format": "Reel",
@@ -1591,68 +1352,32 @@ window.RRSS = {
           "notion": "https://app.notion.com/p/4166a11aa4fb80b4ad9ce822b53036ca"
         },
         {
-          "date": "2026-12-11",
-          "title": "Post 6 - Tomas profesionales",
-          "format": "Reel",
-          "status": "Not started",
-          "copy": "From the spaces we move through to the moments we make our own.\n\nA quieter way to experience the city.\nWake Living.",
-          "images": [
-            {
-              "id": "1FEROk-Gj6VPYOUTBOwf6r_m66b5BRBtQ",
-              "src": "assets/img/rrss/1FEROk-Gj6VPYOUTBOwf6r_m66b5BRBtQ.jpg"
-            }
-          ],
-          "links": [
-            {
-              "label": "Archivo 1",
-              "url": "https://drive.google.com/file/d/1FEROk-Gj6VPYOUTBOwf6r_m66b5BRBtQ/view"
-            }
-          ],
-          "notion": "https://app.notion.com/p/4166a11aa4fb8051abeec014ad809de1"
-        },
-        {
           "date": "2026-12-18",
           "title": "Post 5 - Fotos Mateo Soto",
-          "format": "Post",
-          "status": "En ajustes",
+          "format": "Carrusel",
+          "status": "Completed",
           "copy": "A different perspective.\nWhere architecture meets Medellín’s skyline.\n\nWake Living.",
           "images": [
             {
-              "id": "1-8wLoyfy7P1xPWJkTEsodVIOYm4A2dlT",
-              "src": "assets/img/rrss/1-8wLoyfy7P1xPWJkTEsodVIOYm4A2dlT.jpg"
+              "id": "1X5sqSVSDmCrXTPOXhKteYDs-zokcBXku",
+              "src": "assets/img/rrss/1X5sqSVSDmCrXTPOXhKteYDs-zokcBXku.jpg"
             }
           ],
           "links": [
             {
               "label": "Archivo 1",
-              "url": "https://drive.google.com/file/d/1-8wLoyfy7P1xPWJkTEsodVIOYm4A2dlT/view"
+              "url": "https://drive.google.com/file/d/1X5sqSVSDmCrXTPOXhKteYDs-zokcBXku/view"
+            },
+            {
+              "label": "Archivo 2",
+              "url": "https://drive.google.com/file/d/1sKc41vX1C7XicEAv0bJs3s3QHQuAXLAw/view"
+            },
+            {
+              "label": "Archivo 3",
+              "url": "https://drive.google.com/file/d/1Ytg1jsyfPCiomv53lh_9rY2PW5G5AMxH/view"
             }
           ],
           "notion": "https://app.notion.com/p/4166a11aa4fb80d9a2f7d9f358ac0c25"
-        },
-        {
-          "date": "2026-12-09",
-          "title": "Post 3 - Living by the light 3",
-          "format": "Reel",
-          "status": "Completed",
-          "copy": "As daylight fades, the city takes on another rhythm.\n\nA moment to slow down and take it all in.",
-          "images": [
-            {
-              "id": "1pKZfy9WLh530ayOiXkgkIfg-3l5sx9rs",
-              "src": "assets/img/rrss/1pKZfy9WLh530ayOiXkgkIfg-3l5sx9rs.jpg"
-            }
-          ],
-          "links": [
-            {
-              "label": "Archivo 1",
-              "url": "https://drive.google.com/file/d/1pKZfy9WLh530ayOiXkgkIfg-3l5sx9rs/view"
-            },
-            {
-              "label": "Carpeta Drive",
-              "url": "https://drive.google.com/drive/folders/1dgUPsy_RQguaE-6Q9iiBe9eAzv4uQqih?usp=share_link"
-            }
-          ],
-          "notion": "https://app.notion.com/p/4166a11aa4fb80ca910bf49896e3b87f"
         },
         {
           "date": "2026-12-15",
@@ -1684,68 +1409,48 @@ window.RRSS = {
       "metrics": {
         "facebook": {
           "account": "Wake Medellín",
-          "posts": 4,
-          "impressions": 128250,
-          "impressionsChangePct": -27.24,
-          "reach": 110446,
-          "reachChangePct": -28.16,
-          "likes": 105,
+          "posts": 5,
+          "impressions": 153891,
+          "impressionsChangePct": 19.99,
+          "reach": 133890,
+          "reachChangePct": 21.23,
+          "likes": 85,
           "comments": 0,
-          "shares": 1,
+          "shares": 3,
           "followersGained": 12,
-          "interactionsChangePct": -51.6,
+          "interactionsChangePct": -16.98,
           "weeklyImpressions": [
-            176256,
-            128250
+            128250,
+            153891
           ]
         },
         "instagram": {
           "account": "@wake_medellin",
-          "posts": 4,
-          "impressions": 110497,
-          "impressionsChangePct": -36.6,
-          "reach": 66641,
-          "reachChangePct": -36.99,
-          "likes": 572,
-          "comments": 7,
-          "shares": 117,
-          "followersGained": 249,
-          "interactionsChangePct": -32.69,
+          "posts": 5,
+          "impressions": 103395,
+          "impressionsChangePct": -9.09,
+          "reach": 54605,
+          "reachChangePct": -20.13,
+          "likes": 550,
+          "comments": 8,
+          "shares": 143,
+          "followersGained": 188,
+          "interactionsChangePct": -0.14,
           "weeklyImpressions": [
-            174298,
-            110497
+            113738,
+            103395
           ]
         },
-        "totalImpressionsChangePct": -31.89,
-        "totalReachChangePct": -31.76
+        "totalImpressionsChangePct": 6.32,
+        "totalReachChangePct": 5.41
       },
       "metricsNote": null,
-      "diagnosis": "Alcance total 177.087 (−31,8%; antes 259.490). Facebook 110.446 (−28,2%), Instagram 66.641 (−37,0%). Impresiones 238.747 (−31,9%). Volvió al nivel de la semana del 16–22 nov (179.999) tras su semana récord. 4 publicaciones por red (lunes 30, martes 1 y 2 el viernes 4), igual que la semana anterior. En Notion hay 2 piezas de feed con fecha en la semana: Post 8 Collab con Boro (carrusel, 30 nov, ya Completado con archivo y copy) y Post 1 Amenidades (reel, 4 dic, Completado con copy). No hay pieza de feed con fecha del 1 de diciembre ni la segunda del 4. Interacciones en Instagram: 696 (antes 1.034): 572 me gusta, 7 comentarios (antes 10) y 117 compartidos (antes 83). Tasa de interacción en Instagram 1,04% (antes 0,98%). En Facebook, 106 interacciones (antes 219). Seguidores ganados: 261 (antes 537), 249 de ellos en Instagram. Historia 1 Branded residences (2 dic) Completada, sin copy.",
+      "diagnosis": "Alcance total 188.495 (+5,4%; antes 178.815). Facebook 133.890 (+21,2%), Instagram 54.605 (−20,1%). Impresiones 257.286 (+6,3%). Sigue siendo la marca con más alcance del grupo; el alza vino de Facebook, mientras Instagram bajó. 5 publicaciones por red (lunes 7, miércoles 9, 2 el jueves 10, viernes 11; antes 4). La parrilla tenía 3 piezas de feed con fecha en la semana: Post 2 - Decoración navidad (reel, 7 dic, Completada); Post 3 - Living by the light 1 (reel, 9 dic, Completada); Post 4 - Fachada iluminada (post, 11 dic, Completada). HighLevel registra más publicaciones que piezas de feed fechadas en Notion. Interacciones en Instagram: 701 (antes 702): 550 me gusta, 8 comentarios (antes 7) y 143 compartidos (antes 120). Tasa de interacción en Instagram 1,28% (antes 1,03%). En Facebook, 88 interacciones (antes 106). Seguidores ganados: 200 (antes 282), 188 de ellos en Instagram. Historias de la semana (HighLevel no mide historias: sin dato): Historia 2 - Piscinas (historias, 7 dic, Completada), sin archivo en Drive.",
       "parrillaCurrent": "https://app.notion.com/p/4166a11aa4fb80a39ddfecef1b1d9d92",
       "parrillaUpcoming": "https://app.notion.com/p/4166a11aa4fb80a39ddfecef1b1d9d92",
       "creatives": [
         {
-          "date": "2026-11-30",
-          "title": "Post 8 - Collab con Boro",
-          "format": "Carrusel",
-          "status": "Completed",
-          "copy": "Mornings through Boro.\n\nColombian ingredients, fresh bread, coffee, and a slower start to the day.",
-          "images": [
-            {
-              "id": "1_TPnrP3aRU9VSAF9egJpv6HnU0t9MAMG",
-              "src": "assets/img/rrss/1_TPnrP3aRU9VSAF9egJpv6HnU0t9MAMG.jpg"
-            }
-          ],
-          "links": [
-            {
-              "label": "Carpeta Drive",
-              "url": "https://drive.google.com/drive/folders/1k4Ymoono-26IeLlPUmI89QLOdgVxJO1y?usp=share_link"
-            }
-          ],
-          "notion": "https://app.notion.com/p/3f16a11aa4fb804abc7eeb83ad198db4"
-        },
-        {
-          "date": "2026-12-08",
+          "date": "2026-12-07",
           "title": "Post 2 - Decoración navidad",
           "format": "Reel",
           "status": "Completed",
@@ -1772,7 +1477,7 @@ window.RRSS = {
           "date": "2026-12-14",
           "title": "Historia 5 - Certificación Leeds",
           "format": "Historias",
-          "status": "Under review",
+          "status": "Completed",
           "copy": "",
           "images": [
             {
@@ -1792,7 +1497,7 @@ window.RRSS = {
           "date": "2026-12-28",
           "title": "Historia 4 - Fin de año",
           "format": "Historias",
-          "status": "En ajustes",
+          "status": "Completed",
           "copy": "",
           "images": [
             {
@@ -1829,7 +1534,7 @@ window.RRSS = {
           "notion": "https://app.notion.com/p/4166a11aa4fb802c8656c4fcce486ffc"
         },
         {
-          "date": "2026-12-08",
+          "date": "2026-12-07",
           "title": "Historia 2 - Piscinas",
           "format": "Historias",
           "status": "Completed",
@@ -1883,7 +1588,7 @@ window.RRSS = {
           "date": "2026-12-28",
           "title": "Post 8 - One Pah",
           "format": "Reel",
-          "status": "En ajustes",
+          "status": "Completed",
           "copy": "A residence shaped by the rhythm of the day.\n\nA different way to live Medellín.",
           "images": [
             {
@@ -1907,7 +1612,7 @@ window.RRSS = {
           "date": "2026-12-22",
           "title": "Post 7 - Sleep rooms",
           "format": "Reel",
-          "status": "Under review",
+          "status": "Completed",
           "copy": "Rest begins with what is removed:\nNo windows.\nLess noise.\nControlled light, air, and temperature.\n\nThe Sleep Rooms create the conditions for deeper rest.",
           "images": [
             {
@@ -2030,34 +1735,10 @@ window.RRSS = {
       ],
       "upcoming": [
         {
-          "date": "2026-12-08",
-          "title": "Post 2 - Decoración navidad",
-          "format": "Reel",
-          "status": "Completed",
-          "copy": "December, through light.\n\nWarm reflections, quieter corners, and familiar spaces taking on a different atmosphere.",
-          "images": [
-            {
-              "id": "1NBhlj6-Q03MzXVIkG-2tCIt7_y6Tohj6",
-              "src": "assets/img/rrss/1NBhlj6-Q03MzXVIkG-2tCIt7_y6Tohj6.jpg"
-            }
-          ],
-          "links": [
-            {
-              "label": "Archivo 1",
-              "url": "https://drive.google.com/file/d/1NBhlj6-Q03MzXVIkG-2tCIt7_y6Tohj6/view"
-            },
-            {
-              "label": "Carpeta Drive",
-              "url": "https://drive.google.com/drive/folders/1hDfTV0kdwRH4wALutn32UkjCfU6tPG1X?usp=share_link"
-            }
-          ],
-          "notion": "https://app.notion.com/p/41e6a11aa4fb80d8b0a2d48776579e57"
-        },
-        {
           "date": "2026-12-14",
           "title": "Historia 5 - Certificación Leeds",
           "format": "Historias",
-          "status": "Under review",
+          "status": "Completed",
           "copy": "",
           "images": [
             {
@@ -2077,7 +1758,7 @@ window.RRSS = {
           "date": "2026-12-28",
           "title": "Historia 4 - Fin de año",
           "format": "Historias",
-          "status": "En ajustes",
+          "status": "Completed",
           "copy": "",
           "images": [
             {
@@ -2114,25 +1795,10 @@ window.RRSS = {
           "notion": "https://app.notion.com/p/4166a11aa4fb802c8656c4fcce486ffc"
         },
         {
-          "date": "2026-12-08",
-          "title": "Historia 2 - Piscinas",
-          "format": "Historias",
-          "status": "Completed",
-          "copy": "",
-          "images": [
-            {
-              "id": "ph_4166a11aa4fb80cb8726f0000734424b",
-              "src": "assets/img/rrss/ph_4166a11aa4fb80cb8726f0000734424b.jpg"
-            }
-          ],
-          "links": [],
-          "notion": "https://app.notion.com/p/4166a11aa4fb80cb8726f0000734424b"
-        },
-        {
           "date": "2026-12-28",
           "title": "Post 8 - One Pah",
           "format": "Reel",
-          "status": "En ajustes",
+          "status": "Completed",
           "copy": "A residence shaped by the rhythm of the day.\n\nA different way to live Medellín.",
           "images": [
             {
@@ -2156,7 +1822,7 @@ window.RRSS = {
           "date": "2026-12-22",
           "title": "Post 7 - Sleep rooms",
           "format": "Reel",
-          "status": "Under review",
+          "status": "Completed",
           "copy": "Rest begins with what is removed:\nNo windows.\nLess noise.\nControlled light, air, and temperature.\n\nThe Sleep Rooms create the conditions for deeper rest.",
           "images": [
             {
@@ -2211,46 +1877,6 @@ window.RRSS = {
             }
           ],
           "notion": "https://app.notion.com/p/4166a11aa4fb80d0bb54e709a4d844b8"
-        },
-        {
-          "date": "2026-12-11",
-          "title": "Post 4 - Fachada iluminada",
-          "format": "Post",
-          "status": "Completed",
-          "copy": "A new presence after dark.\nArchitecture defined by shadow, light, and the rhythm of the city.\n\nWake Medellín.",
-          "images": [
-            {
-              "id": "1DHWYM_QSBSGcVxPVaSfa-vTXUHwblgS2",
-              "src": "assets/img/rrss/1DHWYM_QSBSGcVxPVaSfa-vTXUHwblgS2.jpg"
-            }
-          ],
-          "links": [
-            {
-              "label": "Archivo 1",
-              "url": "https://drive.google.com/file/d/1DHWYM_QSBSGcVxPVaSfa-vTXUHwblgS2/view"
-            }
-          ],
-          "notion": "https://app.notion.com/p/4166a11aa4fb80c39211ce6b78eba899"
-        },
-        {
-          "date": "2026-12-09",
-          "title": "Post 3 - Living by the light 1",
-          "format": "Reel",
-          "status": "Completed",
-          "copy": "Inside, space slows down.\nOutside, Medellín keeps moving.",
-          "images": [
-            {
-              "id": "1f3lvs2Y_l1vGclgwetxZRx9LiGZbxmqr",
-              "src": "assets/img/rrss/1f3lvs2Y_l1vGclgwetxZRx9LiGZbxmqr.jpg"
-            }
-          ],
-          "links": [
-            {
-              "label": "Carpeta Drive",
-              "url": "https://drive.google.com/drive/folders/1y9PgizhHYRz2dVat0uXkLpzoqw9iLh1u?usp=share_link"
-            }
-          ],
-          "notion": "https://app.notion.com/p/4166a11aa4fb80168fa0f5dd4074d531"
         }
       ]
     },
@@ -2263,70 +1889,50 @@ window.RRSS = {
         "facebook": {
           "account": "Wake BioHotel",
           "posts": 2,
-          "impressions": 11884,
-          "impressionsChangePct": 19.62,
-          "reach": 8542,
-          "reachChangePct": 11.72,
-          "likes": 16,
+          "impressions": 8683,
+          "impressionsChangePct": -26.94,
+          "reach": 5927,
+          "reachChangePct": -30.61,
+          "likes": 6,
           "comments": 0,
-          "shares": 0,
+          "shares": 1,
           "followersGained": 3,
-          "interactionsChangePct": 45.45,
+          "interactionsChangePct": -56.25,
           "weeklyImpressions": [
-            9935,
-            11884
+            11884,
+            8683
           ]
         },
         "instagram": {
           "account": "@wake.biohotel",
           "posts": 2,
-          "impressions": 24499,
-          "impressionsChangePct": 38.82,
-          "reach": 11586,
-          "reachChangePct": 30.62,
-          "likes": 249,
-          "comments": 1,
-          "shares": 30,
-          "followersGained": 91,
-          "interactionsChangePct": 221.84,
+          "impressions": 20177,
+          "impressionsChangePct": -19.5,
+          "reach": 10275,
+          "reachChangePct": -13.57,
+          "likes": 144,
+          "comments": 2,
+          "shares": 18,
+          "followersGained": 63,
+          "interactionsChangePct": -41.84,
           "weeklyImpressions": [
-            17648,
-            24499
+            25066,
+            20177
           ]
         },
-        "totalImpressionsChangePct": 31.9,
-        "totalReachChangePct": 21.87
+        "totalImpressionsChangePct": -21.89,
+        "totalReachChangePct": -20.7
       },
       "metricsNote": null,
-      "diagnosis": "Alcance total 20.128 (+21,9%; antes 16.516). Facebook 8.542 (+11,7%), Instagram 11.586 (+30,6%). Impresiones 36.383 (+31,9%). Es la marca con mayor alza de alcance de la semana. 2 publicaciones por red (miércoles 2 y jueves 3), igual que la semana anterior: coinciden con Post 1 Living by the light 1 (reel, 2 dic) y Post 3 Fachada iluminada (post, 3 dic). Post 2 Decoración de navidad (reel, 4 dic) sigue En ajustes y no aparece publicado. Interacciones en Instagram: 280 (antes 87): 249 me gusta, 1 comentario (antes 0) y 30 compartidos (antes 18). Tasa de interacción en Instagram 2,42% (antes 0,98%). En Facebook, 16 interacciones (antes 11). Seguidores ganados: 94 (antes 99), 91 de ellos en Instagram. Historia 4 HIGHLIGHT Bio Rooms (30 nov) e Historia 1 Living by the light (4 dic) Completadas, sin copy.",
+      "diagnosis": "Alcance total 16.202 (−20,7%; antes 20.430). Facebook 5.927 (−30,6%), Instagram 10.275 (−13,6%). Impresiones 28.860 (−21,9%). Es la marca con mayor caída de alcance de la semana. 2 publicaciones por red (miércoles 9, viernes 11; antes 2). La parrilla tenía 2 piezas de feed con fecha en la semana: Post 4 - Living by the light 2 (reel, 9 dic, Completada); Post 5 - Living by the light 3 (carrusel, 11 dic, Completada). Interacciones en Instagram: 164 (antes 282): 144 me gusta, 2 comentarios (antes 1) y 18 compartidos (antes 30). Tasa de interacción en Instagram 1,60% (antes 2,37%). En Facebook, 7 interacciones (antes 16). Seguidores ganados: 66 (antes 109), 63 de ellos en Instagram. Historias de la semana (HighLevel no mide historias: sin dato): Historia 2 - Festive (historias, 11 dic, Completada).",
       "parrillaCurrent": "https://app.notion.com/p/41b6a11aa4fb8069ba9ccd7398bf6943",
       "parrillaUpcoming": "https://app.notion.com/p/41b6a11aa4fb8069ba9ccd7398bf6943",
       "creatives": [
         {
-          "date": "2026-11-30",
-          "title": "Historia 4 - HIGHLIGHT Bio Rooms",
-          "format": "Historias",
-          "status": "Completed",
-          "copy": "",
-          "images": [
-            {
-              "id": "1qXu8JTR9vc9LoSAllEPeHWdBPRGPouMq",
-              "src": "assets/img/rrss/1qXu8JTR9vc9LoSAllEPeHWdBPRGPouMq.jpg"
-            }
-          ],
-          "links": [
-            {
-              "label": "Carpeta Drive",
-              "url": "https://drive.google.com/drive/folders/1bCZtSYUU_3xznkHvw_e0wQInBFxx4Fke?usp=sharing"
-            }
-          ],
-          "notion": "https://app.notion.com/p/3f26a11aa4fb80769b4ac3cf9f78307f"
-        },
-        {
           "date": "2026-12-04",
           "title": "Post 2 - Decoración de navidad",
           "format": "Reel",
-          "status": "En ajustes",
+          "status": "Completed",
           "copy": "December arrives in quieter ways.",
           "images": [
             {
@@ -2346,7 +1952,7 @@ window.RRSS = {
           "date": "2026-12-28",
           "title": "Historia 4 - Fin de año",
           "format": "Historias",
-          "status": "En ajustes",
+          "status": "Completed",
           "copy": "",
           "images": [
             {
@@ -2386,7 +1992,7 @@ window.RRSS = {
           "date": "2026-12-11",
           "title": "Historia 2 - Festive",
           "format": "Historias",
-          "status": "Under review",
+          "status": "Completed",
           "copy": "",
           "images": [
             {
@@ -2450,7 +2056,7 @@ window.RRSS = {
           "date": "2026-12-15",
           "title": "Post 6 - re edición de tomas profesionales",
           "format": "Reel",
-          "status": "En ajustes",
+          "status": "Completed",
           "copy": "A stay shaped by light, space and stillness.\n\nFrom the quiet of the interiors to the city glowing outside, every part of Wake BioHotel is designed to feel considered.\nEvening, at its own pace.",
           "images": [
             {
@@ -2494,7 +2100,7 @@ window.RRSS = {
           "date": "2026-12-09",
           "title": "Post 4 - Living by the light 2",
           "format": "Reel",
-          "status": "En ajustes",
+          "status": "Completed",
           "copy": "Some views ask you to slow down, as Medellín lights up below, the room takes on a different rhythm.\n\nStay for the evening light.",
           "images": [
             {
@@ -2556,7 +2162,7 @@ window.RRSS = {
           "date": "2026-12-28",
           "title": "Historia 4 - Fin de año",
           "format": "Historias",
-          "status": "En ajustes",
+          "status": "Completed",
           "copy": "",
           "images": [
             {
@@ -2593,26 +2199,6 @@ window.RRSS = {
           "notion": "https://app.notion.com/p/41b6a11aa4fb80f091ead58197b9e073"
         },
         {
-          "date": "2026-12-11",
-          "title": "Historia 2 - Festive",
-          "format": "Historias",
-          "status": "Under review",
-          "copy": "",
-          "images": [
-            {
-              "id": "1-0UxPYeBTrcUsJx4_e3yJLqzPWqzXF4S",
-              "src": "assets/img/rrss/1-0UxPYeBTrcUsJx4_e3yJLqzPWqzXF4S.jpg"
-            }
-          ],
-          "links": [
-            {
-              "label": "Carpeta Drive",
-              "url": "https://drive.google.com/drive/folders/10t3Gy6ETgQw-JruVaDVMn4J_mmv--TTr?usp=drive_link"
-            }
-          ],
-          "notion": "https://app.notion.com/p/41b6a11aa4fb80a59d9be0ea0fe8d879"
-        },
-        {
           "date": "2026-12-22",
           "title": "Post 7 - Tomas OnePah",
           "format": "Carrusel",
@@ -2640,7 +2226,7 @@ window.RRSS = {
           "date": "2026-12-15",
           "title": "Post 6 - re edición de tomas profesionales",
           "format": "Reel",
-          "status": "En ajustes",
+          "status": "Completed",
           "copy": "A stay shaped by light, space and stillness.\n\nFrom the quiet of the interiors to the city glowing outside, every part of Wake BioHotel is designed to feel considered.\nEvening, at its own pace.",
           "images": [
             {
@@ -2659,46 +2245,6 @@ window.RRSS = {
             }
           ],
           "notion": "https://app.notion.com/p/41b6a11aa4fb80a5844bfbdc8ae59ef0"
-        },
-        {
-          "date": "2026-12-11",
-          "title": "Post 5 - Living by the light 3",
-          "format": "Carrusel",
-          "status": "Completed",
-          "copy": "Some evenings ask for nothing more than a view.\n\nAs the light changes over Medellín, the city slows into a different rhythm, softer, warmer, more reflective.\n\nFrom above, every sunset becomes part of the stay.",
-          "images": [
-            {
-              "id": "1sFGfCKL6L3uqQWh3Hlgi0gEszm0baDOt",
-              "src": "assets/img/rrss/1sFGfCKL6L3uqQWh3Hlgi0gEszm0baDOt.jpg"
-            }
-          ],
-          "links": [
-            {
-              "label": "Carpeta Drive",
-              "url": "https://drive.google.com/drive/folders/1Dsime9NUlN_TdWm1XtHeCHiZsv8Jl7hC?usp=sharing"
-            }
-          ],
-          "notion": "https://app.notion.com/p/41b6a11aa4fb80a4adcbc344155ffc66"
-        },
-        {
-          "date": "2026-12-09",
-          "title": "Post 4 - Living by the light 2",
-          "format": "Reel",
-          "status": "En ajustes",
-          "copy": "Some views ask you to slow down, as Medellín lights up below, the room takes on a different rhythm.\n\nStay for the evening light.",
-          "images": [
-            {
-              "id": "1ohJLt2xZyiJiOPvJ9AAM8_7oy04dnQO9",
-              "src": "assets/img/rrss/1ohJLt2xZyiJiOPvJ9AAM8_7oy04dnQO9.jpg"
-            }
-          ],
-          "links": [
-            {
-              "label": "Carpeta Drive",
-              "url": "https://drive.google.com/drive/folders/1Gu3BGpUq9v8-r2lI0Umm2199jXHgQgAz?usp=share_link"
-            }
-          ],
-          "notion": "https://app.notion.com/p/41b6a11aa4fb803f957bdac400621fa2"
         }
       ]
     },
@@ -2710,85 +2256,65 @@ window.RRSS = {
       "metrics": {
         "facebook": {
           "account": "Silo Cocina",
-          "posts": 2,
-          "impressions": 58912,
-          "impressionsChangePct": 2.25,
-          "reach": 40248,
-          "reachChangePct": -10.71,
-          "likes": 42,
+          "posts": 3,
+          "impressions": 51465,
+          "impressionsChangePct": -12.64,
+          "reach": 36999,
+          "reachChangePct": -8.07,
+          "likes": 33,
           "comments": 0,
           "shares": 0,
-          "followersGained": 5,
-          "interactionsChangePct": -4.55,
+          "followersGained": 2,
+          "interactionsChangePct": -21.43,
           "weeklyImpressions": [
-            57614,
-            58912
+            58912,
+            51465
           ]
         },
         "instagram": {
           "account": "@silo.cocina",
-          "posts": 2,
-          "impressions": 28796,
-          "impressionsChangePct": 17.99,
-          "reach": 14253,
-          "reachChangePct": 0.64,
-          "likes": 126,
-          "comments": 0,
-          "shares": 30,
-          "followersGained": 119,
-          "interactionsChangePct": -22.39,
+          "posts": 3,
+          "impressions": 34793,
+          "impressionsChangePct": 15.73,
+          "reach": 18610,
+          "reachChangePct": 24.73,
+          "likes": 144,
+          "comments": 2,
+          "shares": 52,
+          "followersGained": 118,
+          "interactionsChangePct": 20.73,
           "weeklyImpressions": [
-            24406,
-            28796
+            30064,
+            34793
           ]
         },
-        "totalImpressionsChangePct": 6.93,
-        "totalReachChangePct": -8.0
+        "totalImpressionsChangePct": -3.05,
+        "totalReachChangePct": 0.8
       },
       "metricsNote": null,
-      "diagnosis": "Alcance total 54.501 (−8,0%; antes 59.238). Facebook 40.248 (−10,7%), Instagram 14.253 (+0,6%). Impresiones 87.708 (+6,9%). 2 publicaciones por red (miércoles 2 y viernes 4; antes 3): coinciden con Post 1 Plato (carrusel, 2 dic) y Post 2 Festive (carrusel, 4 dic). Post 5 Brunch 25 (reel con pauta, 30 nov) sigue En progreso, sin copy ni archivo. Interacciones en Instagram: 156 (antes 201): 126 me gusta, 0 comentarios (antes 2) y 30 compartidos (antes 31). Tasa de interacción en Instagram 1,09% (antes 1,42%). En Facebook, 42 interacciones (antes 44). Seguidores ganados: 124 (antes 114), 119 de ellos en Instagram. Historia 5 Festive 6 (30 nov) e Historia 1 Reservas (3 dic) Completadas.",
+      "diagnosis": "Alcance total 55.609 (+0,8%; antes 55.168). Facebook 36.999 (−8,1%), Instagram 18.610 (+24,7%). Impresiones 86.258 (−3,1%). 3 publicaciones por red (lunes 7, miércoles 9, viernes 11; antes 2). La parrilla tenía 3 piezas de feed con fecha en la semana: Post 3 - Brunch 25 y 1 (carrusel con pauta, 7 dic, Pautado); Post 4 - Cócteles (reel, 9 dic, Completada); Post 5 - Festive (reel, 11 dic, Completada). Post 3 Brunch 25 y 1 (con pauta) no tiene copy en Notion. Interacciones en Instagram: 198 (antes 164): 144 me gusta, 2 comentarios (antes 0) y 52 compartidos (antes 31). Tasa de interacción en Instagram 1,06% (antes 1,10%). En Facebook, 33 interacciones (antes 42). Seguidores ganados: 120 (antes 144), 118 de ellos en Instagram. Historias de la semana (HighLevel no mide historias: sin dato): Historia 2 - Festive (historias, 11 dic, Completada).",
       "parrillaCurrent": "https://app.notion.com/p/41b6a11aa4fb8026b996d1ea8012898e",
       "parrillaUpcoming": "https://app.notion.com/p/41b6a11aa4fb8026b996d1ea8012898e",
       "creatives": [
         {
-          "date": "2026-11-30",
-          "title": "Historia 5 - Festive 6",
-          "format": "Historias, Pauta",
-          "status": "Completed",
+          "date": "2026-12-18",
+          "title": "Corrección highlight",
+          "format": "Historias",
+          "status": "Not started",
           "copy": "",
           "images": [
             {
-              "id": "1r7tuLXoIip615YPXdKGtv3LKE1AuamLB",
-              "src": "assets/img/rrss/1r7tuLXoIip615YPXdKGtv3LKE1AuamLB.jpg"
-            }
-          ],
-          "links": [
-            {
-              "label": "Carpeta Drive",
-              "url": "https://drive.google.com/drive/folders/1oiDB87CuTN25X5RL5tFQ5ZsPW6ShnLPG?usp=sharing"
-            }
-          ],
-          "notion": "https://app.notion.com/p/4076a11aa4fb807488d5e0366381d455"
-        },
-        {
-          "date": "2026-11-30",
-          "title": "Post 5 - Brunch 25",
-          "format": "Reel, Pauta",
-          "status": "In progress",
-          "copy": "",
-          "images": [
-            {
-              "id": "ph_3f26a11aa4fb8097b0abc1b0ec634af8",
-              "src": "assets/img/rrss/ph_3f26a11aa4fb8097b0abc1b0ec634af8.jpg"
+              "id": "ph_4316a11aa4fb804493c1e1566070dc05",
+              "src": "assets/img/rrss/ph_4316a11aa4fb804493c1e1566070dc05.jpg"
             }
           ],
           "links": [],
-          "notion": "https://app.notion.com/p/3f26a11aa4fb8097b0abc1b0ec634af8"
+          "notion": "https://app.notion.com/p/4316a11aa4fb804493c1e1566070dc05"
         },
         {
           "date": "2026-12-29",
           "title": "Historia 6 - Brunch 25 y 1",
-          "format": "",
+          "format": "Historias",
           "status": "Completed",
           "copy": "",
           "images": [
@@ -2824,7 +2350,7 @@ window.RRSS = {
           "date": "2026-12-07",
           "title": "Post 3 - Brunch 25 y 1",
           "format": "Carrusel, Pauta",
-          "status": "Completed",
+          "status": "Pautado",
           "copy": "",
           "images": [
             {
@@ -2844,7 +2370,7 @@ window.RRSS = {
           "date": "2026-12-28",
           "title": "Historia 5 - Fin de año",
           "format": "Historias",
-          "status": "Not started",
+          "status": "Completed",
           "copy": "",
           "images": [
             {
@@ -2879,7 +2405,7 @@ window.RRSS = {
           "date": "2026-12-11",
           "title": "Historia 2 - Festive",
           "format": "Historias",
-          "status": "Under review",
+          "status": "Completed",
           "copy": "",
           "images": [
             {
@@ -3064,7 +2590,7 @@ window.RRSS = {
           "notion": "https://app.notion.com/p/41b6a11aa4fb80079a66d286ae35f1aa"
         },
         {
-          "date": "2026-12-08",
+          "date": "2026-12-09",
           "title": "Post 4 - Cócteles",
           "format": "Reel",
           "status": "Completed",
@@ -3111,7 +2637,7 @@ window.RRSS = {
           "date": "2026-12-14",
           "title": "Post 6 - Postres",
           "format": "Carrusel",
-          "status": "Completed",
+          "status": "En ajustes",
           "copy": "En SILO, los postres nacen del encuentro entre ingredientes reales, conocimiento nutricional y creatividad en la cocina.\n\nPorque la nutrición funcional también tiene espacio para lo dulce.\nReal Food is Superfood.",
           "images": [
             {
@@ -3130,9 +2656,24 @@ window.RRSS = {
       ],
       "upcoming": [
         {
+          "date": "2026-12-18",
+          "title": "Corrección highlight",
+          "format": "Historias",
+          "status": "Not started",
+          "copy": "",
+          "images": [
+            {
+              "id": "ph_4316a11aa4fb804493c1e1566070dc05",
+              "src": "assets/img/rrss/ph_4316a11aa4fb804493c1e1566070dc05.jpg"
+            }
+          ],
+          "links": [],
+          "notion": "https://app.notion.com/p/4316a11aa4fb804493c1e1566070dc05"
+        },
+        {
           "date": "2026-12-29",
           "title": "Historia 6 - Brunch 25 y 1",
-          "format": "",
+          "format": "Historias",
           "status": "Completed",
           "copy": "",
           "images": [
@@ -3165,30 +2706,10 @@ window.RRSS = {
           "notion": "https://app.notion.com/p/4226a11aa4fb8016bc65c50aa681d1fb"
         },
         {
-          "date": "2026-12-07",
-          "title": "Post 3 - Brunch 25 y 1",
-          "format": "Carrusel, Pauta",
-          "status": "Completed",
-          "copy": "",
-          "images": [
-            {
-              "id": "1yXDb1pDKJQExh01n-bS2UoF6pESIJjFZ",
-              "src": "assets/img/rrss/1yXDb1pDKJQExh01n-bS2UoF6pESIJjFZ.jpg"
-            }
-          ],
-          "links": [
-            {
-              "label": "Carpeta Drive",
-              "url": "https://drive.google.com/drive/folders/1HK72C2SEHy9vwBHZMC9Ci7e6NsFL2u_o?usp=sharing"
-            }
-          ],
-          "notion": "https://app.notion.com/p/4226a11aa4fb80cea36ae53a33f59187"
-        },
-        {
           "date": "2026-12-28",
           "title": "Historia 5 - Fin de año",
           "format": "Historias",
-          "status": "Not started",
+          "status": "Completed",
           "copy": "",
           "images": [
             {
@@ -3218,30 +2739,6 @@ window.RRSS = {
             }
           ],
           "notion": "https://app.notion.com/p/41b6a11aa4fb800f8a3bf058defb2f59"
-        },
-        {
-          "date": "2026-12-11",
-          "title": "Historia 2 - Festive",
-          "format": "Historias",
-          "status": "Under review",
-          "copy": "",
-          "images": [
-            {
-              "id": "16cn66t1PWc6P6DKqR-hYjMn2DW_S80cg",
-              "src": "assets/img/rrss/16cn66t1PWc6P6DKqR-hYjMn2DW_S80cg.jpg"
-            }
-          ],
-          "links": [
-            {
-              "label": "Archivo 1",
-              "url": "https://drive.google.com/file/d/16cn66t1PWc6P6DKqR-hYjMn2DW_S80cg/view"
-            },
-            {
-              "label": "Archivo 2",
-              "url": "https://drive.google.com/file/d/1AVe-wqoFtCbjFmM4tds7OHOi3I-mzmz7/view"
-            }
-          ],
-          "notion": "https://app.notion.com/p/41b6a11aa4fb80ff9541db4ec52e5e33"
         },
         {
           "date": "2026-12-29",
@@ -3340,58 +2837,10 @@ window.RRSS = {
           "notion": "https://app.notion.com/p/41b6a11aa4fb80afb4d6eec15cbd3d7f"
         },
         {
-          "date": "2026-12-11",
-          "title": "Post 5 - Festive",
-          "format": "Reel",
-          "status": "Completed",
-          "copy": "Esta temporada, descubre tres formas de encontrarnos en SILO.\n\n24 de diciembre · Christmas Eve\n7:30 p. m. – 10:30 p. m. · Cena desde las 8:00 p. m.\n\\$420.000 COP por persona.\n\n25 de diciembre · Christmas Brunch\n\\[Detalles y precio por confirmar\\]\n\n31 de diciembre · New Year's Eve\n7:30 p. m. – 1:00 a. m.\nOpen bar adicional disponible.\n\\$580.000 COP por persona.\n\nMake this season worth sharing. Reserva tu mesa.",
-          "images": [
-            {
-              "id": "1MjubtuSkgcrRz4M3jGNXqtED22DyMX3Y",
-              "src": "assets/img/rrss/1MjubtuSkgcrRz4M3jGNXqtED22DyMX3Y.jpg"
-            }
-          ],
-          "links": [
-            {
-              "label": "Archivo 1",
-              "url": "https://drive.google.com/file/d/1MjubtuSkgcrRz4M3jGNXqtED22DyMX3Y/view"
-            },
-            {
-              "label": "Carpeta Drive",
-              "url": "https://drive.google.com/drive/folders/1KVVHWg56GktUs2uwJwsjLg5flUds-koZ?usp=share_link"
-            }
-          ],
-          "notion": "https://app.notion.com/p/41b6a11aa4fb80079a66d286ae35f1aa"
-        },
-        {
-          "date": "2026-12-08",
-          "title": "Post 4 - Cócteles",
-          "format": "Reel",
-          "status": "Completed",
-          "copy": "Hay una intención detrás de cada mezcla.\n\nEl equilibrio de los sabores, la precisión de las medidas y ese último detalle que transforma los ingredientes en algo inesperado.\n\nDiscover SILO's bar.",
-          "images": [
-            {
-              "id": "1E3ZokiRvt3XKg4oVIsy8so7bBTSQzH3m",
-              "src": "assets/img/rrss/1E3ZokiRvt3XKg4oVIsy8so7bBTSQzH3m.jpg"
-            }
-          ],
-          "links": [
-            {
-              "label": "Archivo 1",
-              "url": "https://drive.google.com/file/d/1E3ZokiRvt3XKg4oVIsy8so7bBTSQzH3m/view"
-            },
-            {
-              "label": "Carpeta Drive",
-              "url": "https://drive.google.com/drive/folders/1qBMxkSFDQ-x36Me5BC3--Gfy25oQloRZ?usp=share_link"
-            }
-          ],
-          "notion": "https://app.notion.com/p/41b6a11aa4fb80548389ca7710b5f77a"
-        },
-        {
           "date": "2026-12-14",
           "title": "Post 6 - Postres",
           "format": "Carrusel",
-          "status": "Completed",
+          "status": "En ajustes",
           "copy": "En SILO, los postres nacen del encuentro entre ingredientes reales, conocimiento nutricional y creatividad en la cocina.\n\nPorque la nutrición funcional también tiene espacio para lo dulce.\nReal Food is Superfood.",
           "images": [
             {
@@ -3417,61 +2866,46 @@ window.RRSS = {
       "metrics": {
         "facebook": {
           "account": "Sastra Longevity Club",
-          "posts": 1,
-          "impressions": 70187,
-          "impressionsChangePct": 0.52,
-          "reach": 64421,
-          "reachChangePct": 0.43,
-          "likes": 22,
+          "posts": 2,
+          "impressions": 58368,
+          "impressionsChangePct": -16.84,
+          "reach": 53188,
+          "reachChangePct": -17.44,
+          "likes": 13,
           "comments": 0,
           "shares": 0,
-          "followersGained": 3,
-          "interactionsChangePct": 46.67,
+          "followersGained": 1,
+          "interactionsChangePct": -40.91,
           "weeklyImpressions": [
-            69821,
-            70187
+            70187,
+            58368
           ]
         },
         "instagram": {
           "account": "@sastra.longclub",
-          "posts": 1,
-          "impressions": 3243,
-          "impressionsChangePct": -30.54,
-          "reach": 4104,
-          "reachChangePct": -25.8,
-          "likes": 24,
-          "comments": 2,
-          "shares": 4,
-          "followersGained": 15,
-          "interactionsChangePct": -60.0,
+          "posts": 2,
+          "impressions": 4906,
+          "impressionsChangePct": 46.27,
+          "reach": 6235,
+          "reachChangePct": 36.37,
+          "likes": 40,
+          "comments": 0,
+          "shares": 8,
+          "followersGained": 26,
+          "interactionsChangePct": 60.0,
           "weeklyImpressions": [
-            4669,
-            3243
+            3354,
+            4906
           ]
         },
-        "totalImpressionsChangePct": -1.42,
-        "totalReachChangePct": -1.65
+        "totalImpressionsChangePct": -13.96,
+        "totalReachChangePct": -13.87
       },
       "metricsNote": null,
-      "diagnosis": "Alcance total 68.525 (−1,6%; antes 69.673). Facebook 64.421 (+0,4%), Instagram 4.104 (−25,8%). Impresiones 73.430 (−1,4%). 1 publicación por red (viernes 4; antes 2): coincide con Post 1 El mito de la última copa (carrusel, 4 dic), Completado con copy. Post 2 Diciembre no pasa en una noche (reel, 9 dic) está en Pausado. Interacciones en Instagram: 30 (antes 75): 24 me gusta, 2 comentarios (antes 1) y 4 compartidos (antes 9). Tasa de interacción en Instagram 0,73% (antes 1,36%). En Facebook, 22 interacciones (antes 15). Seguidores ganados: 18 (antes 22), 15 de ellos en Instagram. Historia 4 video (30 nov) Completada sin archivo.",
+      "diagnosis": "Alcance total 59.423 (−13,9%; antes 68.993). Facebook 53.188 (−17,4%), Instagram 6.235 (+36,4%). Impresiones 63.274 (−14,0%). Facebook aporta 90% del alcance. 2 publicaciones por red (miércoles 9, viernes 11; antes 1). La parrilla tenía 3 piezas de feed con fecha en la semana: Post 2B - Botas de compresión (reel, 9 dic, Completada); Post 2 - Diciembre no pasa en una noche (reel, 9 dic, Pausado); Post 3 - camara infrarroja (reel, 11 dic, Completada). Interacciones en Instagram: 48 (antes 30): 40 me gusta, 0 comentarios (antes 2) y 8 compartidos (antes 4). Tasa de interacción en Instagram 0,77% (antes 0,66%). En Facebook, 13 interacciones (antes 22). Seguidores ganados: 27 (antes 19), 26 de ellos en Instagram. Historias de la semana (HighLevel no mide historias: sin dato): Historia 1 - Regala (historias, 10 dic, Completada).",
       "parrillaCurrent": "https://app.notion.com/p/4176a11aa4fb80aeb08be3f90aa5dfba",
       "parrillaUpcoming": "https://app.notion.com/p/4176a11aa4fb80aeb08be3f90aa5dfba",
       "creatives": [
-        {
-          "date": "2026-11-30",
-          "title": "Historia 4 - video",
-          "format": "Historias",
-          "status": "Completed",
-          "copy": "",
-          "images": [
-            {
-              "id": "ph_3f16a11aa4fb80aa86a4e26f47360e72",
-              "src": "assets/img/rrss/ph_3f16a11aa4fb80aa86a4e26f47360e72.jpg"
-            }
-          ],
-          "links": [],
-          "notion": "https://app.notion.com/p/3f16a11aa4fb80aa86a4e26f47360e72"
-        },
         {
           "date": "2026-12-21",
           "title": "Post 6B - Espacios",
@@ -3668,7 +3102,7 @@ window.RRSS = {
           "date": "2026-12-28",
           "title": "Post 7 - Tres mitos de la recuperación",
           "format": "Carrusel",
-          "status": "Not started",
+          "status": "Pausado",
           "copy": "En diciembre circulan muchas promesas para \"limpiar\" el cuerpo después de una fiesta. La mayoría suenan bien y explican poco.\n\nAquí la Dra. María Antonia separa lo que dice la evidencia de lo que repetimos por costumbre. ¿Cuál de los tres te habían contado?",
           "images": [
             {
@@ -3761,30 +3195,6 @@ window.RRSS = {
           "notion": "https://app.notion.com/p/42a6a11aa4fb80f8a3ecfbc7e59f8d12"
         },
         {
-          "date": "2026-12-09",
-          "title": "Post 2B - Botas de compresión",
-          "format": "Reel",
-          "status": "Completed",
-          "copy": "The science of recovery.\n\nDespués de entrenar, viajar o pasar largas jornadas de pie, la recuperación adquiere otro significado.\n\n30 minutos de compresión neumática, una tecnología que aplica presión de manera secuencial, integrando ciencia y descanso en una misma experiencia.\n\nExplore recovery at Sastra.",
-          "images": [
-            {
-              "id": "1uYNLitTgOplrNp3FYYdrmZve2wCXsvqd",
-              "src": "assets/img/rrss/1uYNLitTgOplrNp3FYYdrmZve2wCXsvqd.jpg"
-            }
-          ],
-          "links": [
-            {
-              "label": "Archivo 1",
-              "url": "https://drive.google.com/file/d/1uYNLitTgOplrNp3FYYdrmZve2wCXsvqd/view"
-            },
-            {
-              "label": "Carpeta Drive",
-              "url": "https://drive.google.com/drive/folders/1l2xCtonP4WM9Pn7ryk1rHIaErpjx03TX?usp=share_link"
-            }
-          ],
-          "notion": "https://app.notion.com/p/42a6a11aa4fb80388b3af27040d56a34"
-        },
-        {
           "date": "2026-12-21",
           "title": "Historia 4 - Repost video de la médica",
           "format": "Historias",
@@ -3840,50 +3250,6 @@ window.RRSS = {
           "notion": "https://app.notion.com/p/4176a11aa4fb80efa44ff6f40c6e6abc"
         },
         {
-          "date": "2026-12-10",
-          "title": "Historia 1 - Regala",
-          "format": "Historias",
-          "status": "Completed",
-          "copy": "",
-          "images": [
-            {
-              "id": "1UfatJ1DIKyse_EduhvgyON960FuLZUaR",
-              "src": "assets/img/rrss/1UfatJ1DIKyse_EduhvgyON960FuLZUaR.jpg"
-            }
-          ],
-          "links": [
-            {
-              "label": "Carpeta Drive",
-              "url": "https://drive.google.com/drive/folders/1ttQDORIRirYHiZbr-KNkjADigzvZzPb5?usp=sharing"
-            }
-          ],
-          "notion": "https://app.notion.com/p/4176a11aa4fb80f5b0bde0feb21dcd3c"
-        },
-        {
-          "date": "2026-12-11",
-          "title": "Post 3 - camara infrarroja",
-          "format": "Reel",
-          "status": "Completed",
-          "copy": "THE SCIENCE OF LIGHT.\n\nA través de la tecnología infrarroja, exploramos nuevas formas de acompañar los procesos naturales del cuerpo, integrando ciencia, recuperación y cuidado consciente.\n\nDiscover a different approach to recovery at Sastra.",
-          "images": [
-            {
-              "id": "1tXmhxmsFAGePxH7JdONVfsXB_4krqw7o",
-              "src": "assets/img/rrss/1tXmhxmsFAGePxH7JdONVfsXB_4krqw7o.jpg"
-            }
-          ],
-          "links": [
-            {
-              "label": "Archivo 1",
-              "url": "https://drive.google.com/file/d/1tXmhxmsFAGePxH7JdONVfsXB_4krqw7o/view"
-            },
-            {
-              "label": "Archivo 2",
-              "url": "https://drive.google.com/file/d/1jpW6fgb4Aai-A9EvMpkRCjPsLkOzsy1Y/view"
-            }
-          ],
-          "notion": "https://app.notion.com/p/4176a11aa4fb80ba8648e767a0993258"
-        },
-        {
           "date": "2026-12-21",
           "title": "Post 6 - La mesa de diciembre, sin prohibiciones (Colaboración Silo)",
           "format": "Reel",
@@ -3917,7 +3283,7 @@ window.RRSS = {
           "date": "2026-12-28",
           "title": "Post 7 - Tres mitos de la recuperación",
           "format": "Carrusel",
-          "status": "Not started",
+          "status": "Pausado",
           "copy": "En diciembre circulan muchas promesas para \"limpiar\" el cuerpo después de una fiesta. La mayoría suenan bien y explican poco.\n\nAquí la Dra. María Antonia separa lo que dice la evidencia de lo que repetimos por costumbre. ¿Cuál de los tres te habían contado?",
           "images": [
             {
@@ -3947,21 +3313,6 @@ window.RRSS = {
             }
           ],
           "notion": "https://app.notion.com/p/4176a11aa4fb80d6a68de5595011f5bd"
-        },
-        {
-          "date": "2026-12-09",
-          "title": "Post 2 - Diciembre no pasa en una noche",
-          "format": "Reel",
-          "status": "Pausado",
-          "copy": "Nadie llega agotado a enero por una sola noche. Llega por la suma: dormir a deshoras, varias noches de brindis seguidas, cenas tarde, viajes.\n\nEste mes la Dra. Antonia Cardona, médica de Sastra, va a explicar qué le pasa al cuerpo en esta temporada y qué ayuda de verdad a recuperarlo. Sin prohibiciones y sin fórmulas mágicas.\nGuarda este video: es el primero de la serie.",
-          "images": [
-            {
-              "id": "ph_4176a11aa4fb804faf6bd47b316cafbd",
-              "src": "assets/img/rrss/ph_4176a11aa4fb804faf6bd47b316cafbd.jpg"
-            }
-          ],
-          "links": [],
-          "notion": "https://app.notion.com/p/4176a11aa4fb804faf6bd47b316cafbd"
         }
       ]
     }
