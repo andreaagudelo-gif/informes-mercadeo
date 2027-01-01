@@ -31,7 +31,7 @@
       if(mm[1]+fmtCO(num,dec)+mm[4]===disp)
         return '<div class="'+c+'" data-count="'+num+'" data-dec="'+dec+'" data-pre="'+esc(mm[1])+'" data-suf="'+esc(mm[4])+'">'+esc(disp)+'</div>';
     }
-    return '<div class="'+c+'">'+esc(disp)+'</div>';
+    return '<div class="'+c+'"'+(it.wrap?' style="white-space:normal"':'')+'>'+esc(disp)+'</div>';
   }
   function kpi(it,extra){
     return '<div class="kpi'+(extra?" "+extra:"")+'"><div class="lab">'+esc(it.label)+'</div>'+val(it)+

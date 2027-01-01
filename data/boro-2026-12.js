@@ -230,6 +230,59 @@ window.REPORTS["boro/2026-12"] = {
     }
    ],
    "note": "Total nuevos en el mes por filtro de creación HighLevel: 230 (clasificados por origen explícito: 100)."
+  },
+  {
+   "after": "social",
+   "tight": true,
+   "eyebrow": "Redes sociales",
+   "title": "Publicaciones <em>del mes</em>",
+   "intro": "Meta Business Suite · contenido publicado del 1 al 31 de diciembre de 2026, comparado con noviembre. No incluye programados ni borradores.",
+   "items": [
+    {
+     "label": "Instagram · posts (feed + reels)",
+     "display": "13",
+     "delta": "+44,4% vs. noviembre (9)",
+     "note": "Dic.: 10 feed + 3 reels · nov.: 5 feed + 4 reels · Diferencia: +4",
+     "trend": "up"
+    },
+    {
+     "label": "Instagram · feed",
+     "display": "10",
+     "delta": "+100,0% vs. noviembre (5)",
+     "note": "Fotos y carruseles · Diferencia: +5",
+     "trend": "up"
+    },
+    {
+     "label": "Instagram · reels",
+     "display": "3",
+     "delta": "−25,0% vs. noviembre (4)",
+     "note": "Diferencia: −1",
+     "trend": "down"
+    },
+    {
+     "label": "Instagram · historias",
+     "display": "34",
+     "delta": "+3,0% vs. noviembre (33)",
+     "note": "Diferencia: +1",
+     "trend": "up"
+    },
+    {
+     "label": "Facebook · posts (incl. reels)",
+     "display": "14",
+     "delta": "+27,3% vs. noviembre (11)",
+     "note": "Diferencia: +3",
+     "trend": "up"
+    },
+    {
+     "label": "Facebook · historias",
+     "display": "No disponible",
+     "wrap": true,
+     "delta": "Noviembre: No disponible",
+     "note": "Meta solo muestra los últimos 28 días.",
+     "trend": "flat"
+    }
+   ],
+   "note": "Se excluye del conteo de diciembre el carrusel colaborativo del 1 dic 2026, publicado por Wake Medellín con Boro. Si se incluyera, diciembre tendría 11 publicaciones en el feed de Instagram (14 posts con reels) y 15 posts en Facebook. Historias de Facebook: No disponible para noviembre ni diciembre, porque Meta solo muestra los últimos 28 días. El contenido compartido en ambas plataformas se cuenta una vez en cada una. Conteo por la fecha de publicación que muestra Meta Business Suite (hora del Pacífico). La sección anterior de redes sociales registra 14 publicaciones de Instagram en diciembre según HighLevel Social Planner; esta sección usa el conteo de Meta Business Suite."
   }
  ],
  "ads": {
@@ -512,5 +565,5 @@ window.REPORTS["boro/2026-12"] = {
   "Influencers: confirmar con Saris si el cierre de diciembre queda en 0 colaboraciones.",
   "Aviso de seguridad (informativo): en la bandeja de Boro en Meta Business Suite llegó un mensaje de phishing («Dave Searle»); no fue abierto ni respondido."
  ],
- "sources": "Mesa 24/7 listado completo de reservas por fecha de visita 1–31 dic (export 1 ene 2027) · Google Ads (interfaz MCC Stay Group, 1–31 dic; Local Store de Boro y Silo separado de los hoteles y campaña wkcomer de Wake Comercios excluida) · Meta Ads Graph API v21, insights por conjunto 1–31 dic y 1–30 nov (misma regla de reparto por cuenta, campaña y conjunto que noviembre; incluye eventos dentro de cada marca y excluye cuentas externas) · Contactos de Boro: HighLevel Sub Propiedad = Boro (1 ene 2027) · TikTok Ads: Custom Report de TikTok Ads Manager en COP (UTC-05:00), descargado el 1 ene 2027 (el conector pidió renovar sesión) · Instagram y Facebook (impresiones, interacciones, publicaciones): HighLevel Social Planner (1–31 dic cerrado) · Instagram seguidores totales al 31 dic: Meta Business Suite (lectura 1 ene 2027) · TikTok orgánico (1–29 dic UTC): TikTok Business Center > Business Suite · Email: HighLevel, estadísticas por campaña (1 ene 2027) · Influencers: hoja OKRS «Colaboraciones influencers - Mercadeo» (corte provisional 1 ene 2027; actualización mensual de Saris) · Google y Tripadvisor: fichas públicas vistas el 1 ene 2027 · Contactos asociados: HighLevel, búsqueda por Hotel Propiedad / Sub Propiedad (1 ene 2027) · TRM promedio diciembre $3.468,08 (noviembre $3.355,76), datos.gov.co."
+ "sources": "Mesa 24/7 listado completo de reservas por fecha de visita 1–31 dic (export 1 ene 2027) · Google Ads (interfaz MCC Stay Group, 1–31 dic; Local Store de Boro y Silo separado de los hoteles y campaña wkcomer de Wake Comercios excluida) · Meta Ads Graph API v21, insights por conjunto 1–31 dic y 1–30 nov (misma regla de reparto por cuenta, campaña y conjunto que noviembre; incluye eventos dentro de cada marca y excluye cuentas externas) · Contactos de Boro: HighLevel Sub Propiedad = Boro (1 ene 2027) · Publicaciones del mes de Boro: Meta Business Suite (1 ene 2027) · TikTok Ads: Custom Report de TikTok Ads Manager en COP (UTC-05:00), descargado el 1 ene 2027 (el conector pidió renovar sesión) · Instagram y Facebook (impresiones, interacciones, publicaciones): HighLevel Social Planner (1–31 dic cerrado) · Instagram seguidores totales al 31 dic: Meta Business Suite (lectura 1 ene 2027) · TikTok orgánico (1–29 dic UTC): TikTok Business Center > Business Suite · Email: HighLevel, estadísticas por campaña (1 ene 2027) · Influencers: hoja OKRS «Colaboraciones influencers - Mercadeo» (corte provisional 1 ene 2027; actualización mensual de Saris) · Google y Tripadvisor: fichas públicas vistas el 1 ene 2027 · Contactos asociados: HighLevel, búsqueda por Hotel Propiedad / Sub Propiedad (1 ene 2027) · TRM promedio diciembre $3.468,08 (noviembre $3.355,76), datos.gov.co."
 };
